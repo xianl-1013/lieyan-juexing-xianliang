@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_pos":1},
+"2":{"q_id":2,"q_pos":2,"q_devname":["M2012K11C","M2011K2C","M2102K1AC","M2012K11C","RMX2202","ZTE A2022","M182Q","M181Q","M191Q","M2012K11AC","Vivo V2046A","Vivo V2047A","Vivo V2059A"]},
+"3":{"q_id":3,"q_pos":3},
+"____filedDesc":{"q_id":"唯一id","q_pos":"画质档位","q_devname":"设备名称"},
+"____excelName":{"q_name":"H-画质机型-t_ClientMobileQuality.xlsx"}
+}

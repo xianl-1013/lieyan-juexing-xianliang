@@ -1,0 +1,16 @@
+{
+"1":{"q_pos":1,"q_year":10},
+"2":{"q_pos":2,"q_year":100},
+"3":{"q_pos":3,"q_year":1000,"q_condition":[[[15,0,51]]],"q_condition_desc":"斗师"},
+"4":{"q_pos":4,"q_year":10000,"q_condition":[[[15,0,101]]],"q_condition_desc":"大斗师"},
+"5":{"q_pos":5,"q_year":100000,"q_condition":[[[15,0,151]]],"q_condition_desc":"斗灵"},
+"6":{"q_pos":6,"q_year":1000000,"q_cost":[[20020001,8880000]]},
+"7":{"q_pos":7,"q_year":1000000,"q_cost":[[20860001,1]],"q_show_conditionEx":6},
+"8":{"q_pos":8,"q_year":1000000,"q_cost":[[20860001,1]],"q_show_conditionEx":7},
+"9":{"q_pos":9,"q_year":1000000,"q_cost":[[20860001,1]],"q_show_conditionEx":8},
+"10":{"q_pos":10,"q_year":1000000,"q_cost":[[20860001,1]],"q_show_conditionEx":9},
+"11":{"q_pos":11,"q_year":1000000,"q_cost":[[20860001,2]],"q_show_conditionEx":10},
+"12":{"q_pos":12,"q_year":1000000,"q_cost":[[20860001,3]],"q_show_conditionEx":11},
+"____filedDesc":{"q_pos":"孔位","q_year":"年限限制","q_condition":"解锁条件","q_cost":"解锁消耗","q_show_condition":"可见条件","q_show_conditionEx":"解锁孔位后显示","q_condition_desc":"解锁条件孔位显示"},
+"____excelName":{"q_name":"HH-魂环-t_soul_ring.xlsx"}
+}

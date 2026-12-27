@@ -1,0 +1,11 @@
+{
+"1":{"q_id":1,"q_round":1,"q_schedule":[[1,2],[3,4],[5,6],[7,8]]},
+"2":{"q_id":2,"q_round":2,"q_schedule":[[1,3],[2,4],[5,7],[6,8]]},
+"3":{"q_id":3,"q_round":3,"q_schedule":[[1,4],[2,3],[5,8],[6,7]]},
+"4":{"q_id":4,"q_round":4,"q_schedule":[[1,5],[2,6],[3,7],[4,8]]},
+"5":{"q_id":5,"q_round":5,"q_schedule":[[1,6],[2,7],[3,8],[4,5]]},
+"6":{"q_id":6,"q_round":6,"q_schedule":[[1,7],[2,8],[3,5],[4,6]]},
+"7":{"q_id":7,"q_round":7,"q_schedule":[[1,8],[2,5],[3,6],[4,7]]},
+"____filedDesc":{"q_id":"id","q_round":"轮次","q_schedule":"对战表[下标1,下标2][下标3,下标4]"},
+"____excelName":{"q_name":"B-百服大战t_server_war_base.json.xlsx"}
+}

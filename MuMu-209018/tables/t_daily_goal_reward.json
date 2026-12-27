@@ -1,0 +1,9 @@
+{
+"101":{"q_id":101,"q_reward_sign":1010,"q_need_activity_value":100,"q_reward":[[23050001,2,0]],"q_min_open_day":1,"q_max_open_day":9999},
+"111":{"q_id":111,"q_reward_sign":1020,"q_need_activity_value":300,"q_reward":[[23050001,2,0]],"q_min_open_day":1,"q_max_open_day":9999},
+"121":{"q_id":121,"q_reward_sign":1030,"q_need_activity_value":500,"q_reward":[[23050001,3,0]],"q_min_open_day":1,"q_max_open_day":9999},
+"131":{"q_id":131,"q_reward_sign":1040,"q_need_activity_value":700,"q_reward":[[23050001,3,0]],"q_min_open_day":1,"q_max_open_day":9999},
+"141":{"q_id":141,"q_reward_sign":1050,"q_need_activity_value":1000,"q_reward":[[23050002,1,0]],"q_min_open_day":1,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"序号--无用","q_reward_sign":"奖励标识","q_need_activity_value":"需要活跃值","q_reward":"奖励","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"每日目标.xlsx"}
+}

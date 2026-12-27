@@ -1,0 +1,71 @@
+{
+  "description": "公开索引，保留原始证据编号与采集方法。",
+  "records": [
+    {
+      "evidence_id": "ev_0a79ca362e9753c96ed065cdaa2316e2a4f634aaf6baec7df3b3f1312dcbdc87",
+      "operation": "inspect_android_package",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.8.0"
+      },
+      "predicate_type": "rea.analysis",
+      "confidence": "observed"
+    },
+    {
+      "evidence_id": "ev_443b9bf017a22b108335a8c48459a1f0c8b63e0b2d76aa138ff8b57237671028",
+      "operation": "inspect_android_method",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.8.0"
+      },
+      "predicate_type": "rea.analysis",
+      "confidence": "derived"
+    },
+    {
+      "evidence_id": "ev_65dd21a649c0c1e9e86e68ea4fd3e198e779e9eb31e09961562062f3b8b5c5df",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.8.0"
+      },
+      "predicate_type": "rea.analysis",
+      "confidence": "observed"
+    },
+    {
+      "evidence_id": "ev_67ff6bb7d96f9b7ff7a5591351b93a26e6930940cddc71e6533669d572df92cd",
+      "operation": "inspect_android_class",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.8.0"
+      },
+      "predicate_type": "rea.analysis",
+      "confidence": "observed"
+    },
+    {
+      "evidence_id": "ev_a2937c4691166424a29bc2daaffecf524c685e88e653e31cc14c2c3b2b8b9d13",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.8.0"
+      },
+      "predicate_type": "rea.analysis",
+      "confidence": "observed"
+    },
+    {
+      "evidence_id": "ev_ab1cf6e9da9f0e9343b9def3d419b681e6962601814501975ad28054d1631a68",
+      "operation": "inspect_analysis_view",
+      "provider": {
+        "id": "rea-analysis-view",
+        "name": "REA analysis view projection",
+        "version": "1"
+      },
+      "predicate_type": "rea.analysis-view",
+      "confidence": "derived"
+    }
+  ]
+}

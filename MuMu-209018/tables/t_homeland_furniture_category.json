@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_category":200,"q_count_max":200,"q_count_max_ex":200,"q_name":"地形","q_name_tab":"地  形"},
+"2":{"q_id":2,"q_category":300,"q_count_max":120,"q_count_max_ex":120,"q_name":"摆件","q_name_tab":"摆  件"},
+"3":{"q_id":3,"q_category":400,"q_count_max":80,"q_count_max_ex":80,"q_name":"景观","q_name_tab":"景  观"},
+"4":{"q_id":4,"q_category":100,"q_count_max":2,"q_count_max_ex":2,"q_name":"特殊","q_name_tab":"特  殊"},
+"____filedDesc":{"q_id":"序列ID","q_category":"家具大类","q_count_max":"统计上限","q_count_max_ex":"统计上限(同居)","q_name":"名称","q_name_tab":"名称"},
+"____excelName":{"q_name":"JY-家园-t_homeland.xlsx"}
+}

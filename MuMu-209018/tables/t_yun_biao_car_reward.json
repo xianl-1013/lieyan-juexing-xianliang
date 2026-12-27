@@ -1,0 +1,16 @@
+{
+"1":{"id":1,"type":1,"min_player_level":1,"max_player_level":999999,"min_open_day":1,"max_open_day":2,"min_land":1,"max_land":999,"exp_factor":0,"reward":[[20020002,45000],[20020004,500000]]},
+"2":{"id":2,"type":2,"min_player_level":1,"max_player_level":999999,"min_open_day":1,"max_open_day":2,"min_land":1,"max_land":999,"exp_factor":0,"reward":[[20020002,90000],[20020004,1000000]]},
+"3":{"id":3,"type":3,"min_player_level":1,"max_player_level":999999,"min_open_day":1,"max_open_day":2,"min_land":1,"max_land":999,"exp_factor":0,"reward":[[20020002,135000],[20020004,1500000]]},
+"4":{"id":4,"type":1,"min_player_level":1,"max_player_level":999999,"min_open_day":3,"max_open_day":39,"min_land":1,"max_land":999,"exp_factor":0,"reward":[[20020002,120000],[20020004,1000000]]},
+"5":{"id":5,"type":2,"min_player_level":1,"max_player_level":999999,"min_open_day":3,"max_open_day":39,"min_land":1,"max_land":999,"exp_factor":0,"reward":[[20020002,200000],[20020004,2000000]]},
+"6":{"id":6,"type":3,"min_player_level":1,"max_player_level":999999,"min_open_day":3,"max_open_day":39,"min_land":1,"max_land":999,"exp_factor":0,"reward":[[20020002,250000],[20020004,3000000]]},
+"7":{"id":7,"type":1,"min_player_level":1,"max_player_level":999999,"min_open_day":40,"max_open_day":9999,"min_land":1,"max_land":12,"exp_factor":0,"reward":[[20020002,120000],[20020004,1000000]]},
+"8":{"id":8,"type":2,"min_player_level":1,"max_player_level":999999,"min_open_day":40,"max_open_day":9999,"min_land":1,"max_land":12,"exp_factor":0,"reward":[[20020002,200000],[20020004,2000000]]},
+"9":{"id":9,"type":3,"min_player_level":1,"max_player_level":999999,"min_open_day":40,"max_open_day":9999,"min_land":1,"max_land":12,"exp_factor":0,"reward":[[20020002,250000],[20020004,3000000]]},
+"10":{"id":10,"type":1,"min_player_level":1,"max_player_level":999999,"min_open_day":40,"max_open_day":9999,"min_land":13,"max_land":999,"exp_factor":0,"reward":[[20020002,120000],[20020004,1000000]]},
+"11":{"id":11,"type":2,"min_player_level":1,"max_player_level":999999,"min_open_day":40,"max_open_day":9999,"min_land":13,"max_land":999,"exp_factor":0,"reward":[[20020002,200000],[20020004,2000000]]},
+"12":{"id":12,"type":3,"min_player_level":1,"max_player_level":999999,"min_open_day":40,"max_open_day":9999,"min_land":13,"max_land":999,"exp_factor":0,"reward":[[20020002,250000]],"reward_ex":[[21760001,1]]},
+"____filedDesc":{"id":"id","type":"镖车类型 1初级 2中级 3高级","min_player_level":"最小玩家等级","max_player_level":"最大玩家等级","min_open_day":"最小天数","max_open_day":"最大天数","min_land":"最小大陆","max_land":"最大大陆","exp_factor":"镖经验万分比系数","reward":"可被劫镖奖励[itemCode,amount]","reward_ex":"不可被劫镖奖励[itemCode,amount]"},
+"____excelName":{"q_name":"Y-运镖系统yunbiao.xlsx"}
+}

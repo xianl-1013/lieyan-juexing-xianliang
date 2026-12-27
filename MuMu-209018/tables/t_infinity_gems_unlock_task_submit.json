@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_task_id":1,"q_submit_id":1,"q_submit_cost":[[22750001,188]],"q_submit_attr":[[65,40000],[66,40000]]},
+"2":{"q_id":2,"q_task_id":1,"q_submit_id":2,"q_submit_cost":[[22750002,88]],"q_submit_attr":[[65,50000],[66,50000]]},
+"3":{"q_id":3,"q_task_id":1,"q_submit_id":3,"q_submit_cost":[[22750003,8]],"q_submit_attr":[[65,70000],[66,70000]]},
+"____filedDesc":{"q_id":"主键--无用","q_task_id":"任务ID","q_submit_id":"提交ID","q_submit_cost":"提交消耗","q_submit_attr":"提交属性"},
+"____excelName":{"q_name":"W-无限手套升级.xlsx"}
+}

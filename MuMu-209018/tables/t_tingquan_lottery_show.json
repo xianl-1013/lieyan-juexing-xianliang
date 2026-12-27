@@ -1,0 +1,15 @@
+{
+"10001":{"q_id":10001,"q_type":1,"q_num":1,"q_item_show":[[21490005,1,0]],"item_effectshow":"1039110","item_effectxys":[0,0,1.5]},
+"10002":{"q_id":10002,"q_type":1,"q_num":2,"q_item_show":[[21490002,1,0]],"item_effectshow":"21490005","item_effectxys":[-25.5,15.5,0.6]},
+"10003":{"q_id":10003,"q_type":1,"q_num":3,"q_item_show":[[21470007,1,0]],"item_imgshow":"bwtj_icon_bw_21470007","item_effectshow":"21490002","item_effectxys":[-25.5,-0.4,0.6]},
+"10004":{"q_id":10004,"q_type":1,"q_num":4,"q_item_show":[[21470006,1,0]],"item_imgshow":"bwtj_icon_bw_21470006","item_effectshow":"1039110","item_effectxys":[0,0,1.5]},
+"10005":{"q_id":10005,"q_type":1,"q_num":5,"q_item_show":[[21460009,1,0]],"item_imgshow":"bwtj_icon_bw_21460009","item_effectshow":"1039110","item_effectxys":[0,0,1.5]},
+"10006":{"q_id":10006,"q_type":1,"q_num":6,"q_item_show":[[21460007,1,0]],"item_imgshow":"bwtj_icon_bw_21460007","item_effectshow":"1039110","item_effectxys":[0,0,1.5]},
+"10007":{"q_id":10007,"q_type":1,"q_num":7,"q_item_show":[[21460003,1,0]],"item_imgshow":"bwtj_icon_bw_21460003","item_effectshow":"1039110","item_effectxys":[0,0,1.5]},
+"10008":{"q_id":10008,"q_type":1,"q_num":8,"q_item_show":[[21450002,1,0]],"item_imgshow":"bwtj_icon_bw_21450002","item_effectshow":"1039110","item_effectxys":[0,0,1.5]},
+"10009":{"q_id":10009,"q_type":1,"q_num":9,"q_item_show":[[20790027,1,0]],"item_imgshow":"bwtj_icon_bw_20790027"},
+"10010":{"q_id":10010,"q_type":1,"q_num":10,"q_item_show":[[20790026,1,0]],"item_imgshow":"bwtj_icon_bw_20790026"},
+"10020":{"q_id":10020,"q_type":2,"q_max_times":13000},
+"____filedDesc":{"q_id":"ID，不能随意改","q_type":"前端类型\n1=界面展示\n2=最大必出数量展示","q_num":"道具序号","q_item_show":"界面展示道具Code","q_max_times":"大奖库最大必出次数","item_imgshow":"界面展示图片","item_effectshow":"界面展示特效 effect/ui路径","item_effectxys":"界面展示特效缩放"},
+"____excelName":{"q_name":"TQ-听泉鉴宝-t_tingquan_lottery.xlsx"}
+}

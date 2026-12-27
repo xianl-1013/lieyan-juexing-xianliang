@@ -1,0 +1,16 @@
+{
+"9":{"id":9,"t_client_sign":1,"gift_id":10001,"reward":[[21000011,1,0],[20020001,240000,0],[21670001,1,0]],"title_image":"sbcz_bg_text_01"},
+"11":{"id":11,"t_client_sign":1,"gift_id":10003,"reward":[[21000019,1,0],[20020001,1000000,0],[20930006,1,0]]},
+"12":{"id":12,"t_client_sign":1,"gift_id":10004,"reward":[[21000020,1,0],[20020001,2560000,0],[20950012,1,0,1],[20950013,1,0,2],[20950014,1,0,3]]},
+"13":{"id":13,"t_client_sign":1,"gift_id":10005,"reward":[[21000015,1,0],[20020001,6560000,0],[21120002,1,0]]},
+"14":{"id":14,"t_client_sign":1,"gift_id":10006,"reward":[[21000016,1,0],[20020001,12960000,0],[20130003,1,0]]},
+"15":{"id":15,"t_client_sign":1,"gift_id":10007,"q_condion":[[[5,0,3,9999],[11,0,10]],[[4,0,500,0]]],"reward":[[21000017,1,0],[20020001,19960000,0],[20100064,1,0]]},
+"16":{"id":16,"t_client_sign":1,"gift_id":10008,"q_condion":[[[5,0,8,9999],[11,0,10]],[[4,0,500,0]]],"reward":[[21000018,1,0],[20020001,39960000,0],[20100032,1,0]]},
+"17":{"id":17,"t_client_sign":2,"gift_id":20001,"q_condion":[[[5,0,2,9999]]],"c_condition_ex":[10007,10008],"reward":[[21000017,1,0],[20020001,19960000,0],[430201900,1,0]],"desc":"[屠龙神力]永久提升<color=#e70d0d>1点屠龙神力</color>，攻击时概率召唤神龙对目标造成<color=#e5e61d>300%-3888%巨额真伤</color>！|提升<color=#e5e61d>5%</color>的暴击抵抗，穿戴中[头盔]基础属性暴涨<color=#e5e61d>100%</color>","image":"sbcz_text_tl_skui","title_image":"sbcz_bg_tl_dk_text_01"},
+"18":{"id":18,"t_client_sign":2,"gift_id":20002,"q_condion":[[[5,0,3,9999]]],"c_condition_ex":[10007,10008],"reward":[[21000017,1,0],[20020001,19960000,0],[430801900,1,0]],"desc":"[屠龙神力]永久提升<color=#e70d0d>1点屠龙神力</color>，攻击时概率召唤神龙对目标造成<color=#e5e61d>300%-3888%巨额真伤</color>！|提升<color=#e5e61d>6%</color>的PK减免，穿戴中[鞋子]基础属性暴涨<color=#e5e61d>100%</color>","image":"sbcz_text_tl_sxue"},
+"19":{"id":19,"t_client_sign":2,"gift_id":20003,"q_condion":[[[5,0,4,9999]]],"c_condition_ex":[10007,10008],"reward":[[21000017,1,0],[20020001,19960000,0],[430501900,1,0]],"desc":"[屠龙神力]永久提升<color=#e70d0d>1点屠龙神力</color>，攻击时概率召唤神龙对目标造成<color=#e5e61d>300%-3888%巨额真伤</color>！|提升<color=#e5e61d>6%</color>的PK加成，穿戴中[手镯]基础属性暴涨<color=#e5e61d>100%</color>","image":"sbcz_text_tl_szhuo"},
+"20":{"id":20,"t_client_sign":2,"gift_id":20004,"q_condion":[[[5,0,5,9999]]],"c_condition_ex":[10007,10008],"reward":[[21000017,1,0],[20020001,19960000,0],[430601900,1,0]],"desc":"[屠龙神力]永久提升<color=#e70d0d>1点屠龙神力</color>，攻击时概率召唤神龙对目标造成<color=#e5e61d>300%-3888%巨额真伤</color>！|提升<color=#e5e61d>8%</color>的暴击伤害，穿戴中[戒指]基础属性暴涨<color=#e5e61d>100%</color>","image":"sbcz_text_tl_sjie"},
+"21":{"id":21,"t_client_sign":2,"gift_id":20005,"q_condion":[[[5,0,6,9999]]],"c_condition_ex":[10007,10008],"reward":[[21000017,1,0],[20020001,19960000,0],[430701900,1,0]],"desc":"[屠龙神力]永久提升<color=#e70d0d>1点屠龙神力</color>，攻击时概率召唤神龙对目标造成<color=#e5e61d>300%-3888%巨额真伤</color>！|提升<color=#e5e61d>8%</color>的暴伤减免，穿戴中[腰带]基础属性暴涨<color=#e5e61d>100%</color>","image":"sbcz_text_tl_sdai"},
+"____filedDesc":{"id":"编号（没用）","t_client_sign":"客户端页签","gift_id":"产品ID","q_condion":"可见条件","c_condition_ex":"前置档位","reward":"奖励","desc":"档位界面描述","image":"档位素材","title_image":"slogan素材"},
+"____excelName":{"q_name":"充值配置t_charge_reward.xlsx"}
+}

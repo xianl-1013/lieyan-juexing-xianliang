@@ -1,0 +1,13 @@
+{
+"10110":{"q_id":10110,"q_content":101,"q_sign":1,"q_progress":1000,"q_desc_ex":"决战沙城个人积分达到{@}","q_link":404,"q_min_open_day":1,"q_max_open_day":9999},
+"10111":{"q_id":10111,"q_content":101,"q_sign":2,"q_progress":1,"q_desc_ex":"参与家园答题获得任意排名奖励{@}","q_link":2654,"q_min_open_day":1,"q_max_open_day":9999},
+"10112":{"q_id":10112,"q_content":101,"q_sign":3,"q_progress":3,"q_desc_ex":"协助行会成员击杀{@}次斗气BOSS","q_link":1297,"q_min_open_day":1,"q_max_open_day":9999},
+"10113":{"q_id":10113,"q_content":101,"q_sign":4,"q_progress":4000,"q_desc_ex":"宝库抽奖或鉴宝次数达{@}次","q_link":1445,"q_min_open_day":1,"q_max_open_day":9999},
+"10114":{"q_id":10114,"q_content":101,"q_sign":5,"q_progress":4,"q_desc_ex":"牧场偷取他人小沈羊{@}次","q_link":2646,"q_min_open_day":1,"q_max_open_day":9999},
+"10115":{"q_id":10115,"q_content":101,"q_sign":6,"q_progress":5,"q_desc_ex":"牧场养殖并且收获{@}次小沈羊","q_link":2646,"q_min_open_day":1,"q_max_open_day":9999},
+"10116":{"q_id":10116,"q_content":101,"q_sign":7,"q_progress":10000000,"q_desc_ex":"活动期间累计充值{@}元","q_link":1415,"q_min_open_day":1,"q_max_open_day":9999},
+"10117":{"q_id":10117,"q_content":101,"q_sign":8,"q_progress":20000,"q_desc_ex":"家具总美观度提升至{@} ","q_link":2644,"q_min_open_day":1,"q_max_open_day":9999},
+"10118":{"q_id":10118,"q_content":101,"q_sign":9,"q_progress":1,"q_desc_ex":"解锁工坊中级家具制作配方{@} ","q_link":2651,"q_min_open_day":1,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"序号","q_content":"活动content","q_sign":"孔位","q_progress":"进度","q_desc_ex":"文字描述-任务提示文本","q_link":"超链接","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"周年庆活动.xlsx"}
+}

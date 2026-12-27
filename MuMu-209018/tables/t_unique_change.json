@@ -1,0 +1,14 @@
+{
+"1":{"q_id":1,"q_item_code":0,"q_cash_coupon":3000},
+"1000001":{"q_id":1000001,"q_item_code":425709500,"q_server_max":2,"q_reward":[[20410002,20]]},
+"1000002":{"q_id":1000002,"q_item_code":425609500,"q_server_max":2,"q_reward":[[20410002,30]]},
+"1000003":{"q_id":1000003,"q_item_code":425509500,"q_server_max":1,"q_reward":[[20410002,50]]},
+"1000004":{"q_id":1000004,"q_item_code":425309500,"q_server_max":1,"q_reward":[[20410002,75]]},
+"1000005":{"q_id":1000005,"q_item_code":425409500,"q_server_max":1,"q_reward":[[20410002,100]]},
+"1000006":{"q_id":1000006,"q_item_code":425209500,"q_server_max":1,"q_reward":[[20410002,125]]},
+"1000007":{"q_id":1000007,"q_item_code":425809500,"q_server_max":1,"q_reward":[[20410002,150]]},
+"1000008":{"q_id":1000008,"q_item_code":425009500,"q_server_max":1,"q_reward":[[20410002,175]]},
+"1000009":{"q_id":1000009,"q_item_code":425109500,"q_server_max":1,"q_reward":[[20410002,200]]},
+"____filedDesc":{"q_id":"ID，不能随意改","q_item_code":"装备code","q_server_max":"个人限制领取次数上限","q_reward":"奖励","q_cash_coupon":"总代币数量"},
+"____excelName":{"q_name":"ZB-装备首爆-t_equip_first_drop.xlsx"}
+}

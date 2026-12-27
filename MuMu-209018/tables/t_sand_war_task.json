@@ -1,0 +1,5 @@
+{
+"1160":{"q_id":1160,"map_code":101006,"map_code_2":101007,"career_robot":[[1,1010060001],[2,1010060002],[3,1010060003]],"enemy_robot_1":1010060004,"enemy_robot_2":1010070001,"door_refresh_id":1010060005,"robot_point":[[71,83],[75,78],[20,31],[26,25]]},
+"____filedDesc":{"q_id":"任务id","map_code":"城外地图","map_code_2":"城内地图","career_robot":"友方职业机器人[[career,refreshId],[career,refreshId]]","enemy_robot_1":"城外敌方机器人refreshId","enemy_robot_2":"城内敌方机器人refreshId","door_refresh_id":"城门refreshId","robot_point":"友方机器人坐标[城外两个，城内两个]"},
+"____excelName":{"q_name":"S-沙城假任务.xlsx"}
+}

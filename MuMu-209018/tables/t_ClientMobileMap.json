@@ -1,0 +1,6 @@
+{
+"1":{"q_id":1,"q_scene":1002,"q_priority":"+1"},
+"2":{"q_id":2,"q_scene":1101,"q_priority":"-1"},
+"____filedDesc":{"q_id":"唯一id","q_scene":"地图","q_priority":"设备名称（画质加减档）"},
+"____excelName":{"q_name":"H-画质机型-t_ClientMobileQuality.xlsx"}
+}

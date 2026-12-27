@@ -1,0 +1,12 @@
+{
+"1":{"q_id":1,"q_server_open_day":1,"q_type":74,"q_fashion":128060,"q_title":"lgf_text_luoshenmifei","q_link":505,"q_offset":[-237.7,-169,0.7]},
+"2":{"q_id":2,"q_server_open_day":2,"q_type":13,"q_fashion":128070,"q_title":"lgf_text_hshbajie","q_link":505,"q_offset":[-227.1,-161.7,1]},
+"3":{"q_id":3,"q_server_open_day":3,"q_type":61,"q_fashion":128080,"q_title":"lgf_text_shengjiezhiyue","q_link":505,"q_offset":[-225,70,0.8]},
+"4":{"q_id":4,"q_server_open_day":4,"q_fashion":128090,"q_title":"lgf_text_moshenglianyu","q_link":505,"q_offset":[-221.1,35.8,1.2]},
+"5":{"q_id":5,"q_server_open_day":5,"q_type":24,"q_fashion":128100,"q_title":"lgf_text_youjinchanyuan","q_link":505,"q_offset":[-234.5,3.6,0.3]},
+"6":{"q_id":6,"q_server_open_day":6,"q_type":17,"q_fashion":1002010,"q_title":"lgf_text_ywsheshenghouyi","q_link":505,"q_offset":[-231.4,-179.2,1]},
+"7":{"q_id":7,"q_server_open_day":7,"q_type":17,"q_fashion":1002020,"q_title":"lgf_text_lwxuannvtianzun","q_link":505,"q_offset":[-213.5,-161.5,1]},
+"8":{"q_id":8,"q_server_open_day":8,"q_type":17,"q_fashion":1002030,"q_title":"lgf_text_lwxuannvtianzun","q_offset":[-213.5,-161.5,1]},
+"____filedDesc":{"q_id":"id","q_server_open_day":"开服天数","q_type":"类型","q_fashion":"对应时装id","q_title":"对应标语名","q_link":"获取途径超链接（不配则不显示）","q_offset":"模型偏移[x,y,缩放]"},
+"____excelName":{"q_name":"LG-练功房展示-t_exercise_room_show.xlsx"}
+}

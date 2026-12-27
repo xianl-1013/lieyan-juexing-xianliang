@@ -1,0 +1,5 @@
+{
+"100010":{"q_id":100010,"q_code":1005510,"q_init_layer":99999,"q_add_layer":30,"q_cost_layer":1,"q_attr":[[49,2000]],"q_desc":"在沙城玩法中，每参与<color=#3ce50e>击杀1个玩家</color>最大生命永久<color=#3ce50e>+2000</color>，可无限叠加"},
+"____filedDesc":{"q_id":"唯一id","q_code":"时装id","q_init_layer":"初始层数","q_add_layer":"每星级增加的层数","q_cost_layer":"升级消耗层数","q_attr":"每一级的属性","q_desc":"事件描述"},
+"____excelName":{"q_name":"S-时装.xlsx"}
+}

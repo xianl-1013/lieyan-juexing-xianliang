@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16120e">
+<title>烈焰觉醒贤良版</title>
+<style>
+  :root { color-scheme:dark; --gold:#e9c988; --ivory:#fff0d2; --ink:#151210; font:16px/1.6 "Microsoft YaHei",sans-serif }
+  * { box-sizing:border-box }
+  body { margin:0; background:#161210; color:var(--ivory) }
+  [hidden] { display:none !important }
+  button,input,select { font:inherit }
+  button { cursor:pointer; touch-action:manipulation }
+  button:disabled { opacity:.58;cursor:default }
+  #login { min-height:100svh;display:grid;align-content:center;justify-items:center;padding:24px;
+    background:linear-gradient(180deg,#0d10121a,#1c130e3b 42%,#0c0909bb),
+    url(/remote/login/native/54/54062c2f-296b-4266-bd71-c35076e2aed4.f7822.jpg) center/cover }
+  .brand { margin:0 auto 20px;text-align:center;text-shadow:0 3px 12px black }
+  .brand h1 { font:900 clamp(36px,6.5vw,76px)/1.1 "STKaiti","KaiTi","Noto Serif CJK SC",serif;
+    color:#ffdf91;letter-spacing:.065em;margin:0 }
+  .brand h1 span { display:inline-block;font-size:.44em;letter-spacing:.09em;border:1px solid #d5ae6a;
+    margin-left:6px;padding:.18em .22em;vertical-align:middle;background:#5b2217;color:#ffe4ad }
+  .card { width:min(385px,100%);padding:21px 25px 19px;border:1px solid #a48a56;
+    background:linear-gradient(140deg,#201a15f2,#111519f3);box-shadow:0 16px 76px #000b,inset 0 0 0 3px #241e19 }
+  .card header,.row,footer,.hudRow { display:flex;align-items:center;justify-content:space-between;gap:12px }
+  .card header { border-bottom:1px solid #756044;padding-bottom:7px }
+  h2,h3 { font-family:"STKaiti","KaiTi",serif;margin:0;color:var(--gold) }
+  .serverTag,footer { font-size:12px;color:#c5b497 }
+  #status { font-size:14px;color:#cabda4;margin:11px 0 }
+  .failed { color:#ff947a !important }
+  fieldset { border:0;padding:0;margin:0;min-width:0 }
+  label { display:block;width:100%;font-size:13px;color:#e3cda4;margin-bottom:10px }
+  input,select { width:100%;border:1px solid #796343;color:var(--ivory);background:#0d1015;
+    padding:8px 10px;display:block;margin-top:3px;border-radius:3px;font-size:16px }
+  input:focus,select:focus { outline:1px solid #e4c078 }
+  .gold,.hud button,.roles button,#panel button { border:1px solid #8e744c;background:#24211ef2;
+    color:var(--ivory);border-radius:4px;padding:8px 13px }
+  button:hover { filter:brightness(1.13) }
+  .gold { width:100%;font-weight:700;color:#321b0f;background:linear-gradient(180deg,#f3d399,#cb964f);margin:7px 0 }
+  .roles:not(:empty) { display:grid;gap:6px;max-height:125px;overflow:auto;margin-bottom:12px }
+  .roles button { text-align:left }
+  footer { margin-top:10px }
+  #world { position:fixed;inset:0;overflow:hidden;background:#272a23 }
+  #canvas { display:block;width:100%;height:100%;touch-action:none }
+  .hud { position:absolute;z-index:1;pointer-events:none;inset:0;font-size:14px }
+  .hud button { pointer-events:auto;text-align:left;box-shadow:0 2px 8px #0006 }
+  .profile,.location,.mission,.commands { position:absolute; }
+  .profile,.location { top:max(13px,env(safe-area-inset-top));padding:8px 14px;background:#141812e0;
+    border:1px solid #927549b0;border-radius:4px;box-shadow:0 1px 5px #0008 }
+  .profile { left:12px }.location { right:12px;text-align:right }
+  #character,#scene { font-weight:700;color:var(--gold);font-size:17px }
+  #careerLabel,#position { font-size:12px;color:#e2d7bd }
+  .mission { left:12px;top:max(95px,calc(env(safe-area-inset-top) + 82px));max-width:48% }
+  .mission strong {display:block;color:#ffdd91}.mission small { color:#e7d6bc }
+  .commands { right:12px;bottom:max(15px,env(safe-area-inset-bottom));display:flex;gap:6px }
+  #toast { position:absolute;bottom:79px;left:50%;transform:translateX(-50%);pointer-events:none;
+    white-space:nowrap;max-width:94%;text-align:center;background:#151513dd;color:#ffdc94;padding:6px 12px;border-radius:4px }
+  dialog { width:min(360px,92vw);border:1px solid #ac8b55;color:var(--ivory);padding:18px 22px;
+    background:linear-gradient(145deg,#27231d,#14181b);box-shadow:0 20px 70px #000b }
+  dialog::backdrop { background:#08090970 }
+  #panelText { white-space:pre-line;line-height:1.75 }
+  #panelAction { color:#25190b !important;background:#e4bd7b !important;margin:3px 0 }
+  @media(max-height:550px) { #login { grid-template-columns:1fr minmax(280px,345px);gap:20px;padding:10px 24px }
+    .card {padding:10px 16px}.brand{margin:0}.roles:not(:empty){max-height:58px}#status{margin:4px 0}label{margin-bottom:5px} }
+</style>
+<script defer src="/client.js"></script>
+<script defer src="/modules.js"></script>
+<script defer src="/scene.js"></script>
+<main id="login">
+  <div class="brand"><h1>烈焰觉醒<span>贤良版</span></h1></div>
+  <section class="card">
+    <header><h2>角色选择</h2><span class="serverTag">本地一区</span></header>
+    <p id="status" role="status">正在加载游戏…</p>
+    <fieldset id="controls" disabled>
+      <div id="roles" class="roles"></div>
+      <form id="create">
+        <label>角色名<input id="name" required maxlength="12" placeholder="输入角色名" autocomplete="off"></label>
+        <div class="row"><label>职业<select id="career"><option value="1">战士</option><option value="2">法师</option><option value="3">道士</option></select></label>
+        <label>性别<select id="sex"><option value="1">男</option><option value="2">女</option></select></label></div>
+        <button class="gold">创建角色并进入</button>
+      </form>
+    </fieldset>
+    <footer><span id="version"></span><span id="heartbeat"></span></footer>
+  </section>
+</main>
+<section id="world" hidden aria-label="游戏地图">
+  <canvas id="canvas" aria-label="点击地图移动，点击迎新使者对话"></canvas>
+  <div class="hud">
+    <div class="profile"><div id="character"></div><div id="careerLabel"></div></div>
+    <div class="location"><div id="scene"></div><div id="position"></div></div>
+    <button id="mission" class="mission"><strong id="task"></strong><small id="npc"></small></button>
+    <div class="commands"><button id="bag">行囊</button><button id="back">选角</button></div>
+  </div>
+  <div id="toast" role="status" hidden></div>
+</section>
+<dialog id="panel"><div class="hudRow"><h2 id="panelTitle"></h2><button id="closePanel" aria-label="关闭">关闭</button></div>
+  <p id="panelText"></p><button id="panelAction"></button></dialog>
+</html>

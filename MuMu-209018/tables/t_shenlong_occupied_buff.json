@@ -1,0 +1,12 @@
+{
+"1":{"q_id":1,"q_type":1,"q_times":2,"q_buff_rate":1000,"q_buff_show":900204,"q_word_color":"f3b759","q_buff_icon":"buff_diguo_xing"},
+"2":{"q_id":2,"q_type":1,"q_times":3,"q_buff_rate":2000,"q_buff_show":900205,"q_word_color":"f3b759","q_buff_icon":"buff_diguo_xing"},
+"3":{"q_id":3,"q_type":1,"q_times":4,"q_buff_rate":3000,"q_buff_show":900210,"q_word_color":"f3b759","q_buff_icon":"buff_diguo_xing"},
+"4":{"q_id":4,"q_type":1,"q_times":5,"q_buff_rate":4000,"q_buff_show":900211,"q_word_color":"f3b759","q_buff_icon":"buff_diguo_xing"},
+"5":{"q_id":5,"q_type":1,"q_times":6,"q_buff_rate":5000,"q_buff_show":900212,"q_word_color":"f3b759","q_buff_icon":"buff_diguo_xing"},
+"6":{"q_id":6,"q_type":2,"q_times":1,"q_buff_rate":2000,"q_buff_show":900206,"q_word_color":"e70d0d","q_buff_icon":"buff_diguo_shuai"},
+"7":{"q_id":7,"q_type":2,"q_times":2,"q_buff_rate":5000,"q_buff_show":900207,"q_word_color":"e70d0d","q_buff_icon":"buff_diguo_shuai"},
+"8":{"q_id":8,"q_type":2,"q_times":3,"q_buff_rate":7000,"q_buff_show":900208,"q_word_color":"e70d0d","q_buff_icon":"buff_diguo_shuai"},
+"____filedDesc":{"q_id":"id","q_type":"1本服 2帝国龙柱","q_times":"次数(最小值）","q_buff_rate":"buff效果值（万分比）","q_buff_show":"展示BUFF","q_word_color":"BUFF字色","q_buff_icon":"BUFF图标"},
+"____excelName":{"q_name":"S-神龙战场.xlsx"}
+}

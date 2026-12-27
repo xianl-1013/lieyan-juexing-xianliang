@@ -1,0 +1,10 @@
+{
+"2":{"q_id":2,"q_type":1,"q_exchange_max":9999,"q_item":[[20770018,1,0]],"q_cost":[[21150002,500]],"q_price":500,"q_page1":2,"q_page2":4},
+"3":{"q_id":3,"q_type":1,"q_exchange_max":9999,"q_item":[[20770019,1,0]],"q_cost":[[21150002,2000]],"q_price":2000,"q_page1":2,"q_page2":4},
+"4":{"q_id":4,"q_type":1,"q_exchange_max":9999,"q_item":[[20770020,1,0]],"q_cost":[[21150002,4000]],"q_price":4000,"q_page1":2,"q_page2":4},
+"5":{"q_id":5,"q_type":1,"q_exchange_max":5,"q_item":[[20630001,100,0]],"q_cost":[[21150002,200]],"q_price":200,"q_page1":2,"q_page2":4},
+"6":{"q_id":6,"q_type":1,"q_exchange_max":10,"q_item":[[21050005,1,0]],"q_cost":[[21150002,100]],"q_price":100,"q_page1":2,"q_page2":4},
+"7":{"q_id":7,"q_type":1,"q_exchange_max":5,"q_item":[[21050006,1,0]],"q_cost":[[21150002,600]],"q_price":600,"q_page1":2,"q_page2":4},
+"____filedDesc":{"q_id":"序号","q_type":"兑换类型\n1=每日兑换；\n2=终身兑换；","q_exchange_max":"兑换次数上限","q_item":"道具","q_cost":"消耗","q_price":"兑换价格","q_page1":"所属分页\n1=法宝兑换；\n2=道具兑换","q_page2":"所属子分页\n1-人阶法宝；2-黄阶法宝；3-玄阶法宝；4-材料；5-称号","q_show_cond":"可见修真境界"},
+"____excelName":{"q_name":"龙魂聚灵.xlsx"}
+}

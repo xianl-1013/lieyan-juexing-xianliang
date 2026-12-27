@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_type":1,"q_question_num":20,"q_answer_sec":15,"q_result_sec":5},
+"2":{"q_id":2,"q_type":2,"q_min_day":4,"q_max_day":4,"q_reward_true":[[20020002,40000]]},
+"3":{"q_id":3,"q_type":2,"q_min_day":5,"q_max_day":29,"q_reward_true":[[20020002,50000]]},
+"4":{"q_id":4,"q_type":2,"q_min_day":30,"q_max_day":9999,"q_reward_true":[[20020002,60000]]},
+"____filedDesc":{"q_id":"序列ID","q_type":"类型","q_question_num":"题目数量","q_answer_sec":"答题时间","q_result_sec":"答案时间","q_min_day":"最小天数","q_max_day":"最大天数","q_reward_true":"答对奖励"},
+"____excelName":{"q_name":"JY-家园宴会-t_homeland_banquet.xlsx"}
+}

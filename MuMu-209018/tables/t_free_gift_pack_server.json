@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"type":1,"gift_id":1,"gift_name":"lybf_text_dw_01","ten_recharge_id":10005,"cost":[[20020002,880000]],"reward":[[20120105,1,0]],"model":[0,-50,1],"gift_name2":"限定称号"},
+"2":{"q_id":2,"type":1,"gift_id":2,"gift_name":"lybf_text_dw_02","ten_recharge_id":10006,"cost":[[20020002,1880000]],"reward":[[20250115,1,0]],"model":[6,-80,1],"gift_name2":"精美足迹"},
+"3":{"q_id":3,"type":1,"gift_id":3,"gift_name":"lybf_text_dw_03","ten_recharge_id":10007,"cost":[[20020002,2880000]],"reward":[[21260039,1,0]],"model":[6,-15,0.5],"gift_name2":"羽翼幻形"},
+"4":{"q_id":4,"type":2,"reward":[[430401900,1,0]]},
+"5":{"q_id":5,"type":3,"min_open_day":2,"max_open_day":18,"close_open_day":20},
+"____filedDesc":{"q_id":"q_id","type":"类型（1为0元购买配置，2为全部买完奖励，3为结束配置）","gift_id":"礼包id","gift_name":"礼包名字","ten_recharge_id":"需要完成十倍充值档位","cost":"消耗货币数量","reward":"奖励","model":"奖励[x轴,y轴,缩放]","model_role":"是否要附带人物外形展示\n[男模型，女模型]","gift_name2":"广播名字显示","min_open_day":"开服最小时间","max_open_day":"开服最大时间","close_open_day":"结束时间（按23点59分算）"},
+"____excelName":{"q_name":"大陆版本-开服活动.xlsx"}
+}

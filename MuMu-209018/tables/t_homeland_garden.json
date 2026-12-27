@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_steal_times":3,"q_vip_day":20,"q_reward_sec":86400,"q_vip_reward":[[23020009,1],[21010028,1],[20020002,2880000]],"q_daily_drop":[[9,100099],[20,100100],[40,100101],[9999,100102]],"q_order_id":10001,"q_pet_name":"大鹅","q_pet_reward_show":[[23020009,1],[21050006,1],[20640001,1],[21050004,1],[21010010,1],[20020002,1]],"q_find_back":[[0,5000],[1,5000]],"q_manure":23080001,"q_point":[114,85]},
+"____filedDesc":{"q_id":"序列ID","q_steal_times":"每日偷菜次数","q_vip_day":"特权时长(天)","q_reward_sec":"特权奖励间隔(秒)","q_vip_reward":"特权开通奖励","q_daily_drop":"特权每日奖励drop","q_order_id":"特权直购ID","q_pet_name":"宠物默认名称","q_pet_reward_show":"宠物旅行奖励展示","q_find_back":"宠物找回[数量,权重]","q_manure":"化肥物品code","q_point":"牧场初始坐标"},
+"____excelName":{"q_name":"JY-家园菜园-t_homeland_garden.xlsx"}
+}

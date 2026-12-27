@@ -1,0 +1,8 @@
+{
+"1":{"q_pet_union_code":1,"q_pet_union_name":"三界共存","q_pet_union_color":4,"q_include_pe_code":[3001,3003,3004],"q_attr":[[1,720000],[2,36000],[3,36000],[4,36000],[5,36000],[6,36000],[7,36000],[36,1080000],[423,200]],"q_server_day":1},
+"2":{"q_pet_union_code":2,"q_pet_union_name":"梦游灵虚","q_pet_union_color":4,"q_include_pe_code":[3007,3005,3006],"q_attr":[[1,720000],[2,36000],[3,36000],[4,36000],[5,36000],[6,36000],[7,36000],[36,1080000],[423,200]],"q_server_day":1},
+"3":{"q_pet_union_code":3,"q_pet_union_name":"诸神之巅","q_pet_union_color":5,"q_include_pe_code":[3002,3008,4001],"q_attr":[[42,5800],[43,5800],[44,5800],[45,5800],[423,400]],"q_server_day":1},
+"4":{"q_pet_union_code":4,"q_pet_union_name":"邪神降临","q_pet_union_color":7,"q_include_pe_code":[4002,4003,5001],"q_attr":[[42,12800],[43,12800],[44,12800],[45,12800],[423,800]],"q_server_day":1},
+"____filedDesc":{"q_pet_union_code":"羁绊code","q_pet_union_name":"宠物羁绊名称","q_pet_union_color":"羁绊品质","q_include_pe_code":"该羁绊包含的宠物code","q_attr":"羁绊激活属性","q_server_day":"开服天数显示"},
+"____excelName":{"q_name":"Z-战宠配置t_pet_base_config.xlsx"}
+}

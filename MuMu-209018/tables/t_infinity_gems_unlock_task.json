@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_task_id":1,"q_num":6,"q_star":7,"q_task_name":"深渊试炼","q_task_des":"灭世深渊二层","q_task_des2":"所有神戒达到7星","q_task_bg":"wxsttj_bg_beijing_01","q_task_title":"wxsttj_text_title_01","q_go_image":"wxsttj_text_btn_01","q_go_hyperlink":2408},
+"____filedDesc":{"q_id":"主键--无用","q_task_id":"任务ID","q_num":"需要戒指数量","q_star":"需要戒指星级","q_task_name":"任务标题","q_task_des":"解锁内容描述","q_task_des2":"解锁内容描述2","q_task_bg":"委托任务底图","q_task_title":"委托任务标题","q_go_image":"前往副本地图素材","q_go_hyperlink":"前往链接"},
+"____excelName":{"q_name":"W-无限手套升级.xlsx"}
+}

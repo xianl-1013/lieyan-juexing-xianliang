@@ -1,0 +1,13 @@
+{
+"53501":{"q_map_code":53501,"q_refresh_id":53501001,"q_min_mainland":11,"q_max_mainland":999,"q_sort":1,"q_show_condition":[[[11,0,11]]],"q_position":[-35,-40,1.2],"q_npc_id":120220001},
+"53502":{"q_map_code":53502,"q_refresh_id":53502001,"q_min_mainland":12,"q_max_mainland":999,"q_sort":2,"q_show_condition":[[[11,0,11]]],"q_position":[-20,-20,0.9],"q_npc_id":120240001},
+"53503":{"q_map_code":53503,"q_refresh_id":53503001,"q_min_mainland":13,"q_max_mainland":999,"q_sort":3,"q_show_condition":[[[11,0,11]]],"q_position":[-15,20,1.1],"q_npc_id":120250001},
+"53504":{"q_map_code":53504,"q_refresh_id":53504001,"q_min_mainland":14,"q_max_mainland":999,"q_sort":4,"q_show_condition":[[[11,0,12]]],"q_position":[5,22,1],"q_npc_id":120260001},
+"53505":{"q_map_code":53505,"q_refresh_id":53505001,"q_min_mainland":15,"q_max_mainland":999,"q_sort":5,"q_show_condition":[[[11,0,13]]],"q_position":[-20,0,0.9],"q_npc_id":120280001},
+"53506":{"q_map_code":53506,"q_refresh_id":53506001,"q_min_mainland":16,"q_max_mainland":999,"q_sort":6,"q_show_condition":[[[11,0,14]]],"q_position":[-15,20,0.75],"q_npc_id":120300001},
+"53507":{"q_map_code":53507,"q_refresh_id":53507001,"q_min_mainland":17,"q_max_mainland":999,"q_sort":7,"q_show_condition":[[[11,0,15]]],"q_position":[-10,40,0.9],"q_npc_id":120320001},
+"53508":{"q_map_code":53508,"q_refresh_id":53508001,"q_min_mainland":18,"q_max_mainland":999,"q_sort":8,"q_show_condition":[[[11,0,16]]],"q_position":[-15,30,1.2],"q_npc_id":120340001},
+"53509":{"q_map_code":53509,"q_refresh_id":53509001,"q_min_mainland":19,"q_max_mainland":999,"q_sort":9,"q_show_condition":[[[11,0,17]]],"q_position":[-15,30,1.2],"q_npc_id":120340001},
+"____filedDesc":{"q_map_code":"地图code","q_refresh_id":"boss刷新ID","q_min_mainland":"最小大陆数","q_max_mainland":"最大大陆数","q_sort":"boss等级(用于界面排序)","q_show_condition":"显示条件(用公用的条件类型)(达到多少大陆可见）","q_position":"怪物位置偏移[x,y,缩放],..]","q_npc_id":"入口npc"},
+"____excelName":{"q_name":"ZZ-主宰boss-t_dominant_boss.xlsx"}
+}

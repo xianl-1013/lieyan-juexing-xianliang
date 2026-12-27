@@ -1,0 +1,14 @@
+{
+"5201":{"q_ore_dress_pos":5201,"q_mining_title":0},
+"5202":{"q_ore_dress_pos":5202,"q_mining_title":0},
+"5203":{"q_ore_dress_pos":5203,"q_mining_title":11},
+"5204":{"q_ore_dress_pos":5204,"q_mining_title":11},
+"5205":{"q_ore_dress_pos":5205,"q_mining_title":21},
+"5206":{"q_ore_dress_pos":5206,"q_mining_title":21},
+"5207":{"q_ore_dress_pos":5207,"q_mining_title":31},
+"5208":{"q_ore_dress_pos":5208,"q_mining_title":31},
+"5209":{"q_ore_dress_pos":5209,"q_mining_title":41},
+"5210":{"q_ore_dress_pos":5210,"q_mining_title":41},
+"____filedDesc":{"q_ore_dress_pos":"矿石穿戴位置","q_mining_title":"需要矿工头衔等级"},
+"____excelName":{"q_name":"神匠矿藏.xlsx"}
+}

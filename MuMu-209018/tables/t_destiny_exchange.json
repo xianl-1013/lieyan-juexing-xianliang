@@ -1,0 +1,14 @@
+{
+"1":{"q_qid":1,"q_destiny_quality1_amount":3,"q_destiny_quality2_amount":0,"q_destiny_quality3_amount":0,"q_destiny_quality1_rate":6999,"q_destiny_quality2_rate":3000,"q_destiny_quality3_rate":0},
+"2":{"q_qid":2,"q_destiny_quality1_amount":2,"q_destiny_quality2_amount":1,"q_destiny_quality3_amount":0,"q_destiny_quality1_rate":4666,"q_destiny_quality2_rate":4933,"q_destiny_quality3_rate":400},
+"3":{"q_qid":3,"q_destiny_quality1_amount":2,"q_destiny_quality2_amount":0,"q_destiny_quality3_amount":1,"q_destiny_quality1_rate":4666,"q_destiny_quality2_rate":2000,"q_destiny_quality3_rate":3333},
+"4":{"q_qid":4,"q_destiny_quality1_amount":1,"q_destiny_quality2_amount":2,"q_destiny_quality3_amount":0,"q_destiny_quality1_rate":2333,"q_destiny_quality2_rate":6866,"q_destiny_quality3_rate":800},
+"5":{"q_qid":5,"q_destiny_quality1_amount":1,"q_destiny_quality2_amount":1,"q_destiny_quality3_amount":1,"q_destiny_quality1_rate":2333,"q_destiny_quality2_rate":3933,"q_destiny_quality3_rate":3733},
+"6":{"q_qid":6,"q_destiny_quality1_amount":1,"q_destiny_quality2_amount":0,"q_destiny_quality3_amount":2,"q_destiny_quality1_rate":2333,"q_destiny_quality2_rate":1000,"q_destiny_quality3_rate":6666},
+"7":{"q_qid":7,"q_destiny_quality1_amount":0,"q_destiny_quality2_amount":3,"q_destiny_quality3_amount":0,"q_destiny_quality1_rate":0,"q_destiny_quality2_rate":8799,"q_destiny_quality3_rate":1200},
+"8":{"q_qid":8,"q_destiny_quality1_amount":0,"q_destiny_quality2_amount":2,"q_destiny_quality3_amount":1,"q_destiny_quality1_rate":0,"q_destiny_quality2_rate":5866,"q_destiny_quality3_rate":4133},
+"9":{"q_qid":9,"q_destiny_quality1_amount":0,"q_destiny_quality2_amount":0,"q_destiny_quality3_amount":3,"q_destiny_quality1_rate":0,"q_destiny_quality2_rate":0,"q_destiny_quality3_rate":9999},
+"10":{"q_qid":10,"q_destiny_quality1_amount":0,"q_destiny_quality2_amount":1,"q_destiny_quality3_amount":2,"q_destiny_quality1_rate":0,"q_destiny_quality2_rate":2933,"q_destiny_quality3_rate":7066},
+"____filedDesc":{"q_qid":"主键--无用","q_destiny_quality1_amount":"中级命格数量（紫色）","q_destiny_quality2_amount":"高级命格数量（橙色）","q_destiny_quality3_amount":"超级命格数量（红色）","q_destiny_quality1_rate":"中级命格概率","q_destiny_quality2_rate":"高级命格概率","q_destiny_quality3_rate":"超级命格概率"},
+"____excelName":{"q_name":"M-命格配置.xlsx"}
+}

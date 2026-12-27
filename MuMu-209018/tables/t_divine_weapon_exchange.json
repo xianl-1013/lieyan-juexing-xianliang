@@ -1,0 +1,16 @@
+{
+"1":{"q_id":1,"q_reward":[[21800001,1]],"q_cost":[[21800013,500]],"q_limit_times":2,"q_sort_id":990},
+"2":{"q_id":2,"q_reward":[[21800002,1]],"q_cost":[[21800013,500]],"q_limit_times":2,"q_sort_id":980},
+"3":{"q_id":3,"q_reward":[[21800003,1]],"q_cost":[[21800013,500]],"q_limit_times":2,"q_visible_day":9,"q_sort_id":970},
+"4":{"q_id":4,"q_reward":[[21800004,1]],"q_cost":[[21800013,500]],"q_limit_times":2,"q_visible_day":14,"q_sort_id":960},
+"5":{"q_id":5,"q_reward":[[21800005,1]],"q_cost":[[21800013,500]],"q_limit_times":2,"q_visible_day":19,"q_sort_id":950},
+"6":{"q_id":6,"q_reward":[[21800006,1]],"q_cost":[[21800013,600]],"q_limit_times":2,"q_visible_day":24,"q_sort_id":940},
+"7":{"q_id":7,"q_reward":[[21800007,1]],"q_cost":[[21800013,600]],"q_limit_times":2,"q_visible_day":29,"q_sort_id":930},
+"8":{"q_id":8,"q_reward":[[21800008,1]],"q_cost":[[21800013,600]],"q_limit_times":2,"q_visible_day":34,"q_sort_id":920},
+"9":{"q_id":9,"q_reward":[[21800009,1]],"q_cost":[[21800013,600]],"q_limit_times":2,"q_visible_day":39,"q_sort_id":910},
+"10":{"q_id":10,"q_reward":[[21800010,1]],"q_cost":[[21800013,600]],"q_limit_times":2,"q_visible_day":44,"q_sort_id":900},
+"11":{"q_id":11,"q_reward":[[21800011,1]],"q_cost":[[21800013,5000]],"q_limit_times":1,"q_visible_day":59,"q_sort_id":890},
+"12":{"q_id":12,"q_reward":[[21800012,1]],"q_cost":[[21800013,5000]],"q_limit_times":1,"q_visible_day":79,"q_sort_id":880},
+"____filedDesc":{"q_id":"q_id（不能变，用来记录次数）","q_reward":"奖励","q_cost":"消耗","q_limit_times":"日限购数量","q_visible_day":"可见天数","q_sort_id":"排序"},
+"____excelName":{"q_name":"武道神兵兑换-t_divine_weapon_exchange.xlsx"}
+}

@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"q_min_day":1,"q_max_day":2,"q_time":3600},
+"2":{"q_id":2,"q_min_day":3,"q_max_day":4,"q_time":1800},
+"3":{"q_id":3,"q_min_day":5,"q_max_day":6,"q_time":900},
+"4":{"q_id":4,"q_min_day":7,"q_max_day":8,"q_time":600},
+"5":{"q_id":5,"q_min_day":9,"q_max_day":999,"q_time":300},
+"____filedDesc":{"q_id":"id","q_min_day":"最小天数","q_max_day":"最大天数","q_time":"防守保护期时间（秒）"},
+"____excelName":{"q_name":"M-谋定天下.xlsx"}
+}

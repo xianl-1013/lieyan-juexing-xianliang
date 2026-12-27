@@ -1,0 +1,16 @@
+{
+"1":{"q_id":1,"q_equip_type":141,"q_cost":[[414100100,1],[20020002,100000]],"q_hyperlink":2419},
+"2":{"q_id":2,"q_equip_type":142,"q_cost":[[414200100,1],[20020002,100000]],"q_hyperlink":2420},
+"3":{"q_id":3,"q_equip_type":143,"q_cost":[[414300100,1],[20020002,100000]],"q_hyperlink":2421},
+"4":{"q_id":4,"q_equip_type":144,"q_cost":[[414400100,1],[20020002,100000]],"q_hyperlink":2422},
+"5":{"q_id":5,"q_equip_type":145,"q_cost":[[414500100,1],[20020002,150000]],"q_hyperlink":2423},
+"6":{"q_id":6,"q_equip_type":146,"q_cost":[[414600100,1],[20020002,150000]],"q_hyperlink":2424},
+"7":{"q_id":7,"q_equip_type":147,"q_cost":[[414700100,1],[20020002,150000]],"q_hyperlink":2425},
+"8":{"q_id":8,"q_equip_type":148,"q_cost":[[414800100,1],[20020002,150000]],"q_hyperlink":2426},
+"9":{"q_id":9,"q_equip_type":149,"q_cost":[[414900100,1],[20020002,200000]],"q_hyperlink":2427},
+"10":{"q_id":10,"q_equip_type":150,"q_cost":[[415000100,1],[20020002,200000]],"q_hyperlink":2428},
+"11":{"q_id":11,"q_equip_type":151,"q_cost":[[415100100,1],[20020002,200000]],"q_hyperlink":2429},
+"12":{"q_id":12,"q_equip_type":152,"q_cost":[[415200100,1],[20020002,200000]],"q_hyperlink":2430},
+"____filedDesc":{"q_id":"编号","q_equip_type":"装备小类 EEquip","q_cost":"消耗","q_hyperlink":"合成跳转"},
+"____excelName":{"q_name":"AP-生肖附灵.xlsx"}
+}

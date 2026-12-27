@@ -1,0 +1,16 @@
+{
+"1":{"q_id":1,"q_task_id":1,"q_submit_id":1,"q_submit_cost":[[22400001,200]],"q_submit_attr":[[65,40000],[66,40000]]},
+"2":{"q_id":2,"q_task_id":1,"q_submit_id":2,"q_submit_cost":[[22400002,100]],"q_submit_attr":[[65,50000],[66,50000]]},
+"3":{"q_id":3,"q_task_id":1,"q_submit_id":3,"q_submit_cost":[[22400003,50]],"q_submit_attr":[[65,70000],[66,70000]]},
+"4":{"q_id":4,"q_task_id":2,"q_submit_id":1,"q_submit_cost":[[22400004,200]],"q_submit_attr":[[65,40000],[66,40000]]},
+"5":{"q_id":5,"q_task_id":2,"q_submit_id":2,"q_submit_cost":[[22400005,100]],"q_submit_attr":[[65,50000],[66,50000]]},
+"6":{"q_id":6,"q_task_id":2,"q_submit_id":3,"q_submit_cost":[[22400006,50]],"q_submit_attr":[[65,70000],[66,70000]]},
+"7":{"q_id":7,"q_task_id":3,"q_submit_id":1,"q_submit_cost":[[22400007,200]],"q_submit_attr":[[65,40000],[66,40000]]},
+"8":{"q_id":8,"q_task_id":3,"q_submit_id":2,"q_submit_cost":[[22400008,100]],"q_submit_attr":[[65,50000],[66,50000]]},
+"9":{"q_id":9,"q_task_id":3,"q_submit_id":3,"q_submit_cost":[[22400009,50]],"q_submit_attr":[[65,70000],[66,70000]]},
+"10":{"q_id":10,"q_task_id":4,"q_submit_id":1,"q_submit_cost":[[22400010,200]],"q_submit_attr":[[65,40000],[66,40000]]},
+"11":{"q_id":11,"q_task_id":4,"q_submit_id":2,"q_submit_cost":[[22400011,100]],"q_submit_attr":[[65,50000],[66,50000]]},
+"12":{"q_id":12,"q_task_id":4,"q_submit_id":3,"q_submit_cost":[[22400012,50]],"q_submit_attr":[[65,70000],[66,70000]]},
+"____filedDesc":{"q_id":"主键--无用","q_task_id":"任务ID","q_submit_id":"提交ID","q_submit_cost":"提交消耗","q_submit_attr":"提交属性"},
+"____excelName":{"q_name":"Z-装备洗练.xlsx"}
+}

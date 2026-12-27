@@ -1,0 +1,13 @@
+{
+"1":{"q_id":1,"sys_name":"冥王装备","sys_id":338,"sys_icon":"bq_icon_jingjitaozhuang","order":100,"hyperlink":[1793]},
+"2":{"q_id":2,"sys_name":"心魔技能","sys_id":293,"sys_icon":"bq_icon_tianshu","order":200,"hyperlink":[1894]},
+"3":{"q_id":3,"sys_name":"肉身成圣","sys_id":314,"sys_icon":"bq_icon_wushenchuanchen","order":300,"hyperlink":[1709]},
+"4":{"q_id":4,"sys_name":"国器之力","sys_id":317,"sys_icon":"bq_icon_guoqizl","order":400,"hyperlink":[1711]},
+"5":{"q_id":5,"sys_name":"宝物","sys_id":88,"sys_icon":"bq_icon_baowu","order":500,"hyperlink":[536]},
+"6":{"q_id":6,"sys_name":"装扮","sys_id":62,"sys_icon":"bq_icon_feijian","order":600,"all":1,"hyperlink":[2034]},
+"7":{"q_id":7,"sys_name":"神技","sys_id":189,"sys_icon":"bq_icon_dujiefeisheng","order":700,"all":1,"hyperlink":[1169]},
+"8":{"q_id":8,"sys_name":"逆天成神","sys_id":459,"sys_icon":"bq_icon_ntcs_01","order":33,"hyperlink":[2410]},
+"9":{"q_id":9,"sys_name":"血堕入魔","sys_id":460,"sys_icon":"bq_icon_xzrm_01","order":66,"hyperlink":[2411]},
+"____filedDesc":{"q_id":"唯一ID","sys_name":"系统枚举","sys_id":"条目开启系统ID","sys_icon":"系统名字","order":"顺序","all":"是否显示所有系统技能（默认0显示未激活，填1的系统显示玩家已有的）","hyperlink":"推荐提升途径"},
+"____excelName":{"q_name":"C-玩家对比_t_compare.xlsx"}
+}

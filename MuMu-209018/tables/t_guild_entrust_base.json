@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_entrust_num":3,"q_not_refresh":5,"q_free_num":3,"q_pay_refresh_cost":[[21,50]],"q_accept_entrust_num":3,"q_accept_entrust_max_num":6,"q_speed_cost":[[21,10]],"q_assist_interval_time":30,"q_assist_num":10,"q_entrust_assist_max_num":5,"q_entrust_weight":[[1,200],[5,200],[2,300],[3,500],[4,300]]},
+"____filedDesc":{"q_id":"配置id","q_entrust_num":"默认刷新行会委托个数(1.玩家每日0点会默认随机获得3个委托任务)","q_not_refresh":"不可刷新任务的星级 (2.玩家可以手动刷新非5星的任务，任务达到5星即不可刷新)","q_free_num":"免费刷新次数","q_pay_refresh_cost":"付费刷新消耗(单次)","q_pay_num":"付费刷新次数 (如果无限次 配置为0)","q_accept_entrust_num":"同时接受任务个数上限(3)","q_accept_entrust_max_num":"每日可接受委托的最大数","q_speed_cost":"加速委托消耗","q_assist_interval_time":"协助按钮点击频率(①请求协助按钮，每隔30秒可使用一次)","q_assist_num":"玩家每日协助次数上限","q_entrust_assist_max_num":"每个委托可接受最大协助次数 配置为0则不限制","q_entrust_weight":"委托刷新权重"},
+"____excelName":{"q_name":"HHWT行会-委托刷新-t_guild_entrust_base.xlsx"}
+}

@@ -1,0 +1,7 @@
+{
+"1010001":{"q_id":1010001,"q_content":101,"q_buy_sign":10201,"q_buy_type":2,"q_rmb_gift_Id":10201,"q_reward":[[20770079,2,0],[20640001,588,0],[20640005,80,0],[20020002,3000000,0]],"q_time_type":2,"q_times":1,"q_title_image":"hhbm_text_wnhgrx","q_min_open_day":1,"q_max_open_day":9999,"q_model":"effect/ui/1039124","q_model_position":[0,0,1]},
+"1010002":{"q_id":1010002,"q_content":101,"q_buy_sign":10102,"q_buy_type":1,"q_cost":[[20020002,2880000]],"q_reward":[[20830002,1,0],[21010020,1,0],[20640005,10,0],[20010082,15,0]],"q_time_type":1,"q_times":1,"q_title_image":"hhbm_text_40bei","q_min_open_day":1,"q_max_open_day":9999,"q_model":"effect/ui/1039125","q_model_position":[0,0,1]},
+"1010003":{"q_id":1010003,"q_content":101,"q_buy_sign":10103,"q_buy_type":1,"q_cost":[[20020002,6880000]],"q_reward":[[20830004,1,0],[21010023,1,0],[20640005,30,0],[20010082,30,0]],"q_time_type":1,"q_times":1,"q_title_image":"hhbm_text_100bei","q_min_open_day":1,"q_max_open_day":9999,"q_model":"effect/ui/1039126","q_model_position":[0,0,1]},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_content":"活动content","q_buy_sign":"购买标识","q_buy_type":"购买类型（1是道具购买，2是直购）","q_cost":"道具消耗","q_rmb_gift_Id":"直购ID","q_reward":"奖励内容","q_time_type":"限购类型（0为不限购,1为活动限购,2为日限购）","q_times":"限购次数（-1为不限购）","q_title_image":"素材名字","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数","client_ex":"超值必买标识","client_ex_tab":"标签页超值必买标识","q_model":"模型","q_model_position":"模型位置[x轴位置，y轴位置，缩放大小]"},
+"____excelName":{"q_name":"大陆版本--魂环活动.xlsx"}
+}

@@ -1,0 +1,8 @@
+{
+"10001":{"q_id":10001,"q_reincarnation_level":300,"q_reward":[[22350001,1,0],[20790143,8,0],[21050026,288,0],[21090002,30,0],[22070001,10,0],[21010049,1,0]],"q_name":"mghl_text_02","q_bqy":"mghl_text_minggetehui1"},
+"10002":{"q_id":10002,"q_reincarnation_level":600,"q_reward":[[22350001,1,0],[20790143,15,0],[21050026,588,0],[21090002,50,0],[22070001,20,0],[21010050,1,0]],"q_name":"mghl_text_02","q_bqy":"mghl_text_minggetehui2"},
+"10003":{"q_id":10003,"q_reincarnation_level":900,"q_reward":[[22350001,1,0],[21240091,5,0],[21050026,888,0],[21090002,80,0],[22070001,30,0],[21010056,1,0]],"q_name":"mghl_text_02","q_bqy":"mghl_text_minggetehui3"},
+"10004":{"q_id":10004,"q_reincarnation_level":1200,"q_reward":[[22350001,2,0],[20790145,1,0],[20770146,3,0],[21050026,1888,0],[22070001,50,0],[21010057,1,0]],"q_name":"mghl_text_02","q_bqy":"mghl_text_minggetehui4"},
+"____filedDesc":{"q_id":"礼包id","q_reincarnation_level":"轮回等级","q_reward":"礼包奖励","q_name":"slogan","q_bqy":"标签页素材"},
+"____excelName":{"q_name":"轮回等级礼包-t_reincarnation_level_gift.xlsx"}
+}

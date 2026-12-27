@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_soul_level":1,"q_skill":251010010,"q_client_str1":"激活所有剑魄","q_client_str2":"激活所有剑魄","q_client_str3":"激活所有剑魄，可激活剑魂之力"},
+"____filedDesc":{"q_id":"ID","q_soul_level":"最小等级限制","q_skill":"技能效果","q_client_str1":"用作套装弹窗的标题名字","q_client_str2":"用作套装激活弹窗上的标题名字","q_client_str3":"用作套装弹窗上的标题名字","q_client_str4":"用作套装弹窗中显示技能提升效果"},
+"____excelName":{"q_name":"F-飞剑.xlsx"}
+}

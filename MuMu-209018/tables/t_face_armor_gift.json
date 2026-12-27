@@ -1,0 +1,9 @@
+{
+"10003":{"q_id":10003,"q_open_day":1,"q_reward":[[21850041,1,0],[20750079,1,0],[21760001,10,0],[21010049,1,0],[20020001,12880000,0],[21840001,80,0]],"q_name":"mjhl_text_01","q_bqy":"mjhl_btn_text_th1"},
+"10004":{"q_id":10004,"q_face_armor_code":1020,"q_open_day":5,"q_reward":[[21850007,1,0],[21850017,1,0],[21850027,1,0],[21850037,1,0],[20750079,1,0],[21010050,1,0]],"q_name":"mjhl_text_01","q_bqy":"mjhl_btn_text_th2"},
+"10005":{"q_id":10005,"q_face_armor_code":1030,"q_open_day":12,"q_reward":[[21860004,1,0],[215800011,2,0],[21850041,1,0],[20770069,10,0],[21010056,1,0],[21090001,3888,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th3"},
+"10006":{"q_id":10006,"q_face_armor_code":1040,"q_open_day":20,"q_reward":[[21860005,1,0],[215800011,2,0],[21850041,1,0],[20770069,12,0],[21010056,1,0],[21090001,3888,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th4"},
+"10007":{"q_id":10007,"q_face_armor_code":1050,"q_open_day":30,"q_reward":[[21860006,1,0],[215800011,2,0],[21850041,1,0],[20770069,12,0],[21010056,1,0],[21090001,3888,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th5"},
+"____filedDesc":{"q_id":"礼包id","q_pre_id":"前置id","q_face_armor_code":"解锁面甲Code","q_open_day":"可见天数","q_reward":"礼包奖励","q_name":"slogan","q_bqy":"标签页素材"},
+"____excelName":{"q_name":"面甲礼包-t_face_armor_gift.xlsx"}
+}

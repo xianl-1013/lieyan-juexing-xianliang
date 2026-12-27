@@ -1,0 +1,8 @@
+{
+"10001":{"q_id":10001,"q_reward_show":[[20840036,1,0],[22070001,2,0],[21010020,1,0],[20020002,880000]],"q_reward_ex":[[20840040,1,0],[22500007,1,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th1"},
+"10002":{"q_id":10002,"q_reward_show":[[20840037,1,0],[22070001,5,0],[21010023,1,0],[21090001,388,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th1"},
+"10003":{"q_id":10003,"q_reward_show":[[20840038,1,0],[22070001,8,0],[21010025,1,0],[21090001,788,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th1"},
+"10004":{"q_id":10004,"q_reward_show":[[20840039,1,0],[22070001,15,0],[21010055,1,0],[21090001,1388,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th1"},
+"____filedDesc":{"q_id":"礼包id","q_reward_show":"礼包奖励（前端展示）","q_reward_ex":"额外奖励(全部购买完的奖励，配在第一个)","q_name":"slogan","q_bqy":"标签页素材","q_show_model":"右侧展示模型"},
+"____excelName":{"q_name":"图腾神庙特权礼包-t_totem_temple_boss_gift.xlsx"}
+}

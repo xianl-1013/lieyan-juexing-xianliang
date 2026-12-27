@@ -1,0 +1,14 @@
+{
+"518010001":{"q_refresh_id":518010001,"q_refresh":[518010001,518020001,518030001,518310001,518320001,518330001],"q_show_condition":1,"q_position":[-30,0,0.82],"q_Nrefresh_id":518010002,"q_name":"xxdl_btn_jingjie_01"},
+"518040001":{"q_refresh_id":518040001,"q_refresh":[518040001,518050001,518060001,518340001,518350001,518360001],"q_show_condition":1,"q_position":[-28,0,1.1],"q_Nrefresh_id":518040002,"q_name":"xxdl_btn_jingjie_02"},
+"518070001":{"q_refresh_id":518070001,"q_refresh":[518070001,518080001,518090001,518370001,518380001,518390001],"q_show_condition":1,"q_position":[-30,-30,1.1],"q_Nrefresh_id":518070002,"q_name":"xxdl_btn_jingjie_03"},
+"518100001":{"q_refresh_id":518100001,"q_refresh":[518100001,518110001,518120001],"q_show_condition":1,"q_position":[-35,0,0.85],"q_Nrefresh_id":518100002,"q_name":"xxdl_btn_jingjie_04"},
+"518130001":{"q_refresh_id":518130001,"q_refresh":[518130001,518140001,518150001],"q_show_condition":1,"q_position":[-30,0,0.95],"q_Nrefresh_id":518130002,"q_name":"xxdl_btn_jingjie_05"},
+"518160001":{"q_refresh_id":518160001,"q_refresh":[518160001,518170001,518180001],"q_show_condition":13,"q_position":[-30,0,1.1],"q_Nrefresh_id":518160002,"q_name":"xxdl_btn_jingjie_06"},
+"518190001":{"q_refresh_id":518190001,"q_refresh":[518190001,518200001,518210001],"q_show_condition":15,"q_position":[-30,0,1.1],"q_Nrefresh_id":518190002,"q_name":"xxdl_btn_jingjie_07"},
+"518220001":{"q_refresh_id":518220001,"q_refresh":[518220001,518230001,518240001],"q_show_condition":15,"q_position":[-33,0,0.85],"q_Nrefresh_id":518220002,"q_name":"xxdl_btn_jingjie_08"},
+"518250001":{"q_refresh_id":518250001,"q_refresh":[518250001,518260001,518270001],"q_show_condition":15,"q_position":[-30,0,1.1],"q_Nrefresh_id":518250002,"q_name":"xxdl_btn_jingjie_09"},
+"518280001":{"q_refresh_id":518280001,"q_refresh":[518280001,518290001,518300001],"q_show_condition":15,"q_position":[-28,0,1.2],"q_Nrefresh_id":518280002,"q_name":"xxdl_btn_jingjie_10"},
+"____filedDesc":{"q_refresh_id":"主键","q_refresh":"刷新id","q_show_condition":"显示条件(配置所需大陆等级)","q_position":"怪物位置偏移[x,y,缩放],..]","q_Nrefresh_id":"小怪刷新ID","q_name":"页签"},
+"____excelName":{"q_name":"JJ-境界boss-t_cultivation_boss.xlsx"}
+}

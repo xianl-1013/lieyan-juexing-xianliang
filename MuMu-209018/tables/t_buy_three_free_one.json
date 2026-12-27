@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_buy_sign":1000101,"q_buy_type":3,"q_times":1,"q_need_buy_times":3,"q_reward":[[20130008,1,0],[21260082,1,0],[21010048,1,0],[20020003,100000000,0]],"q_gift_name":"kflb_text_mflb"},
+"2":{"q_id":2,"q_buy_sign":1000102,"q_buy_type":1,"q_times":1,"q_cost":[[20020002,998000,0]],"q_reward":[[21050003,188,0],[21050001,200,0],[21050002,200,0],[20020003,5000000,0]],"q_gift_name":"kflb_text_yyjjdl"},
+"3":{"q_id":3,"q_buy_sign":1000103,"q_buy_type":1,"q_times":1,"q_cost":[[20020002,1980000,0]],"q_reward":[[21050003,388,0],[21050001,400,0],[21050002,400,0],[20020003,10000000,0]],"q_gift_name":"kflb_text_yyfsdl"},
+"4":{"q_id":4,"q_buy_sign":1000104,"q_buy_type":2,"q_times":1,"q_rmb_gift_Id":10010,"q_reward":[[21050003,1388,0],[20640001,388,0],[21050001,1000,0],[21050002,1000,0]],"q_gift_name":"kflb_text_yycchl"},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_buy_sign":"购买标识","q_buy_type":"购买类型（1是道具购买，2是直购，3是免费领取）","q_times":"限购次数","q_cost":"道具消耗","q_rmb_gift_Id":"直购ID","q_need_buy_times":"购买多少个其它礼包","q_reward":"奖励内容","q_gift_name":"礼包名字"},
+"____excelName":{"q_name":"买三送一.xlsx"}
+}

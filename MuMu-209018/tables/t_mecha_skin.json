@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"type":1,"skin_code":1,"name":"sjkl_text_sjkl","icon":"sjkl_icon_sjkl","sort":1,"boss_switch_model":7000030},
+"____filedDesc":{"q_id":"序号","type":"类型：1初始机，2皮肤机","skin_code":"皮肤code","name":"名字","icon":"傀儡立绘","sort":"排序值越小优先级越高","boss_switch_model":"战斗切换外观"},
+"____excelName":{"q_name":"M-机甲傀儡Mecha.xlsx"}
+}

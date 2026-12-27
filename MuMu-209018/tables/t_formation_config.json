@@ -1,0 +1,16 @@
+{
+"10101":{"q_formation_code":10101,"q_name":"金御阵","q_array_diagram_code":101,"q_activate_type":1,"q_formation_icon":"zf_icon_10101","q_formation_name":"zf_name_10101"},
+"10102":{"q_formation_code":10102,"q_name":"鱼鳞阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,3],[20020002,1000000]],"q_pre_formation_code":10101,"q_formation_icon":"zf_icon_10102","q_formation_name":"zf_name_10102"},
+"10103":{"q_formation_code":10103,"q_name":"六花阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,3],[20020002,1000000]],"q_pre_formation_code":10102,"q_formation_icon":"zf_icon_10103","q_formation_name":"zf_name_10103"},
+"10104":{"q_formation_code":10104,"q_name":"鹤翼阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,3],[20020002,1000000]],"q_pre_formation_code":10103,"q_formation_icon":"zf_icon_10104","q_formation_name":"zf_name_10104"},
+"10105":{"q_formation_code":10105,"q_name":"锋矢阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,4],[20020002,1500000]],"q_pre_formation_code":10104,"q_formation_icon":"zf_icon_10105","q_formation_name":"zf_name_10105"},
+"10106":{"q_formation_code":10106,"q_name":"麒麟阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,4],[20020002,1500000]],"q_pre_formation_code":10105,"q_formation_icon":"zf_icon_10106","q_formation_name":"zf_name_10106"},
+"10107":{"q_formation_code":10107,"q_name":"雷犀阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,4],[20020002,1500000]],"q_pre_formation_code":10106,"q_formation_icon":"zf_icon_10107","q_formation_name":"zf_name_10107"},
+"10108":{"q_formation_code":10108,"q_name":"狂狮阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,5],[20020002,1500000]],"q_pre_formation_code":10107,"q_formation_icon":"zf_icon_10108","q_formation_name":"zf_name_10108"},
+"10109":{"q_formation_code":10109,"q_name":"天蝎阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,5],[20020002,2000000]],"q_pre_formation_code":10108,"q_formation_icon":"zf_icon_10109","q_formation_name":"zf_name_10109"},
+"10110":{"q_formation_code":10110,"q_name":"苍熊阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,5],[20020002,2000000]],"q_pre_formation_code":10109,"q_formation_icon":"zf_icon_10110","q_formation_name":"zf_name_10110"},
+"10111":{"q_formation_code":10111,"q_name":"天狼阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,6],[20020002,2000000]],"q_pre_formation_code":10110,"q_formation_icon":"zf_icon_10111","q_formation_name":"zf_name_10111"},
+"10112":{"q_formation_code":10112,"q_name":"玄龟阵","q_array_diagram_code":101,"q_activate_type":2,"q_activate_cost":[[22710001,6],[20020002,2000000]],"q_pre_formation_code":10111,"q_formation_icon":"zf_icon_10112","q_formation_name":"zf_name_10112"},
+"____filedDesc":{"q_formation_code":"阵法编号","q_name":"名字","q_array_diagram_code":"属于阵图编码","q_activate_type":"激活类型，1是开系统默认激活，2是道具激活","q_activate_cost":"激活道具消耗","q_pre_formation_code":"上一个需要满足的阵法Code","q_formation_icon":"阵法图标(列表的icon)","q_formation_name":"阵法名称素材"},
+"____excelName":{"q_name":"阵法配置.xlsx"}
+}

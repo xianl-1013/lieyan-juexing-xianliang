@@ -1,0 +1,10 @@
+{
+"1":{"q_id":1,"q_from_map":153401,"q_from_x":26,"q_from_y":161,"q_from_range":1,"q_to_map":153401,"q_to_x":78,"q_to_y":118,"q_rotation":1,"q_camp":1,"q_delivery_name":"传送","q_res":1067218,"q_tower_refreshid":153401001,"q_out_skin":1067220},
+"2":{"q_id":2,"q_from_map":153401,"q_from_x":26,"q_from_y":161,"q_from_range":1,"q_to_map":153401,"q_to_x":62,"q_to_y":131,"q_rotation":1,"q_camp":1,"q_delivery_name":"传送","q_res":1067218,"q_tower_refreshid":-153401001,"q_out_skin":1067220},
+"3":{"q_id":3,"q_from_map":153401,"q_from_x":161,"q_from_y":40,"q_from_range":5,"q_to_map":153401,"q_to_x":108,"q_to_y":89,"q_rotation":5,"q_camp":2,"q_delivery_name":"传送","q_res":1067219,"q_tower_refreshid":153401010,"q_out_skin":1067221},
+"4":{"q_id":4,"q_from_map":153401,"q_from_x":161,"q_from_y":40,"q_from_range":5,"q_to_map":153401,"q_to_x":124,"q_to_y":74,"q_rotation":5,"q_camp":2,"q_delivery_name":"传送","q_res":1067219,"q_tower_refreshid":-153401010,"q_out_skin":1067221},
+"5":{"q_id":5,"q_from_map":153401,"q_from_x":81,"q_from_y":91,"q_from_range":3,"q_to_map":153401,"q_to_x":103,"q_to_y":110,"q_rotation":7,"q_delivery_name":"传送","q_res":1067222,"q_cd_id":100},
+"6":{"q_id":6,"q_from_map":153401,"q_from_x":106,"q_from_y":113,"q_from_range":7,"q_to_map":153401,"q_to_x":83,"q_to_y":93,"q_rotation":3,"q_delivery_name":"传送","q_res":1067222,"q_cd_id":100},
+"____filedDesc":{"q_id":"唯一索引","q_from_map":"出发点地图id","q_from_x":"出发点横坐标（像素）","q_from_y":"出发点纵坐标（像素）","q_from_range":"出发点的有效半径（像素）","q_to_map":"目的地地图id（像素）","q_to_x":"目的地横坐标（像素）","q_to_y":"目的地纵坐标（像素）","q_rotation":"传送后的朝向","q_copy_id":"传入的副本","q_camp":"阵营","q_delivery_name":"第一命名:如果该名字不为空,则传送点显示为改名字,为空则读取q_to_map地图名字","q_res":"资源(传送阵的特效都是统一的特效，传送阵上方的称号标题用scenemapname文件夹中的素材，素材可通过q_to_map.png找到)","q_hide_body":"隐藏身体特效","q_tower_refreshid":"摧毁塔后出现传送阵","q_cd_id":"公用CD传送阵（关联的配一样）","q_out_skin":"传送阵出口资源"},
+"____excelName":{"q_name":"M-moba配置t_hextech_base.xlsx"}
+}

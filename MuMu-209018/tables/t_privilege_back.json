@@ -1,0 +1,13 @@
+{
+"1000":{"q_id":1000,"q_content":1,"q_system_id":373,"q_min_day":60,"q_max_day":100,"q_sort":100000},
+"2000":{"q_id":2000,"q_content":1,"q_system_id":395,"q_min_day":70,"q_max_day":100,"q_sort":90000},
+"3000":{"q_id":3000,"q_content":1,"q_system_id":405,"q_min_day":80,"q_max_day":100,"q_sort":80000},
+"4000":{"q_id":4000,"q_content":1,"q_system_id":414,"q_min_day":90,"q_max_day":100,"q_sort":70000},
+"5000":{"q_id":5000,"q_content":100,"q_system_id":373,"q_min_day":60,"q_max_day":9999,"q_sort":100000},
+"6000":{"q_id":6000,"q_content":100,"q_system_id":395,"q_min_day":70,"q_max_day":9999,"q_sort":90000},
+"7000":{"q_id":7000,"q_content":100,"q_system_id":405,"q_min_day":80,"q_max_day":9999,"q_sort":80000},
+"8000":{"q_id":8000,"q_content":100,"q_system_id":414,"q_min_day":90,"q_max_day":9999,"q_sort":70000},
+"9000":{"q_id":9000,"q_content":100,"q_system_id":456,"q_min_day":160,"q_max_day":9999,"q_sort":60000},
+"____filedDesc":{"q_id":"ID","q_content":"活动content","q_system_id":"系统ID","q_min_day":"开启最小天数","q_max_day":"开启最大天数","q_sort":"排序"},
+"____excelName":{"q_name":"特权返场-t_privilege_back.xlsx"}
+}

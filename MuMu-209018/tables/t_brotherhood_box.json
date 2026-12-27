@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_buy_id":10001,"q_first_reward":[[406700001,1,0],[20110180,1,0],[23070002,3,0]],"q_every_day_reward":[[23060001,1,0],[23070001,5,0]],"q_remain_day":20},
+"____filedDesc":{"q_id":"序号","q_buy_id":"直购id","q_first_reward":"首次奖励","q_every_day_reward":"每日奖励","q_remain_day":"开通后持续多少天"},
+"____excelName":{"q_name":"结义系统.xlsx"}
+}

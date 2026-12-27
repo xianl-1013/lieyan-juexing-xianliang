@@ -1,0 +1,5 @@
+{
+"100100":{"q_id":100100,"q_first_money":100,"q_first_seed":[[22600001,3,0,0]],"q_first_field":5,"q_total_field":9,"q_plant_times":16,"q_watering":6,"q_steal_times":3,"q_steal_entry":3030,"q_time_entry":0,"q_watering_entry":3040,"q_special_entry":1060,"q_fertilizing_entry":3050,"q_immunity_rate":10000,"q_dog_field":9,"q_dog_reward":[[20130018,1,0],[21010023,1,0],[20640001,388,0]],"q_dog_reward_ex":[[20020002,880000,0],[22600003,1,0],[22600006,1,0],[22600008,1,0],[22600010,1,0],[22600012,1,0]],"q_dog_reward_ex1":[20020002],"q_num_water":2,"q_num_steal":[3,5]},
+"____filedDesc":{"q_id":"ID，不能随意改","q_first_money":"开启时资金","q_first_seed":"开启时赠送种子([][][])","q_first_field":"开启时农田数量","q_total_field":"总农田数量","q_plant_times":"每日种植次数","q_watering":"每日浇水次数","q_steal_times":"每日偷菜次数","q_steal_entry":"被他人采摘果实词条id","q_time_entry":"6点、18点概率获得词条id","q_watering_entry":"被他人浇水词条id","q_special_entry":"特殊词条(巨大)","q_fertilizing_entry":"施肥词条id","q_immunity_rate":"免疫概率万分比","q_dog_field":"狗子农田id","q_dog_reward":"狗子开通奖励","q_dog_reward_ex":"狗子开通奖励（每日","q_dog_reward_ex1":"狗子开通奖励显示必得","q_num_water":"浇水生机词条最大数量","q_num_steal":"偷取被窃词条数量开通狗子/未开通狗子"},
+"____excelName":{"q_name":"H-家园农场.xlsx"}
+}

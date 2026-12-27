@@ -1,0 +1,5 @@
+{
+"1":{"id":1,"q_explore_times":[3,28800],"q_help_shorten":1000,"q_protect":120,"q_preempt_protect":300,"q_preempt_fail":120,"q_reward_interval":300,"q_help_num":4,"q_open_time":[10,25],"q_high_explore":[[9999,3]],"q_preempt_point":[[37,15,5],[15,37,1]]},
+"____filedDesc":{"id":"唯一索引","q_explore_times":"探索次数","q_help_shorten":"协助缩短时间万分比","q_protect":"保护状态时间","q_preempt_protect":"抢占后保护时间","q_preempt_fail":"抢占失败cd","q_reward_interval":"时长奖励间隔","q_help_num":"协助人数数量","q_open_time":"活动开放时间","q_high_explore":"高级资源点刷新数量(格式：[[活跃最大人数,高级资源点数量]])","q_preempt_point":"抢占房间进入坐标(格式:[[主人坐标x,y,朝向],[抢占者坐标x,y,朝向]])"},
+"____excelName":{"q_name":"WK-挖矿(洞天福地)-t_paleozoic_base.xlsx"}
+}

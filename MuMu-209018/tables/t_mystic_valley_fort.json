@@ -1,0 +1,7 @@
+{
+"1":{"id":1,"fort_type":1,"name":"狂龙前哨","refresh_boss":1507010001,"image":"lzhd_bg_lyqs","name_image":"lzhd_text_lyqs","q_revive_point":[85,26,5]},
+"2":{"id":2,"fort_type":2,"name":"猛虎前哨","refresh_boss":1507010002,"image":"lzhd_bg_hxqs","name_image":"lzhd_text_hxqs","q_revive_point":[76,152,1]},
+"3":{"id":3,"fort_type":3,"name":"纷争之地","refresh_boss":1507010003,"image":"lzhd_bg_fzzd","name_image":"lzhd_text_fzzd","q_revive_point":[100,86,6]},
+"____filedDesc":{"id":"唯一索引","fort_type":"据点类型 1小据点 2小据点 3大据点","name":"据点名字","refresh_boss":"刷新的怪物refreshId[[最大世界等级,refreshId],[最大世界等级,refreshId]...]","image":"据点图标","name_image":"据点美术字","q_revive_point":"据点相邻复活点"},
+"____excelName":{"q_name":"L-龙争虎斗.xlsx"}
+}

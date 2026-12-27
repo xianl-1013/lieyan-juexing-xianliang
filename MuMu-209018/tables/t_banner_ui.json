@@ -1,0 +1,7 @@
+{
+"100":{"q_content":100,"q_type":1,"q_code":5001,"q_framework":49},
+"200":{"q_content":200,"q_type":2,"q_code":6001,"q_framework":49},
+"300":{"q_content":300,"q_type":3,"q_code":6005},
+"____filedDesc":{"q_content":"活动content","q_type":"1是天神，2是魂环，3是飞剑","q_code":"轮换id或道具code","q_framework":"活动轮换UI框架\n活动banner弹窗UI","q_code_ex":"特殊用展示二轮大奖主屋"},
+"____excelName":{"q_name":"T-通用轮换活动UI-t_activity_ui.xlsx"}
+}

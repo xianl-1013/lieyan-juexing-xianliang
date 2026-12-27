@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_centre_refreshId":1516010001,"q_centre_buff_attr":[[386,1000],[387,1500],[405,1500]],"q_centre_buff_attr_2":[[386,1000],[387,1500],[405,1500]],"q_this_buff_attr":[[386,750],[387,1000]],"q_other_buff_attr":[[386,750],[387,1000]],"q_centre_time":85500,"q_this_time":85500,"q_other_time":85500},
+"____filedDesc":{"q_id":"id","q_centre_refreshId":"中央refreshId","q_centre_buff_attr":"中央buff属性","q_centre_buff_attr_2":"中央buff属性（开卧龙后）","q_this_buff_attr":"本服buff属性","q_other_buff_attr":"他服buff属性","q_centre_time":"中央持续时间（秒）","q_this_time":"本服持续时间（秒）","q_other_time":"他服持续时间（秒）"},
+"____excelName":{"q_name":"S-神龙战场.xlsx"}
+}

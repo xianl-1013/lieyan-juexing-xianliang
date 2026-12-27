@@ -1,0 +1,12 @@
+{
+"1010001":{"q_id":1010001,"q_content":101,"q_buy_sign":101011,"q_rmb_gift_Id":101011,"q_reward":[[20640005,100,0],[21010025,1,0],[20020001,1880000,0]],"q_times":1,"q_title_image":"hhhl_icon_02","q_cashback":"hdjb_text_zk_06","q_min_open_day":1,"q_max_open_day":9999},
+"1010002":{"q_id":1010002,"q_content":101,"q_buy_sign":101012,"q_rmb_gift_Id":101012,"q_reward":[[20640005,160,0],[21010055,1,0],[20020001,2880000,0]],"q_times":1,"q_title_image":"hhhl_icon_03","q_cashback":"hdjb_text_zk_07","q_min_open_day":1,"q_max_open_day":9999},
+"1010003":{"q_id":1010003,"q_content":101,"q_buy_sign":101013,"q_rmb_gift_Id":101013,"q_reward":[[20640005,300,0],[21010048,1,0],[20020001,5880000,0]],"q_times":1,"q_title_image":"hhhl_icon_04","q_cashback":"hdjb_text_zk_08","q_min_open_day":1,"q_max_open_day":9999},
+"1010004":{"q_id":1010004,"q_content":101,"q_buy_sign":101014,"q_rmb_gift_Id":101014,"q_reward":[[20640005,500,0],[21010049,1,0],[20020001,8880000,0]],"q_times":1,"q_title_image":"hhhl_icon_05","q_cashback":"hdjb_text_zk_09","q_min_open_day":1,"q_max_open_day":9999},
+"1010005":{"q_id":1010005,"q_content":101,"q_buy_sign":101015,"q_rmb_gift_Id":101015,"q_reward":[[20640005,500,0],[21010049,1,0],[20020001,8880000,0]],"q_times":1,"q_title_image":"hhhl_icon_05","q_cashback":"hdjb_text_zk_09","q_min_open_day":1,"q_max_open_day":9999},
+"1010006":{"q_id":1010006,"q_content":101,"q_buy_sign":101016,"q_rmb_gift_Id":101016,"q_reward":[[20640005,850,0],[21010050,1,0],[20020001,13880000,0]],"q_times":1,"q_title_image":"hhhl_icon_07","q_min_open_day":1,"q_max_open_day":9999},
+"1010007":{"q_id":1010007,"q_content":101,"q_buy_sign":101017,"q_rmb_gift_Id":101017,"q_reward":[[20640005,850,0],[21010050,1,0],[20020001,13880000,0]],"q_times":1,"q_title_image":"hhhl_icon_07","q_min_open_day":1,"q_max_open_day":9999},
+"1010008":{"q_id":1010008,"q_content":101,"q_buy_sign":101018,"q_rmb_gift_Id":101018,"q_reward":[[20640005,1280,0],[21010056,1,0],[20020001,18880000,0]],"q_times":1,"q_title_image":"hhhl_icon_08","q_min_open_day":1,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_content":"活动content","q_buy_sign":"购买标识","q_rmb_gift_Id":"直购ID","q_reward":"奖励内容","q_times":"限购次数（-1为不限购）","q_title_image":"素材底","q_title_image_ex":"序列帧底","q_cashback":"返利倍数角标","model":"奖励[x轴,y轴,缩放]","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"大陆版本--魂环活动.xlsx"}
+}

@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_equip_type":10,"q_equip_id":1,"q_cost_item":[[20110197,1]],"q_currency_cost":1},
+"____filedDesc":{"q_id":"配置唯一id","q_equip_type":"神装类型（EEquipType）","q_equip_id":"兑换装备","q_cost_item":"消耗道具","q_currency_cost":"消耗元宝"},
+"____excelName":{"q_name":"G-神装.xlsx"}
+}

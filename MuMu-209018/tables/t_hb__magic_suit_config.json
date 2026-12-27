@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_magic_level":5,"q_attr_client_desc":"全<color=#ed9814>5阶</color>可获得：<color=#ff4ab9>PK减免</color>+20%"},
+"2":{"q_id":2,"q_magic_level":10,"q_attr_client_desc":"全<color=#ed9814>10阶</color>可获得：<color=#ff4ab9>PK减免</color>+30%"},
+"3":{"q_id":3,"q_magic_level":15,"q_attr_client_desc":"全<color=#ed9814>15阶</color>可获得：<color=#ff4ab9>PK减免</color>+40%"},
+"4":{"q_id":4,"q_magic_level":20,"q_attr_client_desc":"全<color=#ed9814>20阶</color>可获得：抵挡<color=#1ac708>100%</color>的倍攻伤害"},
+"____filedDesc":{"q_id":"ID","q_magic_level":"神兵等级限制","q_attr_client_desc":"属性客户端描述"},
+"____excelName":{"q_name":"S-圣兽.xlsx"}
+}

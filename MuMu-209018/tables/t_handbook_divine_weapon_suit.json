@@ -1,0 +1,6 @@
+{
+"100010":{"q_suit_id":100010,"q_star":0,"q_num":6,"q_attr":[[42,8800],[194,8800]],"q_suit_name":"失落神兵","q_broadcast_key":1},
+"100020":{"q_suit_id":100020,"q_star":0,"q_num":12,"q_attr":[[67,18800]],"q_suit_name":"失落神兵","q_broadcast_key":2},
+"____filedDesc":{"q_suit_id":"ID--不能改","q_star":"星级(激活为0星","q_num":"件数条件","q_attr":"属性","q_suit_name":"套装尾缀名","q_broadcast_key":"触发广播key，这里填尾缀1/2/3，key用handbook_divine_weapon_suit+数字"},
+"____excelName":{"q_name":"TZ-图鉴-t_handbook.xlsx"}
+}

@@ -1,0 +1,13 @@
+{
+"23020001":{"q_seed_id":23020001,"q_color":2,"q_grow_time":7200,"q_steal_limit":2,"q_protect_time":60,"q_product":[[23030001,5,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001001,"q_refresh_id_ex":154001001,"q_order":100,"q_model_ui":[0,89,0.8]},
+"23020002":{"q_seed_id":23020002,"q_color":2,"q_grow_time":7200,"q_steal_limit":2,"q_protect_time":60,"q_product":[[23030002,5,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001002,"q_refresh_id_ex":154001002,"q_order":200,"q_model_ui":[0,58,0.6]},
+"23020003":{"q_seed_id":23020003,"q_color":3,"q_grow_time":14400,"q_steal_limit":2,"q_protect_time":120,"q_product":[[23030003,5,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001003,"q_refresh_id_ex":154001003,"q_order":300,"q_model_ui":[18,121,0.9]},
+"23020004":{"q_seed_id":23020004,"q_color":3,"q_grow_time":14400,"q_steal_limit":2,"q_protect_time":120,"q_product":[[23030004,5,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001004,"q_refresh_id_ex":154001004,"q_order":400,"q_model_ui":[0,124,1]},
+"23020005":{"q_seed_id":23020005,"q_color":4,"q_grow_time":28800,"q_steal_limit":2,"q_protect_time":180,"q_product":[[23030005,4,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001005,"q_refresh_id_ex":154001005,"q_order":500,"q_model_ui":[27,49,1.2]},
+"23020006":{"q_seed_id":23020006,"q_color":4,"q_grow_time":28800,"q_steal_limit":2,"q_protect_time":180,"q_product":[[23030006,4,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001006,"q_refresh_id_ex":154001006,"q_order":600,"q_model_ui":[10,167,1]},
+"23020007":{"q_seed_id":23020007,"q_color":5,"q_grow_time":36000,"q_steal_limit":1,"q_protect_time":180,"q_product":[[23030007,3,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001007,"q_refresh_id_ex":154001007,"q_order":700,"q_model_ui":[0,187,1]},
+"23020008":{"q_seed_id":23020008,"q_color":5,"q_grow_time":36000,"q_steal_limit":1,"q_protect_time":180,"q_product":[[23030008,3,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001008,"q_refresh_id_ex":154001008,"q_order":800,"q_model_ui":[0,184,1]},
+"23020009":{"q_seed_id":23020009,"q_color":7,"q_grow_time":14400,"q_steal_limit":1,"q_protect_time":60,"q_product":[[23030009,3,0]],"q_steal_rate":[[1,10000]],"q_refresh_id":154001009,"q_refresh_id_ex":154001009,"q_order":900,"q_model_ui":[0,149,1]},
+"____filedDesc":{"q_seed_id":"种子ID(和道具ID一样)","q_color":"品质","q_grow_time":"成熟时长(秒)","q_steal_limit":"被偷数量上限","q_protect_time":"成熟保护期(秒)","q_product":"产出果实数量[itemCode,数量]","q_steal_rate":"偷取数量权重[数量,权值]","q_refresh_id":"植物刷新ID","q_refresh_id_ex":"植物刷新ID(伴侣)","q_order":"排序","q_desc":"被偷描述","q_model_ui":"界面气泡位置和模型缩放"},
+"____excelName":{"q_name":"JY-家园菜园-t_homeland_garden.xlsx"}
+}

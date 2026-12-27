@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_level":1,"q_cost":[20460001,1],"q_times":0,"q_resource":300,"q_exp":80},
+"2":{"q_id":2,"q_level":2,"q_cost":[20020002,20000],"q_times":3,"q_resource":200,"q_exp":40},
+"3":{"q_id":3,"q_level":3,"q_cost":[20020004,100000],"q_times":3,"q_resource":100,"q_exp":10},
+"____filedDesc":{"q_id":"id","q_level":"奖励档次","q_cost":"消耗数量[itemCode,num]...","q_times":"捐献次数（不限次数则填空）","q_resource":"行会\n个人贡献值","q_exp":"行会\n行会经验值"},
+"____excelName":{"q_name":"HH-行会等级表-t_guild_level.xlsx"}
+}

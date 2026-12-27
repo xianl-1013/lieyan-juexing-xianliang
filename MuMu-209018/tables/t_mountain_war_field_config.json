@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"q_map_code":151701,"q_field_level":3,"q_base_camp":1,"q_need_score":80,"q_field_name":"西岗哨","q_next_codes":[151703,151704],"q_belong_reward":[[20120036,1],[21010010,12],[20020002,500000],[20790024,1]]},
+"2":{"q_id":2,"q_map_code":151702,"q_field_level":3,"q_base_camp":2,"q_need_score":80,"q_field_name":"东岗哨","q_next_codes":[151703,151704],"q_belong_reward":[[21010010,10],[20020002,500000],[20790024,1]]},
+"3":{"q_id":3,"q_map_code":151703,"q_field_level":2,"q_need_score":80,"q_field_name":"北营寨","q_next_codes":[151701,151702],"q_belong_reward":[[21010010,10],[20020002,450000]]},
+"4":{"q_id":4,"q_map_code":151704,"q_field_level":2,"q_need_score":80,"q_field_name":"南营寨","q_next_codes":[151701,151702],"q_belong_reward":[[21010010,8],[20020002,400000]]},
+"5":{"q_id":5,"q_map_code":151705,"q_field_level":1,"q_need_score":80,"q_field_name":"卧龙山庄","q_next_codes":[151703,151704],"q_belong_reward":[[21010010,6],[20020002,350000]],"q_gaobao_attr":[[401,1000]]},
+"____filedDesc":{"q_id":"id","q_map_code":"地图code","q_field_level":"领地level 1高级争夺2中级争夺3低级争夺","q_base_camp":"阵营1或者2 低级争夺才需要配","q_need_score":"获得归属所需阵营积分","q_field_name":"领地名字","q_next_codes":"连接的领地code,格式：mapCode1,mapCode2..","q_belong_reward":"归属奖励","q_gaobao_attr":"处于地图时额外属性"},
+"____excelName":{"q_name":"W-卧龙山庄t_mountain_war_config.xlsx"}
+}

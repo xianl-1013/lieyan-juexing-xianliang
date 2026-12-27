@@ -1,0 +1,13 @@
+{
+"1":{"q_qid":1,"q_skill_pos":3,"q_level":1,"q_skill_code":611020010,"q_cost":[[23390011,1]],"q_title":"hwjn_text_chaojigongsu_01"},
+"2":{"q_qid":2,"q_skill_pos":3,"q_level":2,"q_skill_code":611020020,"q_cost":[[23390012,1]],"q_title":"hwjn_text_chaojigongsu_02"},
+"3":{"q_qid":3,"q_skill_pos":4,"q_level":1,"q_skill_code":611030010,"q_cost":[[23390021,1]],"q_title":"hwjn_text_chaojiqiege_01"},
+"4":{"q_qid":4,"q_skill_pos":4,"q_level":2,"q_skill_code":611030020,"q_cost":[[23390022,1]],"q_title":"hwjn_text_chaojiqiege_02"},
+"5":{"q_qid":5,"q_skill_pos":2,"q_level":1,"q_skill_code":611010010,"q_cost":[[23390001,1]],"q_title":"hwjn_text_chaojishanghai_02"},
+"7":{"q_qid":7,"q_skill_pos":1,"q_level":1,"q_skill_code":611040010,"q_cost":[[23390031,1]],"q_title":"hwjn_text_daluyazhi_01"},
+"8":{"q_qid":8,"q_skill_pos":1,"q_level":2,"q_skill_code":611040020,"q_cost":[[23390032,1]],"q_title":"hwjn_text_daluyazhi_01"},
+"9":{"q_qid":9,"q_skill_pos":1,"q_level":3,"q_skill_code":611040030,"q_cost":[[23390033,1]],"q_title":"hwjn_text_daluyazhi_01"},
+"10":{"q_qid":10,"q_skill_pos":1,"q_level":4,"q_skill_code":611040040,"q_cost":[[23390034,1]],"q_title":"hwjn_text_daluyazhi_02"},
+"____filedDesc":{"q_qid":"q_id--无用","q_skill_pos":"技能位置","q_level":"等级","q_skill_code":"对应技能Code","q_cost":"消耗","q_title":"技能弹窗标题(viewTitle)"},
+"____excelName":{"q_name":"Z-战宠装备配置.xlsx"}
+}

@@ -1,0 +1,10 @@
+{
+"533011051":{"q_refresh_id":533011051,"q_refresh":[533011051,533012051,533013051],"q_show_condition":18,"q_position":[[-8.5,-180,0.8],[10,-70,0.6],[30,-220,0.9]],"q_lvl_res":["ntcs_icon_text_sg_1","ntcs_icon_text_sg_2","ntcs_icon_text_sg_3"],"q_Nrefresh_id":534063050,"q_name":"smboss_yq_bg_spjt"},
+"533021051":{"q_refresh_id":533021051,"q_refresh":[533021051,533022051,533023051],"q_show_condition":18,"q_position":[[-20,-180,1.1],[10,-70,1],[30,-170,0.8]],"q_lvl_res":["ntcs_icon_text_sg_4","ntcs_icon_text_sg_5","ntcs_icon_text_sg_6"],"q_Nrefresh_id":534063050,"q_name":"smboss_yq_bg_stss"},
+"533031051":{"q_refresh_id":533031051,"q_refresh":[533031051,533032051,533033051],"q_show_condition":18,"q_position":[[-56,-140,1],[-20,-70,0.8],[40,-170,0.7]],"q_lvl_res":["ntcs_icon_text_sg_7","ntcs_icon_text_sg_8","ntcs_icon_text_sg_9"],"q_Nrefresh_id":534063050,"q_name":"smboss_yq_bg_sgjd"},
+"533041051":{"q_refresh_id":533041051,"q_refresh":[533041051,533042051,533043051],"q_show_condition":18,"q_position":[[0,-200,0.9],[-8.8,-90,1.1],[30,-185,0.8]],"q_lvl_res":["ntcs_icon_text_sg_10","ntcs_icon_text_sg_11","ntcs_icon_text_sg_12"],"q_Nrefresh_id":534063050,"q_name":"smboss_yq_bg_sslc"},
+"533051051":{"q_refresh_id":533051051,"q_refresh":[533051051,533052051,533053051],"q_show_condition":18,"q_position":[[-16,-224,0.9],[10,-84,0.7],[-12,-200,1]],"q_lvl_res":["ntcs_icon_text_sg_13","ntcs_icon_text_sg_14","ntcs_icon_text_sg_15"],"q_Nrefresh_id":534063050,"q_name":"smboss_yq_bg_swxg"},
+"533061051":{"q_refresh_id":533061051,"q_refresh":[533061051,533062051,533063051],"q_show_condition":18,"q_position":[[-37,-175,0.9],[10,-70,0.9],[60,-220,0.9]],"q_lvl_res":["ntcs_icon_text_sg_16","ntcs_icon_text_sg_17","ntcs_icon_text_sg_18"],"q_Nrefresh_id":534063050,"q_name":"smboss_yq_bg_szsd"},
+"____filedDesc":{"q_refresh_id":"主键","q_refresh":"刷新id","q_show_condition":"显示条件(配置所需大陆等级)","q_position":"怪物位置偏移[x,y,缩放],..]","q_lvl_res":"怪物境界素材[素材1，素材2，素材3]","q_Nrefresh_id":"小怪刷新ID","q_name":"页签"},
+"____excelName":{"q_name":"SM-神魔boss-t_god_world_boss.xlsx"}
+}

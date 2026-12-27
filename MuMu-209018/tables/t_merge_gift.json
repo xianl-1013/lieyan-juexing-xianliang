@@ -1,0 +1,14 @@
+{
+"1":{"q_id":1,"q_des":"达到练气入门","q_condition":1,"q_reward1":[[20020004,100000000,0]],"q_reward2":[[20770022,1,0]],"q_recharge":10001},
+"2":{"q_id":2,"q_des":"达到筑基入门","q_condition":7,"q_reward1":[[20020004,200000000,0]],"q_reward2":[[21010025,1,0]],"q_recharge":10001},
+"3":{"q_id":3,"q_des":"达到结丹入门","q_condition":13,"q_reward1":[[20020004,400000000,0]],"q_reward2":[[21010025,1,0]],"q_recharge":10001},
+"4":{"q_id":4,"q_des":"达到元婴初期","q_condition":19,"q_reward1":[[20020004,600000000,0]],"q_reward2":[[21010025,1,0]],"q_recharge":10001},
+"5":{"q_id":5,"q_des":"达到化神初期","q_condition":22,"q_reward1":[[20020002,500000,0]],"q_reward2":[[21010025,1,0]],"q_recharge":10001},
+"6":{"q_id":6,"q_des":"达到返虚初期","q_condition":25,"q_reward1":[[20020002,700000,0]],"q_reward2":[[21010025,1,0]],"q_recharge":10001},
+"7":{"q_id":7,"q_des":"达到合体初期","q_condition":28,"q_reward1":[[20020002,1000000,0]],"q_reward2":[[21010025,1,0]],"q_recharge":10001},
+"8":{"q_id":8,"q_des":"达到大乘初期","q_condition":31,"q_reward1":[[20020002,1200000,0]],"q_reward2":[[21010025,1,0]],"q_recharge":10001},
+"9":{"q_id":9,"q_des":"达到天仙初期","q_condition":34,"q_reward1":[[20020002,1400000,0]],"q_reward2":[[21010032,1,0]],"q_recharge":10001},
+"10":{"q_id":10,"q_des":"达到仙尊初期","q_condition":37,"q_reward1":[[20020002,1600000]],"q_reward2":[[20770006,1,0]],"q_recharge":10001},
+"____filedDesc":{"q_id":"唯一索引","q_des":"描述","q_condition":"任务完成条件","q_reward1":"普通奖励","q_reward2":"高级奖励","q_recharge":"关联充值ID"},
+"____excelName":{"q_name":"合服活动.xlsx"}
+}

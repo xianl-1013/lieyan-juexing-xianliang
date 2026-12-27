@@ -1,0 +1,10 @@
+{
+"1001":{"q_id":1001,"q_category":1,"q_reward":[[20930001,1,0]],"q_name":"第一大陆"},
+"1002":{"q_id":1002,"q_category":2,"q_reward":[[20930002,1,0]],"q_name":"第二大陆"},
+"1003":{"q_id":1003,"q_category":3,"q_reward":[[21010014,1,0]],"q_name":"第三大陆"},
+"1004":{"q_id":1004,"q_category":4,"q_reward":[[20930003,1,0]],"q_name":"第四大陆"},
+"1005":{"q_id":1005,"q_category":5,"q_reward":[[20930004,1,0]],"q_name":"第五大陆"},
+"1006":{"q_id":1006,"q_category":6,"q_reward":[[20930005,1,0]],"q_name":"第六大陆"},
+"____filedDesc":{"q_id":"ID，不能随意改","q_category":"大类型","q_type":"小类型","q_equips":"包含的装备(带职业)","q_attr":"属性","q_reward":"奖励","q_name":"名称"},
+"____excelName":{"q_name":"ZB-装备图鉴-t_equip_handbook.xlsx"}
+}

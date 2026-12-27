@@ -1,0 +1,9 @@
+{
+"1":{"q_pos":1,"q_open_status":1},
+"2":{"q_pos":2,"q_cost":[[20020002,88888]]},
+"3":{"q_pos":3,"q_cost":[[20020002,288888]]},
+"4":{"q_pos":4,"q_cost":[[20020002,888888]]},
+"5":{"q_pos":5,"q_cost":[[20020002,1888888]]},
+"____filedDesc":{"q_pos":"孵化位置","q_open_status":"是否默认开启 1为默认开启","q_cost":"消耗"},
+"____excelName":{"q_name":"Z-战宠配置t_pet_base_config.xlsx"}
+}

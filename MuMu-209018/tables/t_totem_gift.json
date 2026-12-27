@@ -1,0 +1,8 @@
+{
+"10001":{"q_id":10001,"q_have_buy_privilege":1,"q_animal_flag":0,"q_reward":[[22500010,1,0],[20770163,3,0],[22490002,8,0],[22490001,30,0],[22070001,15,0],[21010048,1,0]],"q_name":"tthl_text_02","q_bqy":"tthl_btn_text_th1"},
+"10002":{"q_id":10002,"q_have_buy_privilege":1,"q_animal_flag":50,"q_reward":[[22500011,1,0],[20770164,3,0],[22490002,15,0],[22490001,50,0],[22070001,20,0],[21010049,1,0]],"q_name":"tthl_text_02","q_bqy":"tthl_btn_text_th2"},
+"10003":{"q_id":10003,"q_have_buy_privilege":1,"q_animal_flag":120,"q_reward":[[22500012,1,0],[20770164,5,0],[22490003,8,0],[22490002,20,0],[22070001,30,0],[21010050,1,0]],"q_name":"tthl_text_02","q_bqy":"tthl_btn_text_th3"},
+"10004":{"q_id":10004,"q_have_buy_privilege":0,"q_totem_amount":7,"q_reward":[[22520001,1,0],[22530001,2,0],[22490003,12,0],[22490002,30,0],[22070001,40,0],[21010056,1,0]],"q_name":"tthl_text_01","q_bqy":"tthl_btn_text_th4"},
+"____filedDesc":{"q_id":"礼包id","q_have_buy_privilege":"是否购买特权","q_animal_flag":"兽旗等级","q_totem_amount":"图腾数量","q_reward":"礼包奖励","q_name":"slogan","q_bqy":"标签页素材"},
+"____excelName":{"q_name":"TT-图腾礼包-t_totem_gift.xlsx"}
+}

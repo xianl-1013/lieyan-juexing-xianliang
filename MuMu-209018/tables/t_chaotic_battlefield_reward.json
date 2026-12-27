@@ -1,0 +1,6 @@
+{
+"1":{"q_id":1,"q_min_day":1,"q_max_day":2,"q_reward":[[20020002,3000],[20020004,20000]]},
+"2":{"q_id":2,"q_min_day":3,"q_max_day":9999,"q_reward":[[20020002,8000],[20020004,120000]]},
+"____filedDesc":{"q_id":"id","q_min_day":"最小开服天数","q_max_day":"最大开服天数","q_reward":"奖励[itemCode,amount][itemCode,amount]"},
+"____excelName":{"q_name":"L-乱斗战场.xlsx"}
+}

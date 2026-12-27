@@ -1,0 +1,13 @@
+{
+"1":{"q_id":1,"q_server_count":32,"q_min_level":26,"q_max_level":75,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,10],[20790116,10],[21940001,20]]},
+"2":{"q_id":2,"q_server_count":32,"q_min_level":21,"q_max_level":25,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,8],[20790116,8],[21940001,15]]},
+"3":{"q_id":3,"q_server_count":32,"q_min_level":16,"q_max_level":20,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,6],[20790116,6],[21940001,10]]},
+"4":{"q_id":4,"q_server_count":16,"q_min_level":26,"q_max_level":75,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,10],[20790116,10],[21940001,20]]},
+"5":{"q_id":5,"q_server_count":16,"q_min_level":21,"q_max_level":25,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,8],[20790116,8],[21940001,15]]},
+"6":{"q_id":6,"q_server_count":16,"q_min_level":16,"q_max_level":20,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,6],[20790116,6],[21940001,10]]},
+"7":{"q_id":7,"q_server_count":8,"q_min_level":26,"q_max_level":75,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,10],[20790116,10],[21940001,20]]},
+"8":{"q_id":8,"q_server_count":8,"q_min_level":21,"q_max_level":25,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,8],[20790116,8],[21940001,15]]},
+"9":{"q_id":9,"q_server_count":8,"q_min_level":16,"q_max_level":20,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930001,6],[20790116,6],[21940001,10]]},
+"____filedDesc":{"q_id":"id","q_server_count":"区服排名数","q_min_level":"最小段位","q_max_level":"最大段位","q_min_round":"最小轮次","q_max_round":"最大轮次","q_join_num":"需要参与场次","q_reward":"奖励"},
+"____excelName":{"q_name":"Q-情义2V2t_couple_arena_2v2_base.xlsx"}
+}

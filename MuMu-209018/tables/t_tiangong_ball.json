@@ -1,0 +1,9 @@
+{
+"1":{"id":1,"type":1,"name":"基元晶核","rate":6500,"effct":"无附加效果"},
+"2":{"id":2,"type":2,"name":"变量晶核","rate":5500,"effct":"所有未点亮的晶核随机变为其他晶核"},
+"3":{"id":3,"type":3,"name":"连锁晶核","rate":4000,"effct":"同时点亮相连的晶核，但不会触发相连晶核的效果"},
+"4":{"id":4,"type":4,"name":"充能晶核","rate":4000,"effct":"下一次点亮晶核必定成功"},
+"5":{"id":5,"type":5,"name":"稳态晶核","rate":4500,"effct":"第一次点亮失败，不扣除晶核护盾"},
+"____filedDesc":{"id":"序号","type":"珠子类型，enum ETiangongBallType\n{\n ETiangongBallType1 = 1,//普通珠子 \n ETiangongBallType2 = 2,//变量珠 \n ETiangongBallType3 = 3,//连锁珠 \n ETiangongBallType4 = 4,//活性珠 \n ETiangongBallType5 = 5,//稳定珠 \n};","name":"珠子名字","rate":"点亮概率（万分比）","effct":"效果描述"},
+"____excelName":{"q_name":"T-天工矩阵-Tiangong.xlsx"}
+}

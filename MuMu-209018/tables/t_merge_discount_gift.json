@@ -1,0 +1,5 @@
+{
+"1":{"q_logni_day":1,"q_content":100,"q_reward":[[20130005,1,0],[20790018,2,0],[20790019,4,0],[20020002,8880000,0]],"q_recharge_num":10000000,"q_original_price":88800000,"q_current_price":8880000,"q_min_open_day":1,"q_max_open_day":9999},
+"____filedDesc":{"q_logni_day":"唯一索引（登录天数）","q_content":"活动content","q_reward":"奖励内容","q_recharge_num":"活动充值限制（钻石数）","q_original_price":"原价","q_current_price":"现价","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"合服活动.xlsx"}
+}

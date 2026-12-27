@@ -1,0 +1,14 @@
+{
+"1":{"q_id":1,"q_weapon_type":370,"q_open_day":20,"q_name":"水瓶星座"},
+"2":{"q_id":2,"q_weapon_type":371,"q_open_day":27,"q_name":"白羊星座"},
+"3":{"q_id":3,"q_weapon_type":372,"q_open_day":34,"q_name":"金牛星座"},
+"4":{"q_id":4,"q_weapon_type":373,"q_open_day":41,"q_name":"双子星座"},
+"5":{"q_id":5,"q_weapon_type":374,"q_open_day":46,"q_name":"巨蟹星座"},
+"6":{"q_id":6,"q_weapon_type":375,"q_open_day":51,"q_name":"狮子星座"},
+"7":{"q_id":7,"q_weapon_type":376,"q_open_day":56,"q_name":"处女星座"},
+"8":{"q_id":8,"q_weapon_type":377,"q_open_day":61,"q_name":"天秤星座"},
+"9":{"q_id":9,"q_weapon_type":378,"q_open_day":66,"q_name":"天蝎星座"},
+"10":{"q_id":10,"q_weapon_type":379,"q_open_day":76,"q_name":"射手星座"},
+"____filedDesc":{"q_id":"孔位ID","q_weapon_type":"装备类型","q_open_day":"开启天数","q_name":"孔位名称"},
+"____excelName":{"q_name":"X-星宫装备.xlsx"}
+}

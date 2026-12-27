@@ -1,0 +1,7 @@
+{
+"1":{"q_gift_id":1,"q_times":1,"q_cost":[[20020002,8880000]],"q_reward":[[23160001,5,0],[20010067,1,0],[20010067,1,0],[20010067,1,0]],"q_open_level":0,"q_product_type":1},
+"2":{"q_gift_id":2,"q_times":3,"q_cost":[[20480003,2888]],"q_reward":[[23160001,10,0],[21030015,1,0],[21050001,2888,0],[21050002,2888,0]],"q_open_level":0,"q_product_type":2},
+"3":{"q_gift_id":3,"q_order_id":10001,"q_times":20,"q_reward":[[23160001,30,0],[22540102,2,0],[21010032,1,0],[20010020,1,0]],"q_open_level":0,"q_product_type":3},
+"____filedDesc":{"q_gift_id":"礼包ID","q_order_id":"直购ID","q_times":"每日限购次数","q_cost":"消耗（直购礼包不用填）","q_reward":"奖励","q_open_level":"出现等级","q_product_type":"购买类型（1是钻石购买，2是金豆，3是直购）"},
+"____excelName":{"q_name":"JS-匠神-t_artisan_god_level.xlsx"}
+}

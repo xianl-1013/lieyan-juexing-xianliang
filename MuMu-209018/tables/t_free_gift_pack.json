@@ -1,0 +1,7 @@
+{
+"1":{"gift_id":1,"gift_name":"lylb_text_jslh","cost":[[20020002,1000000]],"reward":[[21130003,1,0]],"model":[0,80,0.65],"model_role":[30161,30162],"gift_name2":"减伤龙魂"},
+"2":{"gift_id":2,"gift_name":"lylb_text_jszq","cost":[[20020002,3000000]],"reward":[[21120014,1,0]],"model":[6.5,-91.4,0.55],"gift_name2":"极速坐骑"},
+"3":{"gift_id":3,"gift_name":"lylb_text_zszj","cost":[[20020002,8000000]],"reward":[[20250101,1,0]],"model":[0,-90,1.1],"gift_name2":"斩杀足迹"},
+"____filedDesc":{"gift_id":"礼包id","gift_name":"礼包名字","cost":"消耗货币数量","reward":"奖励","model":"奖励[x轴,y轴,缩放]","model_role":"是否要附带人物外形展示\n[男模型，女模型]","gift_name2":"广播名字显示"},
+"____excelName":{"q_name":"大陆版本-开服活动.xlsx"}
+}

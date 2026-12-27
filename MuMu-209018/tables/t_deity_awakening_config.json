@@ -1,0 +1,9 @@
+{
+"1001":{"q_id":1001,"q_deity_code":6006,"q_awakening_level":1,"q_need_level":1,"q_bq_name":"法相天地","q_cg_skill":[345150020],"q_cg_show":["tianshen_wukong","tianshen_wukong"],"q_skill":[341150020,342150020,343150020,344150020],"q_change_code":62016,"q_model_inside":62016,"q_awakening_name":"fx_name_text_6006_1"},
+"1002":{"q_id":1002,"q_deity_code":6007,"q_awakening_level":1,"q_need_level":1,"q_bq_name":"法相天地","q_cg_skill":[345150020],"q_cg_show":["tianshen_guanyu2","tianshen_guanyu2"],"q_skill":[341160020,342160020,343160020,344160020],"q_change_code":62018,"q_model_inside":62018,"q_awakening_name":"fx_name_text_6006_1"},
+"1003":{"q_id":1003,"q_deity_code":6008,"q_awakening_level":1,"q_need_level":1,"q_bq_name":"法相天地","q_cg_skill":[345150020],"q_cg_show":["tianshen_nvhuang2","tianshen_nvhuang2"],"q_skill":[341170020,342170020,343170020,344170020],"q_change_code":62020,"q_model_inside":62020,"q_awakening_name":"fx_name_text_6006_1"},
+"1004":{"q_id":1004,"q_deity_code":6009,"q_awakening_level":1,"q_need_level":1,"q_bq_name":"法相天地","q_cg_skill":[345150020],"q_cg_show":["tianshen_zhousi2","tianshen_zhousi2"],"q_skill":[341180020,342180020,343180020,344180020],"q_change_code":62022,"q_model_inside":62022,"q_awakening_name":"fx_name_text_6006_1"},
+"1005":{"q_id":1005,"q_deity_code":6010,"q_awakening_level":1,"q_need_level":1,"q_bq_name":"法相天地","q_cg_skill":[345150020],"q_cg_show":["tianshen_zhousi2","tianshen_zhousi2"],"q_skill":[341180020,342180020,343180020,344180020],"q_change_code":62024,"q_model_inside":62024,"q_awakening_name":"fx_name_text_6006_1"},
+"____filedDesc":{"q_id":"编号","q_deity_code":"天神code","q_awakening_level":"觉醒等级","q_need_level":"需要天神阶数","q_bq_name":"标签名字","q_cg_skill":"天神觉醒代入展示技能","q_cg_show":"天神觉醒代入展示cg","q_skill":"天神前端展示技能","q_change_code":"天神外观","q_model_inside":"天神内观","q_awakening_name":"觉醒阶段名称"},
+"____excelName":{"q_name":"TS-天神-t_deity.xlsx"}
+}

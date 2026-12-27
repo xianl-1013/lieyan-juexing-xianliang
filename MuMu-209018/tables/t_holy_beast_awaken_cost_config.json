@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_system_type":1,"q_cost":[[20980009,300],[20020002,50000]],"q_condition":18},
+"2":{"q_id":2,"q_system_type":2,"q_cost":[[20980010,300],[20020002,50000]],"q_condition":18},
+"3":{"q_id":3,"q_system_type":3,"q_cost":[[20980011,300],[20020002,50000]],"q_condition":18},
+"4":{"q_id":4,"q_system_type":4,"q_cost":[[20980012,300],[20020002,50000]],"q_condition":18},
+"____filedDesc":{"q_id":"ID","q_system_type":"系统大类 1是青龙，2是白虎，3是朱雀，4是玄武","q_cost":"消耗(0升1读1）","q_condition":"抽奖条件（图腾等级）"},
+"____excelName":{"q_name":"S-圣兽觉醒.xlsx"}
+}

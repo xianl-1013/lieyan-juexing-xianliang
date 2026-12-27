@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_type":1,"q_lottery":[[22760001,1]],"q_special_lottery":[[22760002,1]],"q_precious_sign":[460201500,460301500,460401500,460501500,460601500,460701500,22690002,22730001,22770001]},
+"____filedDesc":{"q_id":"q_id--无用","q_type":"配置类型 1为抽奖基础配置","q_lottery":"抽奖消耗","q_special_lottery":"特殊抽奖消耗","q_precious_sign":"珍稀标识"},
+"____excelName":{"q_name":"阵法抽奖.xlsx"}
+}

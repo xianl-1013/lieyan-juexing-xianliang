@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"task_times":10,"apply_npc":[[1,1003037],[150,1003037]]},
+"____filedDesc":{"q_id":"编号","task_times":"每天有几次日环次数，这个不用分等级段","fast_consume":"这是一键完成的价格；不用分等级段","apply_npc":"这个是客户端用的用于取任务交付和接取的npcid的\n配置格式是，[玩家等级下限，NPCid]"},
+"____excelName":{"q_name":"R-经验任务(除魔任务).xlsx"}
+}

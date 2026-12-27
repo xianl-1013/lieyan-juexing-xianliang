@@ -1,0 +1,7 @@
+{
+"1":{"q_system_type":1,"q_system_Id":339,"q_reward":[[20020002,10000,0]]},
+"4":{"q_system_type":4,"q_system_Id":187,"q_reward":[[20020002,10000,0]]},
+"2":{"q_system_type":2,"q_system_Id":173,"q_reward":[[20020002,10000,0]]},
+"____filedDesc":{"q_system_type":"系统类型","q_system_Id":"系统ID","q_reward":"系统开启后可以领取的奖励"},
+"____excelName":{"q_name":"红点提醒奖励-t_reddot_remain_reward.xlsx"}
+}

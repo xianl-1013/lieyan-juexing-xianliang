@@ -1,0 +1,20 @@
+{
+"1":{"q_id":1,"q_type":1,"q_star_type":1,"q_add_percent":5000},
+"2":{"q_id":2,"q_type":1,"q_star_type":2,"q_add_percent":1000},
+"3":{"q_id":3,"q_type":2,"q_exp_type":0,"q_exp":10},
+"4":{"q_id":4,"q_type":2,"q_exp_type":1,"q_exp":500},
+"5":{"q_id":5,"q_type":2,"q_exp_type":2,"q_exp":50},
+"6":{"q_id":6,"q_type":3,"q_golden_star_num":0,"q_name1":"零神胚芽","q_name2":"零魔残响"},
+"7":{"q_id":7,"q_type":3,"q_golden_star_num":1,"q_name1":"一神初光","q_name2":"一魔涌动"},
+"8":{"q_id":8,"q_type":3,"q_golden_star_num":2,"q_name1":"双神共鸣","q_name2":"双魔低语"},
+"9":{"q_id":9,"q_type":3,"q_golden_star_num":3,"q_name1":"三神刻印","q_name2":"三界魔蚀"},
+"10":{"q_id":10,"q_type":3,"q_golden_star_num":4,"q_name1":"四神醒域","q_name2":"四欲魔醒"},
+"11":{"q_id":11,"q_type":3,"q_golden_star_num":5,"q_name1":"五气朝元","q_name2":"五鬼狂乱"},
+"12":{"q_id":12,"q_type":3,"q_golden_star_num":6,"q_name1":"六道辉光","q_name2":"六灭修罗"},
+"13":{"q_id":13,"q_type":3,"q_golden_star_num":7,"q_name1":"七曜超凡","q_name2":"七杀寂灭"},
+"14":{"q_id":14,"q_type":3,"q_golden_star_num":8,"q_name1":"八荒镇宇","q_name2":"八魔憾天"},
+"15":{"q_id":15,"q_type":3,"q_golden_star_num":9,"q_name1":"九霄神启","q_name2":"九幽噬神"},
+"16":{"q_id":16,"q_type":3,"q_golden_star_num":10,"q_name1":"创世之主","q_name2":"终焉之主"},
+"____filedDesc":{"q_id":"主键--无用","q_type":"配置 类型 1星级加成，2分解经验，3星级名字","q_star_type":"星级类型 1是金星2是白星","q_add_percent":"加成","q_exp_type":"星级类型 0是默认 1是金星2是白星","q_exp":"经验","q_golden_star_num":"金星数量","q_name1":"神装前缀名字","q_name2":"魔装前缀名字"},
+"____excelName":{"q_name":"S-神魔装备.xlsx"}
+}

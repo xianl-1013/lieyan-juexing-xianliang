@@ -1,0 +1,12 @@
+{
+"1":{"type":1,"system_name":"LoopTask","day_count":10,"max_count":30,"gold":5000,"emoney":50,"system_id":109,"icon":"zjm_icon_cmrw"},
+"2":{"type":2,"system_name":"Jingyanbaoping","day_count":20,"max_count":60,"gold":10000,"emoney":50,"system_id":66,"icon":"zjm_icon_jylz"},
+"3":{"type":3,"system_name":"YunBiao","day_count":3,"max_count":9,"gold":50000,"emoney":200,"system_id":126,"icon":"zjm_icon_yb"},
+"4":{"type":4,"system_name":"MaterialCopy","day_count":2,"max_count":6,"gold":10000,"emoney":50,"system_id":73,"icon":"zjm_icon_yyfb"},
+"5":{"type":5,"system_name":"MaterialCopy","day_count":2,"max_count":6,"gold":10000,"emoney":50,"system_id":73,"icon":"zjm_icon_qlfb"},
+"6":{"type":6,"system_name":"MaterialCopy","day_count":2,"max_count":6,"gold":10000,"emoney":50,"system_id":73,"icon":"zjm_icon_bhfb"},
+"7":{"type":7,"system_name":"MaterialCopy","day_count":2,"max_count":6,"gold":10000,"emoney":50,"system_id":73,"icon":"zjm_icon_zqfb"},
+"8":{"type":8,"system_name":"MaterialCopy","day_count":2,"max_count":6,"gold":10000,"emoney":50,"system_id":73,"icon":"zjm_icon_xwfb"},
+"____filedDesc":{"type":"找回类型ERedeemType","system_name":"系统名","day_count":"每天可找回次数","max_count":"最大找回次数","gold":"元宝找回单价","emoney":"钻石找回单价","system_id":"系统ID","icon":"系统图标"},
+"____excelName":{"q_name":"Z-资源挽回.xlsx"}
+}

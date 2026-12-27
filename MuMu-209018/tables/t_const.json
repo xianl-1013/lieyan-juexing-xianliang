@@ -1,0 +1,10258 @@
+{
+ "1": {
+  "q_id": 1,
+  "const_name": "BagCapacity",
+  "const_value": 165,
+  "const_value_ex": 305,
+  "const_desc": "背包容量(value:最小容量，valueEx:最大容量)"
+ },
+ "2": {
+  "q_id": 2,
+  "const_name": "WarehouseCapacity",
+  "const_value": 300,
+  "const_value_ex": 520,
+  "const_desc": "仓库容量(value:最小容量，valueEx:最大容量)"
+ },
+ "3": {
+  "q_id": 3,
+  "const_name": "CollectDistance",
+  "const_value": 7,
+  "const_value_ex": 0,
+  "const_desc": "采集距离"
+ },
+ "4": {
+  "q_id": 4,
+  "const_name": "ChatNear",
+  "const_value": 30,
+  "const_value_ex": 0,
+  "const_desc": "附近聊天的显示等级"
+ },
+ "5": {
+  "q_id": 5,
+  "const_name": "SecretBanLimit",
+  "const_value": 10,
+  "const_value_ex": 0,
+  "const_desc": "秘密禁言字符限制数量"
+ },
+ "6": {
+  "q_id": 6,
+  "const_name": "FisrtCityMapInfo",
+  "const_value": 100010,
+  "const_value_ex": 0,
+  "const_desc": "首张主线地图信息",
+  "const_value_str_ex": "91,104,4"
+ },
+ "7": {
+  "q_id": 7,
+  "const_name": "WorldLevelOpen",
+  "const_value": 2,
+  "const_value_ex": 0,
+  "const_desc": "世界等级加成开启开服天数(早上5点)"
+ },
+ "8": {
+  "q_id": 8,
+  "const_name": "LifeRecover",
+  "const_value": 5,
+  "const_value_ex": 0,
+  "const_desc": "回血药冷却时间"
+ },
+ "9": {
+  "q_id": 9,
+  "const_name": "PassDistance",
+  "const_value": 2000,
+  "const_value_ex": 0,
+  "const_desc": "传送范围距离(像素)"
+ },
+ "10": {
+  "q_id": 10,
+  "const_name": "SpecialFirstUpdate",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "玩家次数首次特殊刷新[最小小时(闭区间),最大小时(开区间),刷新小时]",
+  "const_value_str": [
+   [
+    0,
+    20,
+    0
+   ],
+   [
+    20,
+    21,
+    1
+   ],
+   [
+    21,
+    22,
+    2
+   ],
+   [
+    22,
+    23,
+    3
+   ],
+   [
+    23,
+    24,
+    4
+   ]
+  ]
+ },
+ "12": {
+  "q_id": 12,
+  "const_name": "quickReconnectMaxWaitSize",
+  "const_value": 300,
+  "const_value_ex": 0,
+  "const_desc": "断线重连消息最大数量"
+ },
+ "13": {
+  "q_id": 13,
+  "const_name": "PlayerSpeed",
+  "const_value": 350,
+  "const_value_ex": 0,
+  "const_desc": "玩家初始移动速度"
+ },
+ "16": {
+  "q_id": 16,
+  "const_name": "ComplementSign",
+  "const_desc": "每日签到补签消耗道具[消耗道具,首次消耗,后续增量]",
+  "const_value_str": [
+   20020001,
+   10000,
+   10000
+  ]
+ },
+ "19": {
+  "q_id": 19,
+  "const_name": "wing",
+  "const_desc": "光翼丹[道具id,道具id,道具id]",
+  "const_value_str": [
+   20070001,
+   20070002,
+   20070003
+  ]
+ },
+ "20": {
+  "q_id": 20,
+  "const_name": "mount",
+  "const_desc": "坐骑丹[道具id,道具id,道具id]",
+  "const_value_str": [
+   20060001,
+   20060002,
+   20060003
+  ]
+ },
+ "21": {
+  "q_id": 21,
+  "const_name": "shell_auto",
+  "const_value": 10,
+  "const_desc": "背包剩余x格开始进行自动回收"
+ },
+ "22": {
+  "q_id": 22,
+  "const_name": "OnlineAwardHour",
+  "const_value": 60,
+  "const_value_ex": 20020002,
+  "const_desc": "累计在线奖励每xx分钟奖励，value=每xx分钟，value_ex=钻石code，const_value_str=[[开服天数,数量]]",
+  "const_value_str": [
+   [
+    1,
+    20
+   ],
+   [
+    8,
+    25
+   ],
+   [
+    15,
+    30
+   ]
+  ]
+ },
+ "23": {
+  "q_id": 23,
+  "const_name": "OnlineAward",
+  "const_value": 4200,
+  "const_desc": "累计在线最高时长(分钟)"
+ },
+ "24": {
+  "q_id": 24,
+  "const_name": "ChatChannel",
+  "const_desc": "聊天频道允许发言的等级，频道(1系统 2世界 3帮派 4队伍 5私聊 6大喇叭 7队伍匹配喊话 8区域 10跨服)。[[频道,等级,转生,VIP,首冲],[频道,等级,转生,VIP,首冲]]首冲生效填1 否则填0",
+  "const_value_str": [
+   [
+    2,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    3,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    4,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    5,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    6,
+    1,
+    0,
+    1,
+    0
+   ],
+   [
+    11,
+    1,
+    0,
+    1,
+    0
+   ]
+  ]
+ },
+ "25": {
+  "q_id": 25,
+  "const_name": "ChatEmoji",
+  "const_value": 10,
+  "const_desc": "聊天框中允许发送的emoji表情上限"
+ },
+ "26": {
+  "q_id": 26,
+  "const_name": "FriendApplyMaxSecond",
+  "const_value": 3600,
+  "const_desc": "好友申请保留秒数"
+ },
+ "27": {
+  "q_id": 27,
+  "const_name": "FriendContactMaxSecond",
+  "const_value": 172800,
+  "const_desc": "联系人保留秒数"
+ },
+ "28": {
+  "q_id": 28,
+  "const_name": "FriendMaxBlackAmount",
+  "const_value": 50,
+  "const_desc": "黑名单人数上限"
+ },
+ "29": {
+  "q_id": 29,
+  "const_name": "FriendMaxContactAmount",
+  "const_value": 20,
+  "const_desc": "最近联系人上限"
+ },
+ "30": {
+  "q_id": 30,
+  "const_name": "FriendMaxFriendAmount",
+  "const_value": 50,
+  "const_desc": "好友上限"
+ },
+ "31": {
+  "q_id": 31,
+  "const_name": "FriendMaxKillerAmount",
+  "const_value": 50,
+  "const_desc": "仇人上限"
+ },
+ "32": {
+  "q_id": 32,
+  "const_name": "FriendRecommandMaxAmount",
+  "const_value": 50,
+  "const_desc": "好友推荐列表最大数量"
+ },
+ "33": {
+  "q_id": 33,
+  "const_name": "NsaMysteryStore",
+  "const_value": 50,
+  "const_desc": "value:手动刷新上限 value_str_ex:获得免费次数间隔(秒）  免费次数上限， valueStr:刷新消耗(货币类型、首次货币数量、后续增加的货币数量)",
+  "const_value_str": [
+   2,
+   60,
+   0
+  ],
+  "const_value_str_ex": [
+   28800,
+   3
+  ]
+ },
+ "34": {
+  "q_id": 34,
+  "const_name": "DiamondBossChallengeTimes",
+  "const_value": 3,
+  "const_desc": "value:每日最多可击杀钻石BOSS次数"
+ },
+ "35": {
+  "q_id": 35,
+  "const_name": "BOSSStamina",
+  "const_desc": "value_str：神域BOSS的体力值上限，回复时间（秒），回复点数",
+  "const_value_str": [
+   100,
+   900,
+   1
+  ]
+ },
+ "36": {
+  "q_id": 36,
+  "const_name": "PersonalBOSSChallengeTimes",
+  "const_desc": "个人BOSS每日次数[[BOSS类型ID,次数]]",
+  "const_value_str": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    4,
+    1
+   ],
+   [
+    5,
+    1
+   ]
+  ]
+ },
+ "37": {
+  "q_id": 37,
+  "const_name": "MainCameraOffset",
+  "const_value": 80,
+  "const_desc": "主相机相对角色脚底板偏移"
+ },
+ "41": {
+  "q_id": 41,
+  "const_name": "FashionClothDefaultModel",
+  "const_value": 10000,
+  "const_desc": "主角默认身体"
+ },
+ "42": {
+  "q_id": 42,
+  "const_name": "FashionWeaponDefaultModel",
+  "const_value": 20000,
+  "const_desc": "主角默认武器"
+ },
+ "45": {
+  "q_id": 45,
+  "const_name": "TeamValue",
+  "const_value": 172800,
+  "const_value_ex": 3,
+  "const_desc": "组队常量，Value:玩家最大离线时长（秒），离线超过时长自动离队，vualeEx最大组队数量，ValueStr:组队收益",
+  "const_value_str": [
+   [
+    2,
+    1000
+   ],
+   [
+    3,
+    2000
+   ]
+  ]
+ },
+ "46": {
+  "q_id": 46,
+  "const_name": "TeamOfflineValue",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "组队 离线限制常量[开服天数, 离线秒数]；离线超无法助战",
+  "const_value_str": [
+   [
+    1,
+    181
+   ],
+   [
+    2,
+    181
+   ],
+   [
+    3,
+    181
+   ]
+  ]
+ },
+ "47": {
+  "q_id": 47,
+  "const_name": "TeamOfflineValue2",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "组队全体离线解散队伍时间",
+  "const_value_str": [
+   [
+    1,
+    300
+   ],
+   [
+    2,
+    300
+   ],
+   [
+    3,
+    300
+   ]
+  ]
+ },
+ "48": {
+  "q_id": 48,
+  "const_name": "WorldLevelCount",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "世界等级计算",
+  "const_value_str": [
+   [
+    1,
+    2,
+    12
+   ],
+   [
+    3,
+    4,
+    10
+   ],
+   [
+    5,
+    7,
+    9
+   ],
+   [
+    8,
+    15,
+    8
+   ],
+   [
+    16,
+    29,
+    7
+   ],
+   [
+    30,
+    9999,
+    3
+   ]
+  ]
+ },
+ "49": {
+  "q_id": 49,
+  "const_name": "ExpWorldLevelCount",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "经验世界等级",
+  "const_value_str": [
+   1,
+   9999,
+   3
+  ]
+ },
+ "51": {
+  "q_id": 51,
+  "const_name": "BenFu",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "本服",
+  "const_value_str_ex": "本服"
+ },
+ "52": {
+  "q_id": 52,
+  "const_name": "WeekLimitShopRefresh",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "每周限购商店根据周几开服来刷新",
+  "const_value_str": [
+   [
+    1,
+    8
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    3,
+    7
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    6,
+    9
+   ],
+   [
+    7,
+    8
+   ]
+  ]
+ },
+ "53": {
+  "q_id": 53,
+  "const_name": "GuildChatLimitAmount",
+  "const_value": 5,
+  "const_value_ex": 0,
+  "const_desc": "宗门聊天基础限制次数"
+ },
+ "54": {
+  "q_id": 54,
+  "const_name": "GuildChatTaskAddAmount",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "宗门聊天完成任务增加次数",
+  "const_value_str": [
+   [
+    26002,
+    5
+   ],
+   [
+    27050,
+    5
+   ],
+   [
+    20802,
+    5
+   ],
+   [
+    39011,
+    5
+   ],
+   [
+    27130,
+    5
+   ],
+   [
+    27040,
+    5
+   ],
+   [
+    27060,
+    5
+   ],
+   [
+    27030,
+    5
+   ]
+  ]
+ },
+ "55": {
+  "q_id": 55,
+  "const_name": "GuildChatTaskNoLimit",
+  "const_value": 50040,
+  "const_value_ex": 0,
+  "const_desc": "宗门聊天完成某任务无次数限制"
+ },
+ "56": {
+  "q_id": 56,
+  "const_name": "GuildVoiceLimitAmount",
+  "const_value": 2,
+  "const_value_ex": 0,
+  "const_desc": "宗门语音基础限制次数"
+ },
+ "57": {
+  "q_id": 57,
+  "const_name": "GuildVoiceTaskAddAmount",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "宗门语音完成任务增加次数",
+  "const_value_str": [
+   [
+    26002,
+    1
+   ],
+   [
+    27050,
+    1
+   ],
+   [
+    20802,
+    1
+   ],
+   [
+    39011,
+    1
+   ],
+   [
+    27130,
+    1
+   ],
+   [
+    27040,
+    1
+   ],
+   [
+    27060,
+    1
+   ],
+   [
+    27030,
+    1
+   ]
+  ]
+ },
+ "58": {
+  "q_id": 58,
+  "const_name": "GuildVoiceTaskNoLimit",
+  "const_value": 50040,
+  "const_value_ex": 0,
+  "const_desc": "宗门语音完成某任务无次数限制"
+ },
+ "60": {
+  "q_id": 60,
+  "const_name": "CompensationTaskTime",
+  "const_value": 18000,
+  "const_value_ex": 0,
+  "const_desc": "value：补偿任务持续时间"
+ },
+ "61": {
+  "q_id": 61,
+  "const_name": "Issm_reward",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "实名制奖励",
+  "const_value_str": [
+   [
+    30020021,
+    50
+   ],
+   [
+    30020001,
+    500000
+   ]
+  ]
+ },
+ "62": {
+  "q_id": 62,
+  "const_name": "GuildApplyReplyTime",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "仙盟一键申请通过延迟时间(最小时间，最大时间)",
+  "const_value_str": [
+   5,
+   10
+  ]
+ },
+ "63": {
+  "q_id": 63,
+  "const_name": "TeamRobotName",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "队伍助战机器人",
+  "const_value_str_ex": "热心的仙友"
+ },
+ "64": {
+  "q_id": 64,
+  "const_name": "FightScore10",
+  "const_value": 1000000,
+  "const_value_ex": 0,
+  "const_desc": "聊天战力xx和战力前10的战力前置条件"
+ },
+ "65": {
+  "q_id": 65,
+  "const_name": "IssmLessLimite",
+  "const_value": 8,
+  "const_value_ex": 0,
+  "const_desc": "防沉迷最低年龄限制"
+ },
+ "66": {
+  "q_id": 66,
+  "const_name": "AnchorFriendMaxFriendAmount",
+  "const_value": 500,
+  "const_value_ex": 0,
+  "const_desc": "主播好友数量上限(V4）"
+ },
+ "67": {
+  "q_id": 67,
+  "const_name": "AnchorFriendVipLevel",
+  "const_value": 4,
+  "const_value_ex": 0,
+  "const_desc": "主播开启好友申请条件"
+ },
+ "68": {
+  "q_id": 68,
+  "const_name": "ForbidTalkReportHourAmount",
+  "const_value": 20,
+  "const_value_ex": 0,
+  "const_desc": "每小数被举报多少次禁言"
+ },
+ "69": {
+  "q_id": 69,
+  "const_name": "PlayerMaxLevel",
+  "const_value": 999,
+  "const_value_ex": 0,
+  "const_desc": "玩家上限等级value:上限值"
+ },
+ "70": {
+  "q_id": 70,
+  "const_name": "FalseGuildTurnFightScore",
+  "const_value": 1200000,
+  "const_value_ex": 0,
+  "const_desc": "假仙盟盟主转换战力"
+ },
+ "71": {
+  "q_id": 71,
+  "const_name": "HistoryChatLimit",
+  "const_value": 30,
+  "const_value_ex": 0,
+  "const_desc": "历史聊天数量限制"
+ },
+ "72": {
+  "q_id": 72,
+  "const_name": "OfflineChatMaxAmount",
+  "const_value": 20,
+  "const_value_ex": 0,
+  "const_desc": "离线消息最大数量"
+ },
+ "73": {
+  "q_id": 73,
+  "const_name": "OfflineChatMaxDay",
+  "const_value": 7,
+  "const_value_ex": 0,
+  "const_desc": "离线消息保留天数"
+ },
+ "74": {
+  "q_id": 74,
+  "const_name": "WorldChatShowLevel",
+  "const_value": 1,
+  "const_value_ex": 0,
+  "const_desc": "世界聊天频道可见等级"
+ },
+ "75": {
+  "q_id": 75,
+  "const_name": "OfflineExpMaxHour",
+  "const_value": 72,
+  "const_value_ex": 0,
+  "const_desc": "离线经验最大时间"
+ },
+ "76": {
+  "q_id": 76,
+  "const_name": "CycleTaskMoneyFinishCost",
+  "const_value": 10,
+  "const_value_ex": 0,
+  "const_desc": "循环任务立即完成消耗绑玉数（绑玉不足仙玉补）"
+ },
+ "77": {
+  "q_id": 77,
+  "const_name": "WorldCharInterval",
+  "const_value": 3,
+  "const_value_ex": 0,
+  "const_desc": "世界聊天间隔"
+ },
+ "78": {
+  "q_id": 78,
+  "const_name": "TrumpetQueneAmount",
+  "const_value": 30,
+  "const_value_ex": 0,
+  "const_desc": "喇叭队列最大数量"
+ },
+ "79": {
+  "q_id": 79,
+  "const_name": "VoiceLimitCareerLevel",
+  "const_value": 100,
+  "const_value_ex": 0,
+  "const_desc": "转生等级(此转生等级及以上才开语音)"
+ },
+ "80": {
+  "q_id": 80,
+  "const_name": "FreePointLevel",
+  "const_value": 250,
+  "const_value_ex": 0,
+  "const_desc": "脱离卡点等级"
+ },
+ "81": {
+  "q_id": 81,
+  "const_name": "RobotChatClose",
+  "const_value": 3,
+  "const_value_ex": 0,
+  "const_desc": "机器人假聊天关闭开服天数"
+ },
+ "82": {
+  "q_id": 82,
+  "const_name": "GuildCreateCost",
+  "const_value": 20020002,
+  "const_value_ex": 88888,
+  "const_desc": "创建行会消耗 const_value=货币，const_value_ex=货币数量"
+ },
+ "83": {
+  "q_id": 83,
+  "const_name": "GuildCreate",
+  "const_value": 1,
+  "const_value_ex": 10,
+  "const_desc": "const_value=需要玩家等级 const_value_ex=玩家vip等级"
+ },
+ "84": {
+  "q_id": 84,
+  "const_name": "GuildNameLimit",
+  "const_value": 1,
+  "const_value_ex": 7,
+  "const_desc": "value=行会名字最小数，value_ex=行会名字最大数"
+ },
+ "85": {
+  "q_id": 85,
+  "const_name": "GuildLeaderNum",
+  "const_desc": "valueStr =[行会副盟主人数，长老人数，精英人数]",
+  "const_value_str": [
+   2,
+   2,
+   6
+  ]
+ },
+ "86": {
+  "q_id": 86,
+  "const_name": "GuildNotice",
+  "const_value": 100,
+  "const_value_ex": 5,
+  "const_desc": "value=行会公告最大字数，valueEx=每日修改行会次数，value_str=默认公告",
+  "const_value_str_ex": "行会的兄弟们：开服第三天开启首次攻城战，兄弟们努力冲级搞好装备，缺装备的去行会仓库看看！"
+ },
+ "87": {
+  "q_id": 87,
+  "const_name": "GuildName",
+  "const_desc": "value_str_ex=行会名字（name1,name2...）",
+  "const_value_str_ex": "兄弟同心,​弑天★焚城,​无间修罗,娱乐`,辉煌荣耀,王者归来,烽火连天,​铁血战歌,◇弑魂◆盛宴◇,​幽冥※战狂,​血刃无痕,权倾天下,‖逆鳞★弑神‖,★血染征袍★,​烽烟★踏九霄,散人天下,​斩月,杀☆戮,‖傲世狂徒‖,​逆天弑神☆阁,​烽火燎原,​战意沸腾,​镇山河,​御天下,​剑指苍穹,≮修罗★炼狱≯,​孤城,​弑神者※禁域,​龍魂╰╮觉醒,​天罚,≡戰≡,​龙魂战旗,​血染メ江山,​问鼎,​血戮★苍穹,一个人的精彩,∞战域★狂歌∞,布拉格,战神殿,【叱咤δ风云】,​乄狂战之巅乄,​破晓之光,D调奢华,​断刃,​弑神领域,​同袍,【群英殿】,天地会,​逐鹿,神话传说,最强战区,※弑神者※,巅峰丶部落,盛世主宰,​破军,​不灭战意,​赤血狂沙,纵横玛法,兄弟会,​乾坤,≮破军☆燎原≯,╰天劫★燎原╮,​生死契,​肝胆昆仑,笑傲江湖,​战殇★无赦,​歃血为盟,〤情话醉心灬,​≮狂战风暴≯,​九幽※战魂​,​烽烟烬山河​,​破煞★凌云​,​弑天◆断罪​,​∞焚烬八荒∞,​龙啸破苍穹​,​★屠戮盛宴★,‖​劫火燎原‖,​※血狱轮回※,​‖逆命焚城‖,​焚世★狂歌​,​御统※九天​,​乾坤※主宰​,君临★天下,​傲世★狂龙​,​皇图※霸业​,​问鼎※乾坤,​帝尊★降临,​天阙★无疆​,​神罚★领域,​铁血※同舟​,​生死丶兄弟​,​歃血◆同袍​,​手足★擎天,​肝胆照昆仑​,​荣辱与共,​狂魂◆觉醒​,​怒魄★焚天​,∞狂澜★无忌∞,​战意〤狂飙​,★疯魔★战歌★,​破天※狂啸​,​黄泉·彼岸花,※煞劫※临渊※,​冥府※战歌​,★蚀骨★销魂★,‖暗狱★狂屠‖,​散人★逍遥,​孤影※问红,​盛世★烽烟,​江山〤染血,★流星★划过夜,​剑魄◆琴心,◇墨染◇江山◇,※浮生※醉梦※,​伏龍※踏九,​武王※伐纣​,※天庭※战部※,≮诸侯≯争霸≮,​龍騎★兵團​,​御林※近卫军"
+ },
+ "88": {
+  "q_id": 88,
+  "const_name": "GuildImpeach",
+  "const_value": 172800,
+  "const_value_ex": 518400,
+  "const_desc": "value=副会长，长老可以发起弹劾时间（秒钟），value_ex=所有成员可以发起弹劾时间（秒钟）"
+ },
+ "89": {
+  "q_id": 89,
+  "const_name": "GuildImpeachCost",
+  "const_value": 20020001,
+  "const_value_ex": 1000,
+  "const_desc": "value=弹劾消耗货币，value_ex=弹劾消耗货币数量"
+ },
+ "90": {
+  "q_id": 90,
+  "const_name": "UpvoteMaxTimes",
+  "const_value": 3,
+  "const_desc": "value=排行榜每日点赞次数,value_str=点赞奖励",
+  "const_value_str": [
+   [
+    20020002,
+    8888
+   ]
+  ]
+ },
+ "92": {
+  "q_id": 92,
+  "const_name": "ReviveDan",
+  "const_value": 20370001,
+  "const_value_ex": 1,
+  "const_desc": "原地复活道具,value=道具code value ex=使用数量"
+ },
+ "93": {
+  "q_id": 93,
+  "const_name": "Mail_max",
+  "const_value": 100,
+  "const_desc": "邮件最大保存数量"
+ },
+ "94": {
+  "q_id": 94,
+  "const_name": "CareerBossCopy",
+  "const_value": 12001,
+  "const_desc": "value:转生boss副本Code"
+ },
+ "95": {
+  "q_id": 95,
+  "const_name": "Mail_file_max",
+  "const_value": 10,
+  "const_desc": "单封邮件可存放附件的最大数量"
+ },
+ "96": {
+  "q_id": 96,
+  "const_name": "DiamondBossCopy",
+  "const_value": 15001,
+  "const_desc": "value:钻石boss副本Code"
+ },
+ "97": {
+  "q_id": 97,
+  "const_name": "SteleRefresh",
+  "const_value": 9999031,
+  "const_desc": "BOSS死亡时墓碑的刷新Id（t_boss_refresh）"
+ },
+ "98": {
+  "q_id": 98,
+  "const_name": "ZsBoss_Health",
+  "const_desc": "转生BOSS的体力值上限，回复时间（秒），回复点数",
+  "const_value_str": [
+   100,
+   900,
+   1
+  ]
+ },
+ "99": {
+  "q_id": 99,
+  "const_name": "Guardian_Resurrectiontime",
+  "const_value": 40,
+  "const_desc": "护卫死亡后的复活时间（秒）"
+ },
+ "100": {
+  "q_id": 100,
+  "const_name": "CopyPeakDuelBase",
+  "const_value": 150101,
+  "const_value_ex": 20,
+  "const_desc": "value=copyCode，valueEx=单层人数最大值,const_value_str_ex=奇遇商人npc code",
+  "const_value_str_ex": "10315"
+ },
+ "101": {
+  "q_id": 101,
+  "const_name": "CopyPeakDuelKill",
+  "const_value": 2,
+  "const_value_ex": 1,
+  "const_desc": "value=击杀玩家获得积分，valueEx=击杀怪物活动积分，valueStr=连杀数广播配置，valueStrEx=怪物刷新间隔",
+  "const_value_str_ex": "6",
+  "const_value_str": [
+   10,
+   15,
+   20,
+   25,
+   30
+  ]
+ },
+ "102": {
+  "q_id": 102,
+  "const_name": "DrugSettings",
+  "const_desc": "在设置界面中选择的两种回血药水的物品code",
+  "const_value_str": [
+   20030001,
+   20030002
+  ]
+ },
+ "103": {
+  "q_id": 103,
+  "const_name": "StoneSettings",
+  "const_desc": "在设置界面中选择的两种传送的物品code",
+  "const_value_str": [
+   20360001,
+   20350001
+  ]
+ },
+ "104": {
+  "q_id": 104,
+  "const_name": "EquipShow",
+  "const_desc": "未穿戴装备时，强化界面，各职业战装的展示装备[[[职业、部位、性别、装备id]]]",
+  "const_value_str": [
+   [
+    [
+     1,
+     1,
+     -1,
+     41010310
+    ],
+    [
+     1,
+     2,
+     -1,
+     42002110
+    ],
+    [
+     1,
+     3,
+     1,
+     43010311
+    ],
+    [
+     1,
+     3,
+     2,
+     43010312
+    ],
+    [
+     1,
+     4,
+     -1,
+     44002110
+    ],
+    [
+     1,
+     5,
+     -1,
+     45002110
+    ],
+    [
+     1,
+     6,
+     -1,
+     46002110
+    ],
+    [
+     1,
+     7,
+     -1,
+     47002110
+    ],
+    [
+     1,
+     8,
+     -1,
+     48002110
+    ]
+   ],
+   [
+    [
+     2,
+     1,
+     -1,
+     41010320
+    ],
+    [
+     2,
+     2,
+     -1,
+     42002120
+    ],
+    [
+     2,
+     3,
+     1,
+     43010311
+    ],
+    [
+     2,
+     3,
+     2,
+     43010312
+    ],
+    [
+     2,
+     4,
+     -1,
+     44002120
+    ],
+    [
+     2,
+     5,
+     -1,
+     45002120
+    ],
+    [
+     2,
+     6,
+     -1,
+     46002120
+    ],
+    [
+     2,
+     7,
+     -1,
+     47002120
+    ],
+    [
+     2,
+     8,
+     -1,
+     48002120
+    ]
+   ],
+   [
+    [
+     3,
+     1,
+     -1,
+     41010330
+    ],
+    [
+     3,
+     2,
+     -1,
+     42002130
+    ],
+    [
+     3,
+     3,
+     1,
+     43010311
+    ],
+    [
+     3,
+     3,
+     2,
+     43010312
+    ],
+    [
+     3,
+     4,
+     -1,
+     44002130
+    ],
+    [
+     3,
+     5,
+     -1,
+     45002130
+    ],
+    [
+     3,
+     6,
+     -1,
+     46002130
+    ],
+    [
+     3,
+     7,
+     -1,
+     47002130
+    ],
+    [
+     3,
+     8,
+     -1,
+     48002130
+    ]
+   ]
+  ]
+ },
+ "105": {
+  "q_id": 105,
+  "const_name": "StoneMapID",
+  "const_desc": "[大陆小，大陆大，使用回城石后传送到的地图ID]",
+  "const_value_str_ex": "[1,9,100010][10,999999,100100]"
+ },
+ "106": {
+  "q_id": 106,
+  "const_name": "FakeGuildName",
+  "const_desc": "value_str_ex=假行会的盟主名（name1,name2...）",
+  "const_value_str_ex": "洪興老大,雲游行天下,冷風落叶刀,孤獨患者,清秀雅兒,公孫策,黄靜雯,陸雪琪,一生一個你,盡在不言中,温柔的野獸,心病無可救,絢烂之夏,樹下少年蓝,鳳凰涅槃,心聲的真实,加勒比海帶"
+ },
+ "107": {
+  "q_id": 107,
+  "const_name": "PVPFightBackBuffCode",
+  "const_value": 11,
+  "const_desc": "value=反击BUFF code"
+ },
+ "108": {
+  "q_id": 108,
+  "const_name": "GuildLeaderAttr",
+  "const_desc": "会长光环属性,注意属性和显示文本保持一致",
+  "const_value_str_ex": "<color=#ac9b83>1.会长光环提供</color><color=#53b739>10%</color><color=#ac9b83>攻魔道加成</color>",
+  "const_value_str": [
+   67,
+   1000
+  ]
+ },
+ "109": {
+  "q_id": 109,
+  "const_name": "GuildDeputyLeaderAttr",
+  "const_desc": "副会长光环属性,注意属性和显示文本保持一致",
+  "const_value_str_ex": "<color=#ac9b83>1.副会长光环提供</color><color=#53b739>5%</color><color=#ac9b83>攻魔道加成</color>",
+  "const_value_str": [
+   67,
+   500
+  ]
+ },
+ "110": {
+  "q_id": 110,
+  "const_name": "GuildQuitLimit",
+  "const_value": 900,
+  "const_desc": "行会成员退出限制 value=限制秒数"
+ },
+ "111": {
+  "q_id": 111,
+  "const_name": "GuildPresbyterAttr",
+  "const_desc": "长老光环属性,注意属性和显示文本保持一致",
+  "const_value_str_ex": "<color=#ac9b83>1.长老光环提供</color><color=#53b739>2%</color><color=#ac9b83>攻魔道加成</color>",
+  "const_value_str": [
+   67,
+   200
+  ]
+ },
+ "112": {
+  "q_id": 112,
+  "const_name": "GuildWarFlag",
+  "const_value": 300,
+  "const_value_ex": 5,
+  "const_desc": "仙盟战旗配置，value：召唤消耗贡献值，valueEx：每日可召唤次数"
+ },
+ "113": {
+  "q_id": 113,
+  "const_name": "SuckUpDelay",
+  "const_value": 150,
+  "const_desc": "吸取延迟时间（毫秒）（这是真实入包的时间）"
+ },
+ "114": {
+  "q_id": 114,
+  "const_name": "Guardia_equipment",
+  "const_value": 1,
+  "const_value_ex": 3,
+  "const_desc": "判断护卫神装的开启条件，value：判定护卫类型，valueEx：阶数"
+ },
+ "115": {
+  "q_id": 115,
+  "const_name": "AuctionInfo",
+  "const_value": 6,
+  "const_desc": "拍卖信息，value：上架数量"
+ },
+ "116": {
+  "q_id": 116,
+  "const_name": "AuctionRecover",
+  "const_desc": "拍卖回收信息，value_str：回收金额限制[[转生等级，个人当天回收金额限制]]",
+  "const_value_str": [
+   [
+    5,
+    10000
+   ],
+   [
+    999,
+    100000
+   ]
+  ]
+ },
+ "117": {
+  "q_id": 117,
+  "const_name": "AuctionGuildInfo",
+  "const_value": 100000,
+  "const_desc": "行会拍卖信息 value：分红上限"
+ },
+ "118": {
+  "q_id": 118,
+  "const_name": "CanPickBossType",
+  "const_desc": "可吸取boss类型",
+  "const_value_str": [
+   1,
+   2,
+   3,
+   500,
+   501,
+   502,
+   1001,
+   1002,
+   1003,
+   1004,
+   1006,
+   1007,
+   1017,
+   1101,
+   1019,
+   1020,
+   1021,
+   1022,
+   1023,
+   1024,
+   1107,
+   1028,
+   1029,
+   1102,
+   1034,
+   1035,
+   1036,
+   1038,
+   1042,
+   1044,
+   1045,
+   1046,
+   1055,
+   1056,
+   1057,
+   1061,
+   1063,
+   1065,
+   1078,
+   1090,
+   1091,
+   1092,
+   1093,
+   1121,
+   1126
+  ]
+ },
+ "119": {
+  "q_id": 119,
+  "const_name": "NotCanPickBossType",
+  "const_desc": "不可吸取boss类型",
+  "const_value_str": [
+   1005,
+   1039,
+   1041,
+   1103,
+   1104,
+   1105,
+   1045,
+   1058,
+   1062,
+   2006,
+   1106
+  ]
+ },
+ "120": {
+  "q_id": 120,
+  "const_name": "EquipLevel",
+  "const_value": 2,
+  "const_value_ex": 80,
+  "const_desc": "自动吸取装备阶数"
+ },
+ "121": {
+  "q_id": 121,
+  "const_name": "AuctionYaohe",
+  "const_desc": "拍卖吆喝",
+  "const_value_str_ex": "快来瞧瞧，新鲜上架的{item,%s,%s}。<color=#9ce7ff><u><on click ='hyperLink' param = '471'>前往查看</on></u></color>"
+ },
+ "122": {
+  "q_id": 122,
+  "const_name": "AuctionVIP",
+  "const_value": 0,
+  "const_desc": "点对点交易的vip开启条件"
+ },
+ "123": {
+  "q_id": 123,
+  "const_name": "CopyPeakDuelShop",
+  "const_value": 4,
+  "const_value_ex": 3,
+  "const_desc": "valueEx=每次活动刷新次数,const_value_str=[刷新次数，刷新价格]，value_str_ex：每次刷新取库的商品数量",
+  "const_value_str": [
+   [
+    1,
+    3000
+   ],
+   [
+    2,
+    3000
+   ],
+   [
+    3,
+    3000
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ "124": {
+  "q_id": 124,
+  "const_name": "WorshipReward",
+  "const_desc": "valueStr=膜拜奖励",
+  "const_value_str": [
+   [
+    20020002,
+    18888
+   ]
+  ]
+ },
+ "125": {
+  "q_id": 125,
+  "const_name": "DemonBossCopy",
+  "const_value": 100201,
+  "const_desc": "value=修罗BOSS副本ID"
+ },
+ "126": {
+  "q_id": 126,
+  "const_name": "SiXiangFIQinglong",
+  "const_desc": "四象青龙副装初始装备展示,[[[职业、部位、装备id]]]",
+  "const_value_str": [
+   [
+    [
+     1,
+     40,
+     404001100
+    ],
+    [
+     1,
+     41,
+     404101100
+    ],
+    [
+     1,
+     42,
+     404201100
+    ],
+    [
+     1,
+     43,
+     404301100
+    ],
+    [
+     1,
+     44,
+     404401100
+    ],
+    [
+     1,
+     45,
+     404501100
+    ]
+   ],
+   [
+    [
+     2,
+     40,
+     404001100
+    ],
+    [
+     2,
+     41,
+     404101100
+    ],
+    [
+     2,
+     42,
+     404201100
+    ],
+    [
+     2,
+     43,
+     404301100
+    ],
+    [
+     2,
+     44,
+     404401100
+    ],
+    [
+     2,
+     45,
+     404501100
+    ]
+   ],
+   [
+    [
+     3,
+     40,
+     404001100
+    ],
+    [
+     3,
+     41,
+     404101100
+    ],
+    [
+     3,
+     42,
+     404201100
+    ],
+    [
+     3,
+     43,
+     404301100
+    ],
+    [
+     3,
+     44,
+     404401100
+    ],
+    [
+     3,
+     45,
+     404501100
+    ]
+   ]
+  ]
+ },
+ "127": {
+  "q_id": 127,
+  "const_name": "SiXiangFIBaihu",
+  "const_desc": "四象白虎副装初始装备展示,[[[职业、部位、装备id]]]",
+  "const_value_str": [
+   [
+    [
+     1,
+     60,
+     406001100
+    ],
+    [
+     1,
+     61,
+     406101100
+    ],
+    [
+     1,
+     62,
+     406201100
+    ],
+    [
+     1,
+     63,
+     406301100
+    ],
+    [
+     1,
+     64,
+     406401100
+    ],
+    [
+     1,
+     65,
+     406501100
+    ]
+   ],
+   [
+    [
+     2,
+     60,
+     406001100
+    ],
+    [
+     2,
+     61,
+     406101100
+    ],
+    [
+     2,
+     62,
+     406201100
+    ],
+    [
+     2,
+     63,
+     406301100
+    ],
+    [
+     2,
+     64,
+     406401100
+    ],
+    [
+     2,
+     65,
+     406501100
+    ]
+   ],
+   [
+    [
+     3,
+     60,
+     406001100
+    ],
+    [
+     3,
+     61,
+     406101100
+    ],
+    [
+     3,
+     62,
+     406201100
+    ],
+    [
+     3,
+     63,
+     406301100
+    ],
+    [
+     3,
+     64,
+     406401100
+    ],
+    [
+     3,
+     65,
+     406501100
+    ]
+   ]
+  ]
+ },
+ "128": {
+  "q_id": 128,
+  "const_name": "SiXiangFIZhuque",
+  "const_desc": "四象朱雀副装初始装备展示,[[[职业、部位、装备id]]]",
+  "const_value_str": [
+   [
+    [
+     1,
+     80,
+     408001100
+    ],
+    [
+     1,
+     81,
+     408101100
+    ],
+    [
+     1,
+     82,
+     408201100
+    ],
+    [
+     1,
+     83,
+     408301100
+    ],
+    [
+     1,
+     84,
+     408401100
+    ],
+    [
+     1,
+     85,
+     408501100
+    ]
+   ],
+   [
+    [
+     2,
+     80,
+     408001100
+    ],
+    [
+     2,
+     81,
+     408101100
+    ],
+    [
+     2,
+     82,
+     408201100
+    ],
+    [
+     2,
+     83,
+     408301100
+    ],
+    [
+     2,
+     84,
+     408401100
+    ],
+    [
+     2,
+     85,
+     408501100
+    ]
+   ],
+   [
+    [
+     3,
+     80,
+     408001100
+    ],
+    [
+     3,
+     81,
+     408101100
+    ],
+    [
+     3,
+     82,
+     408201100
+    ],
+    [
+     3,
+     83,
+     408301100
+    ],
+    [
+     3,
+     84,
+     408401100
+    ],
+    [
+     3,
+     85,
+     408501100
+    ]
+   ]
+  ]
+ },
+ "129": {
+  "q_id": 129,
+  "const_name": "SiXiangFIXuanwu",
+  "const_desc": "四象玄武副装初始装备展示,[[[职业、部位、装备id]]]",
+  "const_value_str": [
+   [
+    [
+     1,
+     100,
+     410001100
+    ],
+    [
+     1,
+     101,
+     410101100
+    ],
+    [
+     1,
+     102,
+     410201100
+    ],
+    [
+     1,
+     103,
+     410301100
+    ],
+    [
+     1,
+     104,
+     410401100
+    ],
+    [
+     1,
+     105,
+     410501100
+    ]
+   ],
+   [
+    [
+     2,
+     100,
+     410001100
+    ],
+    [
+     2,
+     101,
+     410101100
+    ],
+    [
+     2,
+     102,
+     410201100
+    ],
+    [
+     2,
+     103,
+     410301100
+    ],
+    [
+     2,
+     104,
+     410401100
+    ],
+    [
+     2,
+     105,
+     410501100
+    ]
+   ],
+   [
+    [
+     3,
+     100,
+     410001100
+    ],
+    [
+     3,
+     101,
+     410101100
+    ],
+    [
+     3,
+     102,
+     410201100
+    ],
+    [
+     3,
+     103,
+     410301100
+    ],
+    [
+     3,
+     104,
+     410401100
+    ],
+    [
+     3,
+     105,
+     410501100
+    ]
+   ]
+  ]
+ },
+ "130": {
+  "q_id": 130,
+  "const_name": "NearPointRadius",
+  "const_desc": "玩法出生点/复活点半径配置[[地图类型(0代表默认)，最小半径，最大半径]]",
+  "const_value_str": [
+   [
+    0,
+    0,
+    5
+   ],
+   [
+    1501,
+    0,
+    5
+   ],
+   [
+    1502,
+    0,
+    2
+   ],
+   [
+    1504,
+    13,
+    28
+   ],
+   [
+    1506,
+    0,
+    3
+   ],
+   [
+    1509,
+    0,
+    30
+   ],
+   [
+    1510,
+    0,
+    30
+   ],
+   [
+    1511,
+    0,
+    30
+   ],
+   [
+    1512,
+    0,
+    30
+   ],
+   [
+    1513,
+    15,
+    26
+   ],
+   [
+    513,
+    10,
+    12
+   ],
+   [
+    1010,
+    0,
+    1
+   ],
+   [
+    1516,
+    0,
+    2
+   ],
+   [
+    520,
+    20,
+    34
+   ],
+   [
+    1521,
+    14,
+    16
+   ],
+   [
+    1542,
+    16,
+    18
+   ]
+  ]
+ },
+ "131": {
+  "q_id": 131,
+  "const_name": "FirstRechargeLimitNum",
+  "const_value": 80,
+  "const_desc": "首充完成条件，充值满8元才能领首充"
+ },
+ "132": {
+  "q_id": 132,
+  "const_name": "SteleRefresh_ex",
+  "const_value": 999990002,
+  "const_desc": "修罗BOSS已镇压专用墓碑的刷新Id（t_boss_refresh）"
+ },
+ "133": {
+  "q_id": 133,
+  "const_name": "AccpayRechargeLimit",
+  "const_value": 800,
+  "const_desc": "连充完成条件"
+ },
+ "134": {
+  "q_id": 134,
+  "const_name": "LuxuryAccpayRechargeLimit",
+  "const_value": 9800,
+  "const_desc": "豪华连充完成条件"
+ },
+ "135": {
+  "q_id": 135,
+  "const_name": "SiXiangScore",
+  "const_value": 50,
+  "const_value_ex": 1,
+  "const_desc": "战装达到xx阶（const_value）或xx重（const_value_ex）后，则对应四象类型的战装，在统计评分时不加上四象评分"
+ },
+ "136": {
+  "q_id": 136,
+  "const_name": "PersonalBossCopy",
+  "const_value": 100202,
+  "const_value_ex": 5,
+  "const_desc": "个人福利BOSS对应的副本ID，福利BOSS的每日归属次数"
+ },
+ "137": {
+  "q_id": 137,
+  "const_name": "GodAreaBossCopy",
+  "const_value": 50701,
+  "const_desc": "value：副本code，const_value_str：[[神域轮数，开启天数条件，几合几天],[轮数，开启天数条件，几合几天]]；const_value_str_ex：[[神域主题，持续天数],[神域主题，持续天数]]（1青龙 2白虎 3朱雀 4玄武 5羽翼 6护卫）",
+  "const_value_str": [
+   [
+    1,
+    2
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    6,
+    3
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    3
+   ]
+  ]
+ },
+ "138": {
+  "q_id": 138,
+  "const_name": "RareBossCopy",
+  "const_value": 100203,
+  "const_desc": "value=极品BOSS副本ID",
+  "const_value_str_ex": [
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    6,
+    3
+   ]
+  ]
+ },
+ "139": {
+  "q_id": 139,
+  "const_name": "BeKillDropRoleBag",
+  "const_desc": "被击杀时候，身上装备掉落概率，[EDressPos,概率]",
+  "const_value_str": [
+   [
+    1,
+    800
+   ],
+   [
+    2,
+    1200
+   ],
+   [
+    3,
+    800
+   ],
+   [
+    4,
+    1200
+   ],
+   [
+    5,
+    1200
+   ],
+   [
+    6,
+    1200
+   ],
+   [
+    7,
+    1200
+   ],
+   [
+    8,
+    1200
+   ],
+   [
+    9,
+    1200
+   ],
+   [
+    10,
+    1200
+   ],
+   [
+    52,
+    600
+   ],
+   [
+    53,
+    600
+   ],
+   [
+    54,
+    600
+   ]
+  ]
+ },
+ "140": {
+  "q_id": 140,
+  "const_name": "AncientBossCopy",
+  "const_value": 100204,
+  "const_value_ex": 100205,
+  "const_desc": "value：副本code，value_ex：4跨副本code",
+  "const_value_str_ex": "100206"
+ },
+ "141": {
+  "q_id": 141,
+  "const_name": "SandWarBase",
+  "const_value": 150201,
+  "const_desc": "value：副本code"
+ },
+ "142": {
+  "q_id": 142,
+  "const_name": "SandWarGuildNum",
+  "const_desc": "value_str：跨服阶段对应每个服仙盟数量[[1,6][2,3][3,2][4,2]]",
+  "const_value_str": [
+   [
+    1,
+    6
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    2
+   ]
+  ]
+ },
+ "143": {
+  "q_id": 143,
+  "const_name": "SandWarPoint1",
+  "const_desc": "value_str：攻破外城城门前出生/复活坐标",
+  "const_value_str": [
+   104,
+   111,
+   7
+  ]
+ },
+ "144": {
+  "q_id": 144,
+  "const_name": "SandWarPoint2",
+  "const_desc": "value_str：攻破外城城门后默认出生/复活坐标",
+  "const_value_str": [
+   64,
+   69,
+   7
+  ]
+ },
+ "145": {
+  "q_id": 145,
+  "const_name": "SandWarScore",
+  "const_desc": "value_str：积分[占领皇宫积分，活动时间内每5秒积分，击杀玩家积分，被击杀积分，助攻积分]",
+  "const_value_str": [
+   50,
+   6,
+   40,
+   15,
+   15
+  ]
+ },
+ "146": {
+  "q_id": 146,
+  "const_name": "SandWarMap",
+  "const_desc": "value_str：地图code[外城地图，内城地图，竞技场地图]",
+  "const_value_str": [
+   150201,
+   150202,
+   150301
+  ]
+ },
+ "147": {
+  "q_id": 147,
+  "const_name": "Ring",
+  "const_desc": "特戒开启value_str：[[道具小类，开启天数]]",
+  "const_value_str": [
+   [
+    27,
+    1
+   ],
+   [
+    28,
+    1
+   ],
+   [
+    29,
+    1
+   ],
+   [
+    30,
+    1
+   ],
+   [
+    31,
+    1
+   ],
+   [
+    32,
+    1
+   ]
+  ]
+ },
+ "148": {
+  "q_id": 148,
+  "const_name": "GodRing",
+  "const_desc": "神戒（特戒系统）开启value_str：[[道具小类，开启天数]]",
+  "const_value_str": [
+   [
+    33,
+    10
+   ],
+   [
+    34,
+    10
+   ],
+   [
+    35,
+    15
+   ],
+   [
+    36,
+    15
+   ],
+   [
+    37,
+    20
+   ],
+   [
+    38,
+    20
+   ]
+  ]
+ },
+ "149": {
+  "q_id": 149,
+  "const_name": "Wing",
+  "const_desc": "羽翼副装初始装备展示,[[[职业、部位、装备id]]]",
+  "const_value_str": [
+   [
+    [
+     1,
+     190,
+     419001100
+    ],
+    [
+     1,
+     191,
+     419101100
+    ],
+    [
+     1,
+     192,
+     419201100
+    ],
+    [
+     1,
+     193,
+     419301100
+    ],
+    [
+     1,
+     194,
+     419401100
+    ],
+    [
+     1,
+     195,
+     419501100
+    ]
+   ],
+   [
+    [
+     2,
+     190,
+     419001100
+    ],
+    [
+     2,
+     191,
+     419101100
+    ],
+    [
+     2,
+     192,
+     419201100
+    ],
+    [
+     2,
+     193,
+     419301100
+    ],
+    [
+     2,
+     194,
+     419401100
+    ],
+    [
+     2,
+     195,
+     419501100
+    ]
+   ],
+   [
+    [
+     3,
+     190,
+     419001100
+    ],
+    [
+     3,
+     191,
+     419101100
+    ],
+    [
+     3,
+     192,
+     419201100
+    ],
+    [
+     3,
+     193,
+     419301100
+    ],
+    [
+     3,
+     194,
+     419401100
+    ],
+    [
+     3,
+     195,
+     419501100
+    ]
+   ]
+  ]
+ },
+ "150": {
+  "q_id": 150,
+  "const_name": "Guard",
+  "const_desc": "护卫副装初始装备展示,[[[职业、部位、装备id]]]",
+  "const_value_str": [
+   [
+    [
+     1,
+     120,
+     412001100
+    ],
+    [
+     1,
+     121,
+     412101100
+    ],
+    [
+     1,
+     122,
+     412201100
+    ],
+    [
+     1,
+     123,
+     412301100
+    ],
+    [
+     1,
+     124,
+     412401100
+    ],
+    [
+     1,
+     125,
+     412501100
+    ]
+   ],
+   [
+    [
+     2,
+     120,
+     412001100
+    ],
+    [
+     2,
+     121,
+     412101100
+    ],
+    [
+     2,
+     122,
+     412201100
+    ],
+    [
+     2,
+     123,
+     412301100
+    ],
+    [
+     2,
+     124,
+     412401100
+    ],
+    [
+     2,
+     125,
+     412501100
+    ]
+   ],
+   [
+    [
+     3,
+     120,
+     412001100
+    ],
+    [
+     3,
+     121,
+     412101100
+    ],
+    [
+     3,
+     122,
+     412201100
+    ],
+    [
+     3,
+     123,
+     412301100
+    ],
+    [
+     3,
+     124,
+     412401100
+    ],
+    [
+     3,
+     125,
+     412501100
+    ]
+   ]
+  ]
+ },
+ "151": {
+  "q_id": 151,
+  "const_name": "SandWarArenaPoint1",
+  "const_desc": "value_str：竞技场对战玩家坐标1",
+  "const_value_str": [
+   16,
+   38,
+   1
+  ]
+ },
+ "152": {
+  "q_id": 152,
+  "const_name": "SandWarArenaPoint2",
+  "const_desc": "value_str：竞技场对战玩家坐标2",
+  "const_value_str": [
+   28,
+   26,
+   5
+  ]
+ },
+ "153": {
+  "q_id": 153,
+  "const_name": "SandWarPoint3",
+  "const_desc": "value_str:攻破外城城门后皇宫归属方出生/复活坐标",
+  "const_value_str": [
+   72,
+   107,
+   1
+  ]
+ },
+ "154": {
+  "q_id": 154,
+  "const_name": "Treasure",
+  "const_value": 4,
+  "const_value_ex": 2000000,
+  "const_desc": "寻宝配置，value=钻石次数，valueEx=钻石价格"
+ },
+ "155": {
+  "q_id": 155,
+  "const_name": "Treasure2",
+  "const_value": 5,
+  "const_value_ex": 104,
+  "const_desc": "寻宝配置，value=每次抽奖能得到的道具数，valueEx=最大轮数，const_value_str=钻石打折配置 [钻石抽奖次数，打折百分比]]",
+  "const_value_str": [
+   [
+    1,
+    50
+   ],
+   [
+    2,
+    75
+   ]
+  ]
+ },
+ "156": {
+  "q_id": 156,
+  "const_name": "Treasure_points",
+  "const_value": 0,
+  "const_value_ex": 50,
+  "const_desc": "寻宝积分，value=寻宝1次获得的积分 valueEx=奇珍次增加需要的寻宝次数"
+ },
+ "157": {
+  "q_id": 157,
+  "const_name": "SandWarCamp",
+  "const_desc": "攻城阶段阵营，value_str_ex=阵营1,阵营2",
+  "const_value_str_ex": "天罡,地煞"
+ },
+ "159": {
+  "q_id": 159,
+  "const_name": "EquipAttachSoul",
+  "const_desc": "附魂时装备阶数与角色转生的对应条件，角色转生不足则对应阶装备不可见[[装备阶数小值，装备阶数大值，≥角色转生可见可放入",
+  "const_value_str": [
+   [
+    60,
+    60,
+    0
+   ],
+   [
+    60,
+    61,
+    25
+   ],
+   [
+    60,
+    62,
+    30
+   ],
+   [
+    60,
+    63,
+    35
+   ],
+   [
+    60,
+    64,
+    40
+   ],
+   [
+    60,
+    65,
+    45
+   ],
+   [
+    60,
+    66,
+    50
+   ],
+   [
+    60,
+    67,
+    55
+   ],
+   [
+    60,
+    68,
+    60
+   ],
+   [
+    60,
+    69,
+    65
+   ],
+   [
+    60,
+    70,
+    70
+   ],
+   [
+    60,
+    71,
+    75
+   ],
+   [
+    60,
+    72,
+    80
+   ],
+   [
+    60,
+    73,
+    85
+   ],
+   [
+    60,
+    74,
+    90
+   ],
+   [
+    60,
+    75,
+    95
+   ]
+  ]
+ },
+ "160": {
+  "q_id": 160,
+  "const_name": "FIQinglongText",
+  "const_desc": "青龙界面说明",
+  "const_value_str_ex": "1、获得装备时将与<color=#3CE50E>随机一种四象</color>共鸣，觉醒<color=#3CE50E>四象属性加成</color>。已获得共鸣的装备，在交易、拾取时，共鸣的四象类型不会发生变化<br/>2、当装备与自身青龙印共鸣时，将获得额外青龙属性加成。青龙等级越高，装备加成属性越多"
+ },
+ "161": {
+  "q_id": 161,
+  "const_name": "FIBaihuText",
+  "const_desc": "白虎界面说明",
+  "const_value_str_ex": "1、获得装备时将与<color=#3CE50E>随机一种四象</color>共鸣，觉醒<color=#3CE50E>四象属性加成</color>。已获得共鸣的装备，在交易、拾取时，共鸣的四象类型不会发生变化<br/>2、当装备与自身白虎符共鸣时，将获得额外白虎属性加成。白虎等级越高，装备加成属性越多"
+ },
+ "162": {
+  "q_id": 162,
+  "const_name": "FIZhuqueText",
+  "const_desc": "朱雀界面说明",
+  "const_value_str_ex": "1、获得装备时将与<color=#3CE50E>随机一种四象</color>共鸣，觉醒<color=#3CE50E>四象属性加成</color>。已获得共鸣的装备，在交易、拾取时，共鸣的四象类型不会发生变化<br/>2、当装备与自身朱雀玉共鸣时，将获得额外朱雀属性加成。朱雀等级越高，装备加成属性越多"
+ },
+ "163": {
+  "q_id": 163,
+  "const_name": "FIXuanwuText",
+  "const_desc": "玄武界面说明",
+  "const_value_str_ex": "1、获得装备时将与<color=#3CE50E>随机一种四象</color>共鸣，觉醒<color=#3CE50E>四象属性加成</color>。已获得共鸣的装备，在交易、拾取时，共鸣的四象类型不会发生变化<br/>2、当装备与自身玄武盾共鸣时，将获得额外玄武属性加成。玄武等级越高，装备加成属性越多"
+ },
+ "164": {
+  "q_id": 164,
+  "const_name": "LifeNPCClearCdMax",
+  "const_value": 90,
+  "const_value_ex": 10000,
+  "const_desc": "val:回血NPC清cd回血最大次数,ex:消耗的元宝(需求是1W钻"
+ },
+ "165": {
+  "q_id": 165,
+  "const_name": "ExerciseRoomGuaji",
+  "const_value": 43200,
+  "const_desc": "练功房挂机时长上限"
+ },
+ "166": {
+  "q_id": 166,
+  "const_name": "LoadingSettings",
+  "const_desc": "loading图片的表现配置 {assetname:XXXX,servopenday:ZZZZ} ",
+  "const_value_str": [
+   {
+    "assetname": "dl_bg_shenmo",
+    "servopenday": 1
+   },
+   {
+    "assetname": "dl_bg_03",
+    "servopenday": 20
+   },
+   {
+    "assetname": "dl_bg_05",
+    "servopenday": 50
+   }
+  ]
+ },
+ "167": {
+  "q_id": 167,
+  "const_name": "LoadingTextShow",
+  "const_desc": "loading的文字配置 [{MainlandLevel=大陆数，TEXT=文字}]",
+  "const_value_str": [
+   {
+    "MainlandLevel": 1,
+    "TEXT": [
+     "刀光剑影间，你的传奇正在加载...",
+     "沃玛号角已吹响，行会征途再启",
+     "命运之刃已出鞘，谁将问鼎玛法之巅？",
+     "兄弟齐聚，传奇不灭！热血重燃，再战沙场！",
+     "沙巴克的战旗在腥风血雨中飘扬",
+     "祖玛教主的低吼震颤古老寺庙",
+     "比奇城的铁匠正在淬炼神兵",
+     "盟重土城的黄沙漫过千年石碑",
+     "石墓阵的火把照亮屠龙者的路",
+     "沃玛森林的迷雾笼罩着异变",
+     "赤月峡谷的恶魔睁开猩红之眼",
+     "封魔谷的雷霆劈开混沌",
+     "苍月岛的海浪冲刷着神秘图腾",
+     "玛法大陆的史诗等待续写...",
+     "玛法大陆的烈焰与寒冰从未停息，你的传奇将从这里开始！",
+     "远古战魂在血色峡谷苏醒，拿起武器，书写新的史诗！",
+     "沙巴克城的烽烟已点燃，是守护荣耀，还是成为征服者？"
+    ]
+   },
+   {
+    "MainlandLevel": 10,
+    "TEXT": [
+     "修为遇到瓶颈？不妨提升修真境界试试！",
+     "相传，矿洞禁地埋葬着上古尸王遗骸，其内珍宝无数...",
+     "每天挑战3次修炼室，可获大量仙玉，不要错过哦~",
+     "击败修炼室关底的BOSS，可获得稀有装备奖励哦~",
+     "持有修真腰牌者方可进入修炼室，高级修炼室奖励更丰厚~",
+     "矿洞禁地传送阵周期性开启，开启期间可免费进入哦~",
+     "修炼室由各宗掌门幻象坐镇，乃天下修士历练之宝地！",
+     "灵兽岛内仙兽云集，若要寻一好坐骑，不妨前往一探！",
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "仙玉不是万能的，没仙玉是万万不能的！",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。"
+    ]
+   },
+   {
+    "MainlandLevel": 11,
+    "TEXT": [
+     "修为遇到瓶颈？不妨提升修真境界试试！",
+     "相传，矿洞禁地埋葬着上古尸王遗骸，其内珍宝无数...",
+     "持有修真腰牌者方可进入修炼室，高级修炼室奖励更丰厚~",
+     "修炼室由各宗掌门幻象坐镇，乃天下修士历练之宝地！",
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "洞天福地乃各宗掌门闭关之地，凡人不可擅闯！",
+     "矿洞禁地二层内怪物更加凶猛，但奖励也更丰厚！",
+     "相传，葬龙渊内有上古神龙出没，乃大机缘！",
+     "天道宗乃修士踏入修真界的第一座山门",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。"
+    ]
+   },
+   {
+    "MainlandLevel": 12,
+    "TEXT": [
+     "修为遇到瓶颈？不妨提升修真境界试试！",
+     "相传，矿洞禁地埋葬着上古尸王遗骸，其内珍宝无数...",
+     "持有修真腰牌者方可进入修炼室，高级修炼室奖励更丰厚~",
+     "修炼室由各宗掌门幻象坐镇，乃天下修士历练之宝地！",
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "洞天福地乃各宗掌门闭关之地，凡人不可擅闯！",
+     "矿洞禁地二层内怪物更加凶猛，但奖励也更丰厚！",
+     "相传，葬龙渊内有上古神龙出没，乃大机缘！",
+     "灵兽岛内仙兽云集，若要寻一好坐骑，不妨前往一探！",
+     "古墓现世，其内珍宝无数，天下修士趋之若鹜！",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。"
+    ]
+   },
+   {
+    "MainlandLevel": 13,
+    "TEXT": [
+     "修为遇到瓶颈？不妨提升修真境界试试！",
+     "持有修真腰牌者方可进入修炼室，高级修炼室奖励更丰厚~",
+     "修炼室由各宗掌门幻象坐镇，乃天下修士历练之宝地！",
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "洞天福地乃各宗掌门闭关之地，凡人不可擅闯！",
+     "灵兽岛内仙兽云集，若要寻一好坐骑，不妨前往一探！",
+     "妖王禁地内镇压着上古妖王，虽凶险，却也是机缘无限！",
+     "镇塔人肩负镇守锁妖塔的使命，世代不得擅离！",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。"
+    ]
+   },
+   {
+    "MainlandLevel": 14,
+    "TEXT": [
+     "修为遇到瓶颈？不妨提升修真境界试试！",
+     "持有修真腰牌者方可进入修炼室，高级修炼室奖励更丰厚~",
+     "修炼室由各宗掌门幻象坐镇，乃天下修士历练之宝地！",
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "洞天福地乃各宗掌门闭关之地，凡人不可擅闯！",
+     "妖王禁地内镇压着上古妖王，虽凶险，却也是机缘无限！",
+     "飞剑练成之日，亦是修士飞天之时。",
+     "每天挑战3次修炼室，可获大量仙玉，不要错过哦~",
+     "击败修炼室关底的BOSS，可获得稀有装备奖励哦~",
+     "奇门遁甲之钞能力，可消耗钻石进行斩杀，我是土豪我怕谁！",
+     "奇门遁甲之御龙术，可免疫青龙秘术，刀不离手！",
+     "奇门遁甲之盾龟术，可免疫玄武秘术，不变和平！",
+     "奇门遁甲之斩仙术，可抵抗修仙压制，逆行伐仙。",
+     "奇门遁甲之护体术，可降低单次受伤上限，实属保命神术。",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。"
+    ]
+   },
+   {
+    "MainlandLevel": 15,
+    "TEXT": [
+     "修为遇到瓶颈？不妨提升修真境界试试！",
+     "持有修真腰牌者方可进入修炼室，高级修炼室奖励更丰厚~",
+     "修炼室由各宗掌门幻象坐镇，乃天下修士历练之宝地！",
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "洞天福地乃各宗掌门闭关之地，凡人不可擅闯！",
+     "每天挑战3次修炼室，可获大量仙玉，不要错过哦~",
+     "击败修炼室关底的BOSS，可获得稀有装备奖励哦~",
+     "飞仙禁地乃上古修士羽化之地，聚集着无数飞升失败的残魂！",
+     "武神殿乃古神族以洪荒熔炉铸造的炼体圣地~",
+     "击杀演武场中每一关的BOSS，均有几率获得珍稀奖励哦~",
+     "修炼肉身，可以进入武神殿更高层数地图！",
+     "天外天原为上古神族遗址，由古修士重建而成。",
+     "持有武神虎符者方可进入演武场，高级演武场奖励更丰厚~",
+     "修炼分为两派，法修以术法克敌，体修以力量制胜。",
+     "奇门遁甲之钞能力，可消耗钻石进行斩杀，我是土豪我怕谁！",
+     "奇门遁甲之御龙术，可免疫青龙秘术，刀不离手！",
+     "奇门遁甲之盾龟术，可免疫玄武秘术，不变和平！",
+     "奇门遁甲之斩仙术，可抵抗修仙压制，逆行伐仙。",
+     "奇门遁甲之护体术，可降低单次受伤上限，实属保命神术。",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。"
+    ]
+   },
+   {
+    "MainlandLevel": 16,
+    "TEXT": [
+     "修为遇到瓶颈？不妨提升修真境界试试！",
+     "持有修真腰牌者方可进入修炼室，高级修炼室奖励更丰厚~",
+     "修炼室由各宗掌门幻象坐镇，乃天下修士历练之宝地！",
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "洞天福地乃各宗掌门闭关之地，凡人不可擅闯！",
+     "每天挑战3次修炼室，可获大量仙玉，不要错过哦~",
+     "击败修炼室关底的BOSS，可获得稀有装备奖励哦~",
+     "进阶飞剑驰骋九重天，收集剑魂练就无上剑诀",
+     "渡劫飞升需循序渐进，雷劫越少，成功率越高！",
+     "击杀演武场中每一关的BOSS，均有几率获得珍稀奖励哦~",
+     "修炼肉身，可以进入武神殿更高层数地图！",
+     "提升渡劫重数，可挑战高级跨服福利BOSS，获得更高奖励！",
+     "持有武神虎符者方可进入演武场，高级演武场奖励更丰厚~",
+     "修炼分为两派，法修以术法克敌，体修以力量制胜。",
+     "南天门乃是天界入口，凡登仙之修士，皆于此地始。",
+     "奇门遁甲之钞能力，可消耗钻石进行斩杀，我是土豪我怕谁！",
+     "奇门遁甲之御龙术，可免疫青龙秘术，刀不离手！",
+     "奇门遁甲之盾龟术，可免疫玄武秘术，不变和平！",
+     "奇门遁甲之斩仙术，可抵抗修仙压制，逆行伐仙。",
+     "奇门遁甲之护体术，可降低单次受伤上限，实属保命神术。",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。"
+    ]
+   },
+   {
+    "MainlandLevel": 17,
+    "TEXT": [
+     "修为遇到瓶颈？不妨提升修真境界试试！",
+     "持有修真腰牌者方可进入修炼室，高级修炼室奖励更丰厚~",
+     "修炼室由各宗掌门幻象坐镇，乃天下修士历练之宝地！",
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "洞天福地乃各宗掌门闭关之地，凡人不可擅闯！",
+     "每天挑战3次修炼室，可获大量仙玉，不要错过哦~",
+     "击败修炼室关底的BOSS，可获得稀有装备奖励哦~",
+     "进阶飞剑驰骋九重天，收集剑魂练就无上剑诀",
+     "渡劫飞升需循序渐进，雷劫越少，成功率越高！",
+     "击杀演武场中每一关的BOSS，均有几率获得珍稀奖励哦~",
+     "修炼肉身，可以进入武神殿更高层数地图！",
+     "提升渡劫重数，可挑战高级跨服福利BOSS，获得更高奖励！",
+     "持有武神虎符者方可进入演武场，高级演武场奖励更丰厚~",
+     "修炼分为两派，法修以术法克敌，体修以力量制胜。",
+     "南天门乃是天界入口，凡登仙之修士，皆于此地始。",
+     "奇门遁甲之钞能力，可消耗钻石进行斩杀，我是土豪我怕谁！",
+     "奇门遁甲之御龙术，可免疫青龙秘术，刀不离手！",
+     "奇门遁甲之盾龟术，可免疫玄武秘术，不变和平！",
+     "奇门遁甲之斩仙术，可抵抗修仙压制，逆行伐仙。",
+     "奇门遁甲之护体术，可降低单次受伤上限，实属保命神术。",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。",
+     "集齐武道神兵，可将敌人变羊。正所谓“武功再高，也怕羊刀”",
+     "多余的武神专属可用于提升武神传承，获得大量属性加成哦~",
+     "提升武神传承，可进入名将坛更高层地图！",
+     "击杀名将坛3层BOSS，有几率掉落特殊武道神兵！",
+     "星域主宰掉落的星界贡品，可用于供奉世界兽，获取高额属性加成~",
+     "集齐星君密匙，可进入星辰阁二层，讨伐星域主宰！",
+     "四方星君镇守星辰阁千年，其守护的星君密匙乃进入星辰阁二层的关键所在！"
+    ]
+   },
+   {
+    "MainlandLevel": 18,
+    "TEXT": [
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "进阶飞剑驰骋九重天，收集剑魂练就无上剑诀",
+     "修炼分为两派，法修以术法克敌，体修以力量制胜。",
+     "奇门遁甲之钞能力，可消耗钻石进行斩杀，我是土豪我怕谁！",
+     "奇门遁甲之御龙术，可免疫青龙秘术，刀不离手！",
+     "奇门遁甲之盾龟术，可免疫玄武秘术，不变和平！",
+     "奇门遁甲之斩仙术，可抵抗修仙压制，逆行伐仙。",
+     "奇门遁甲之护体术，可降低单次受伤上限，实属保命神术。",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。",
+     "集齐武道神兵，可将敌人变羊。正所谓“武功再高，也怕羊刀”",
+     "多余的武神专属可用于提升武神传承，获得大量属性加成哦~",
+     "神魔并非正邪之分，乃信仰的力量不同",
+     "濒死时将进入灵体状态，化身神魔，逆转战局",
+     "神乃至刚灵体，固若金汤，牢不可破",
+     "魔乃嗜血灵体，杀敌回血，越战越勇",
+     "挑战乌托邦不仅可升级启示录，还可收集天书第五卷",
+     "提高启示录等级，可进入乌托邦更高层数",
+     "神·麻痹戒指可威压普通麻痹使强敌陷入凝滞，逆转战局",
+     "提升轮回等级，掌控生死轮回，对低轮回者形成绝对压制",
+     "轮回塔中，万千功法随心搭配，自创独门流派，问鼎巅峰",
+     "镶嵌轮回命格，演化诸天星象，不同组合应对万变战局",
+     "唤醒轮回饕餮，可吞噬旧日等级丹/转生丹，化腐朽为神奇",
+     "炼化无限源石，汲取混沌本源，觉醒神秘而强大的战斗属性",
+     "集六道轮回装备证得轮回因果，获大量神魔属性加持",
+     "探索乌托邦可爆入魔装备，以入魔之道点化装备，灌注无上魔威",
+     "洗练装备，脱胎换骨，挖掘深藏的潜力，属性蜕变升华"
+    ]
+   },
+   {
+    "MainlandLevel": 19,
+    "TEXT": [
+     "仙玉乃通行于修真界的珍贵物品，可换取大量宝物。",
+     "进阶飞剑驰骋九重天，收集剑魂练就无上剑诀",
+     "修炼分为两派，法修以术法克敌，体修以力量制胜。",
+     "奇门遁甲之钞能力，可消耗钻石进行斩杀，我是土豪我怕谁！",
+     "奇门遁甲之御龙术，可免疫青龙秘术，刀不离手！",
+     "奇门遁甲之盾龟术，可免疫玄武秘术，不变和平！",
+     "奇门遁甲之斩仙术，可抵抗修仙压制，逆行伐仙。",
+     "奇门遁甲之护体术，可降低单次受伤上限，实属保命神术。",
+     "提升青龙秘术，可将敌人武器打回背包。",
+     "提升白虎秘术，可将敌人打成红名。",
+     "提升朱雀秘术，可将敌人回城道具打落。",
+     "提升玄武秘术，可将敌人打为和平模式。",
+     "集齐武道神兵，可将敌人变羊。正所谓“武功再高，也怕羊刀”",
+     "多余的武神专属可用于提升武神传承，获得大量属性加成哦~",
+     "神魔并非正邪之分，乃信仰的力量不同",
+     "濒死时将进入灵体状态，化身神魔，逆转战局",
+     "神乃至刚灵体，固若金汤，牢不可破",
+     "魔乃嗜血灵体，杀敌回血，越战越勇",
+     "挑战乌托邦不仅可升级启示录，还可收集天书第五卷",
+     "提高启示录等级，可进入乌托邦更高层数",
+     "神·麻痹戒指可威压普通麻痹使强敌陷入凝滞，逆转战局",
+     "提升轮回等级，掌控生死轮回，对低轮回者形成绝对压制",
+     "轮回塔中，万千功法随心搭配，自创独门流派，问鼎巅峰",
+     "镶嵌轮回命格，演化诸天星象，不同组合应对万变战局",
+     "唤醒轮回饕餮，可吞噬旧日等级丹/转生丹，化腐朽为神奇",
+     "炼化无限源石，汲取混沌本源，觉醒神秘而强大的战斗属性",
+     "集六道轮回装备证得轮回因果，获大量神魔属性加持",
+     "探索乌托邦可爆入魔装备，以入魔之道点化装备，灌注无上魔威",
+     "洗练装备，脱胎换骨，挖掘深藏的潜力，属性蜕变升华",
+     "承匠神衣钵，唤神机傀儡，以天工之术征战四方",
+     "神机傀儡伴身御敌，步步进化，更显天工造物之威",
+     "天工原石入炉，炼傀儡部件，得矩阵精进之材",
+     "天工矩阵内蕴六大争锋之技，傀儡得其加持，更添神威",
+     "矩阵之力，既可壮己方傀儡之威，亦可削敌方傀儡之势",
+     "百般暗器随心自铸，奇招助阵，争锋更添变数",
+     "暗器词条暗藏玄机，羁绊巧配，方显独门机巧",
+     "晋匠神头衔，掌争锋压制之力，启匠神BOSS之战",
+     "矿工头衔达标，方可踏入匠神矿场，循矿脉而寻珍藏",
+     "千锤百凿皆为历练，挖矿积攒熟练度，功足可晋矿工头衔",
+     "矿石以重为贵，分量愈重，愈是稀有，所蕴属性亦愈佳",
+     "集挖矿装备，精采掘之术，既增开采效率，亦丰高级原矿所获"
+    ]
+   }
+  ]
+ },
+ "168": {
+  "q_id": 168,
+  "const_name": "SandWarHideBuff",
+  "const_value": 150001,
+  "const_desc": "沙城争霸隐身所需BUFF"
+ },
+ "169": {
+  "q_id": 169,
+  "const_name": "BossCome",
+  "const_value": 100010,
+  "const_value_ex": 1000100001,
+  "const_desc": "金龟降临玩法所需参数，value是BOSS刷新地图，value_ex是BOSS的刷新配置ID，value_str为击杀BOSS发放的称号 value_str_ex是boss刷新配置[[天数,刷新Id]]",
+  "const_value_str_ex": [
+   [
+    1,
+    1000100002
+   ],
+   [
+    2,
+    1000100003
+   ],
+   [
+    3,
+    1000100004
+   ],
+   [
+    4,
+    1000100005
+   ],
+   [
+    5,
+    1000100006
+   ],
+   [
+    6,
+    1000100007
+   ],
+   [
+    7,
+    1000100008
+   ],
+   [
+    8,
+    1000100009
+   ]
+  ]
+ },
+ "170": {
+  "q_id": 170,
+  "const_name": "LifeNPCCd",
+  "const_value": 80,
+  "const_desc": "val:回血NPC清的CD 单位是秒"
+ },
+ "171": {
+  "q_id": 171,
+  "const_name": "LifeNPCList",
+  "const_desc": "回血npc的列表[[mapid，npcid]，[mapid，npcid]]",
+  "const_value_str": [
+   [
+    100010,
+    100010101
+   ],
+   [
+    100020,
+    100020200
+   ],
+   [
+    100030,
+    100030200
+   ],
+   [
+    100040,
+    100040200
+   ],
+   [
+    100050,
+    100050200
+   ],
+   [
+    100060,
+    100060200
+   ],
+   [
+    100070,
+    100070200
+   ],
+   [
+    100080,
+    100080200
+   ],
+   [
+    100090,
+    100090200
+   ],
+   [
+    100100,
+    100100132
+   ]
+  ]
+ },
+ "173": {
+  "q_id": 173,
+  "const_name": "SandWarTitle",
+  "const_value_ex": 21260002,
+  "const_desc": "沙城争霸活动时装发放：valueEx；称号发放，value_str：[城主称号物品code, 副城主称号物品code, 城主行会人员称号物品code]",
+  "const_value_str": [
+   20120026,
+   20120040,
+   20120101
+  ]
+ },
+ "174": {
+  "q_id": 174,
+  "const_name": "ShengXiaozhen",
+  "const_desc": "生肖龙脉-珍字部位类型",
+  "const_value_str": [
+   146,
+   152,
+   169,
+   168
+  ]
+ },
+ "175": {
+  "q_id": 175,
+  "const_name": "YunBiaoBase",
+  "const_value": 150501,
+  "const_value_ex": 150501,
+  "const_desc": "运镖 value：副本code，value_ex：pk地图mapCode"
+ },
+ "176": {
+  "q_id": 176,
+  "const_name": "YunBiaoTimes",
+  "const_value": 3,
+  "const_value_ex": 2,
+  "const_desc": "运镖 value：每日押镖次数，value_ex：每日劫镖次数"
+ },
+ "177": {
+  "q_id": 177,
+  "const_name": "YunBiaoInsure",
+  "const_value": 200,
+  "const_value_ex": 1,
+  "const_desc": "运镖 保险配置 value：购买保险消耗充值钻石数量，value_ex：开服前n天自动购买保险——去掉了保险功能，暂时作废"
+ },
+ "178": {
+  "q_id": 178,
+  "const_name": "YunBiaoOrder",
+  "const_value": 30000,
+  "const_desc": "运镖 押镖令 value：购买押镖令需补齐的绑定钻石"
+ },
+ "179": {
+  "q_id": 179,
+  "const_name": "YunBiaoPlunder",
+  "const_value": 2000,
+  "const_value_ex": 90,
+  "const_desc": "运镖  value：劫镖奖励万分比，value_ex：运镖保护时间（秒）"
+ },
+ "180": {
+  "q_id": 180,
+  "const_name": "YunBiaoPkPoint",
+  "const_desc": "运镖value_str：竞技场对战玩家坐标1；竞技场对战玩家坐标2",
+  "const_value_str": [
+   [
+    30,
+    11,
+    5
+   ],
+   [
+    9,
+    34,
+    1
+   ]
+  ]
+ },
+ "181": {
+  "q_id": 181,
+  "const_name": "SandWarKingModel1—3",
+  "const_value": 71220,
+  "const_desc": "value：沙城争霸展示翅膀code；value_str：沙城争霸虚位以待的三个模型内观",
+  "const_value_str": [
+   [
+    [
+     215,
+     1005260
+    ],
+    [
+     240,
+     107001
+    ],
+    [
+     241,
+     40240
+    ],
+    [
+     242,
+     71220
+    ]
+   ],
+   [
+    [
+     215,
+     1005400
+    ],
+    [
+     240,
+     107001
+    ],
+    [
+     241,
+     104000
+    ]
+   ],
+   [
+    [
+     215,
+     1005400
+    ],
+    [
+     240,
+     107002
+    ],
+    [
+     241,
+     104000
+    ]
+   ]
+  ]
+ },
+ "182": {
+  "q_id": 182,
+  "const_name": "YunBiaoTask",
+  "const_value": 1003036,
+  "const_desc": "value：运镖NPC code；value_str：运镖假任务标题；value_str_ex：任务描述",
+  "const_value_str_ex": "今日押镖"
+ },
+ "183": {
+  "q_id": 183,
+  "const_name": "JieBiaoTask",
+  "const_value": 1003036,
+  "const_desc": "value：运镖NPC code；value_str：劫镖假任务标题；value_str：劫镖难度区间（容易→极度危险）value_str_ex：任务描述",
+  "const_value_str_ex": "今日劫镖",
+  "const_value_str": [
+   [
+    0,
+    8000
+   ],
+   [
+    8001,
+    12500
+   ],
+   [
+    12501,
+    18000
+   ],
+   [
+    18001,
+    9999999
+   ]
+  ]
+ },
+ "184": {
+  "q_id": 184,
+  "const_name": "DeityBaseInfo",
+  "const_value": 1001,
+  "const_value_ex": 2,
+  "const_desc": "天神 value：全套装备激活皮肤Code；value_ex：新孔位需要的天神装备阶数；value_str：出战开孔消耗（元宝）[[孔位,消耗数量],[孔位,消耗数量]]",
+  "const_value_str": [
+   [
+    2,
+    200000
+   ],
+   [
+    3,
+    500000
+   ],
+   [
+    4,
+    1000000
+   ]
+  ]
+ },
+ "185": {
+  "q_id": 185,
+  "const_name": "SandWarCoordinate",
+  "const_desc": "value_str：攻打皇宫阶段的寻路坐标点",
+  "const_value_str": [
+   [
+    57,
+    59
+   ]
+  ]
+ },
+ "186": {
+  "q_id": 186,
+  "const_name": "PrivilegeBOSSBehead",
+  "const_desc": "斩首特权boss类型配置，value_str：boss类型集合",
+  "const_value_str": [
+   146,
+   152,
+   169,
+   168
+  ]
+ },
+ "187": {
+  "q_id": 187,
+  "const_name": "EquipRole",
+  "const_value": 61,
+  "const_value_ex": 48,
+  "const_desc": "const_value_ex：xx阶以上（≥）战装可融合升星；const_value：xx阶（≥）战装可附魂"
+ },
+ "188": {
+  "q_id": 188,
+  "const_name": "YunBiaoDuiren",
+  "const_desc": "const_value_str:运镖玩法怼人快捷语录",
+  "const_value_str": [
+   "就这水平还学人劫镖？怕不是来碰瓷的。",
+   "我还没用力就把你干倒了，建议当马拉镖锻炼身体。",
+   "肯当我的坐骑给我拉镖车的话，也可以分你点奖励。",
+   "明明只想默默地运镖，你偏偏要来招惹我。",
+   "镖车开的太快，不小心碾死你真的抱歉。"
+  ]
+ },
+ "189": {
+  "q_id": 189,
+  "const_name": "YunBiaoChaofeng",
+  "const_desc": "const_value_str:运镖玩法嘲讽快捷语录",
+  "const_value_str": [
+   "我和镖车说拜拜了，你和你的脸皮也说拜拜了。",
+   "下次让我碰到你的镖车，连带着轮子一起给你劫走。",
+   "劫我镖车拿的东西，待会狠狠地从你身上爆回来。",
+   "你最好等我睡了再运镖，否则我就要让你睡不着了。",
+   "下次化身玛法镖神，带着我的镖车一脚油门给你撞出玛法大陆。"
+  ]
+ },
+ "190": {
+  "q_id": 190,
+  "const_name": "expAquarius1",
+  "const_value": 100,
+  "const_desc": "经验宝瓶 value：一次提取需要的经验瓶值，value_str：怪物的经验瓶经验[BOSS类型，1小怪，2精英，3BOSS，经验瓶经验]",
+  "const_value_str": [
+   [
+    1,
+    10
+   ],
+   [
+    2,
+    40
+   ],
+   [
+    3,
+    125
+   ]
+  ]
+ },
+ "191": {
+  "q_id": 191,
+  "const_name": "expAquarius2",
+  "const_value": 20,
+  "const_value_ex": 500,
+  "const_desc": "经验宝瓶 value：基础次数，value_ex：提取消耗，value_str_ex：倍数信息（倍数，万分比概率，最少次数，最大次数）",
+  "const_value_str_ex": "2,8350,0,0;3,1000,2,10;4,400,12,25;5,250,20,40;",
+  "const_value_str": [
+   [
+    2,
+    8350
+   ],
+   [
+    3,
+    1000
+   ],
+   [
+    4,
+    400
+   ],
+   [
+    5,
+    250
+   ]
+  ]
+ },
+ "193": {
+  "q_id": 193,
+  "const_name": "YunBiaoDouble",
+  "const_value": 0,
+  "const_value_ex": 3,
+  "const_desc": "value配开服前n天运镖双倍；value_ex配前n次运镖双倍"
+ },
+ "194": {
+  "q_id": 194,
+  "const_name": "SpecialPetPrivilege",
+  "const_value": 128010,
+  "const_value_ex": 101,
+  "const_desc": "特殊的带拾取特权的宠物 特权ID与宠物信息的绑定关系；value=时装code，value_ex=特权code"
+ },
+ "195": {
+  "q_id": 195,
+  "const_name": "YunBiaoPath",
+  "const_desc": "const_value_str：运镖界面中玩家行使的起点至重点坐标[x1,y1,x2,y2]，1为起点，2为终点",
+  "const_value_str": [
+   [
+    108,
+    308,
+    4212,
+    3044
+   ],
+   [
+    180,
+    260,
+    4284,
+    2996
+   ],
+   [
+    252,
+    212,
+    4356,
+    2948
+   ],
+   [
+    324,
+    164,
+    4428,
+    2900
+   ],
+   [
+    396,
+    116,
+    4500,
+    2852
+   ],
+   [
+    468,
+    68,
+    4572,
+    2804
+   ]
+  ]
+ },
+ "196": {
+  "q_id": 196,
+  "const_name": "GlobalBossBase",
+  "const_value": 150601,
+  "const_value_ex": 20120041,
+  "const_desc": "value：副本code；value_ex：发放称号itemCode"
+ },
+ "197": {
+  "q_id": 197,
+  "const_name": "GlobalBossTaker",
+  "const_value": 5000,
+  "const_desc": "value：死亡扣伤害比例万分比"
+ },
+ "198": {
+  "q_id": 198,
+  "const_name": "GlobalBossInspire1",
+  "const_value": 500000,
+  "const_value_ex": 5,
+  "const_desc": "value：鼓舞消耗元宝数量，value_ex：最多使用次数，value_str：鼓舞攻击万分比，value_str_ex字段配buffCode",
+  "const_value_str_ex": "900102",
+  "const_value_str": [
+   [
+    300
+   ]
+  ]
+ },
+ "199": {
+  "q_id": 199,
+  "const_name": "GlobalBossInspire2",
+  "const_value": 5000,
+  "const_value_ex": 5,
+  "const_desc": "value：鼓舞消耗钻石数量，value_ex：最多使用次数，value_str：鼓舞攻击万分比，value_str_ex字段配buffCode",
+  "const_value_str_ex": "900101",
+  "const_value_str": [
+   [
+    300
+   ]
+  ]
+ },
+ "200": {
+  "q_id": 200,
+  "const_name": "MaterialCopyTask",
+  "const_value": 150,
+  "const_value_ex": 1003008,
+  "const_desc": "value：材料副本假任务出现等级，const_value_ex：任务目标"
+ },
+ "201": {
+  "q_id": 201,
+  "const_name": "TulongRate",
+  "const_value": 90101,
+  "const_value_ex": 90101,
+  "const_desc": "value:2倍buffCode,  value_ex:大于等于3倍buff"
+ },
+ "202": {
+  "q_id": 202,
+  "const_name": "DeityTask",
+  "const_value": 1011,
+  "const_desc": "天神开启任务剩余时间：const_value：开启的任务id；const_value_str显示的剩余时间：[[剩余任务数量小值，剩余任务数量大值，显示的分钟",
+  "const_value_str": [
+   [
+    1,
+    1,
+    11
+   ],
+   [
+    2,
+    3,
+    8
+   ],
+   [
+    4,
+    5,
+    6
+   ],
+   [
+    6,
+    999,
+    1
+   ]
+  ]
+ },
+ "203": {
+  "q_id": 203,
+  "const_name": "ServerAccpayRechargeLimit",
+  "const_value": 3000,
+  "const_desc": "开服连充完成条件"
+ },
+ "204": {
+  "q_id": 204,
+  "const_name": "PrivilegeFirstHurt",
+  "const_value": 9000,
+  "const_value_ex": 1000,
+  "const_desc": "斩首特权,val:血量比例，val_ex:扣血比例，str:boss类型",
+  "const_value_str": [
+   500,
+   1001,
+   1002,
+   1003,
+   1004,
+   1006,
+   1007,
+   1017,
+   1019,
+   1020,
+   1021,
+   1022
+  ]
+ },
+ "205": {
+  "q_id": 205,
+  "const_name": "RechargeSlogan",
+  "const_desc": "充值口号出现控制,const_value_str：[[出现天数，消失天数，口号],[出现天数，消失天数，口号]…...]",
+  "const_value_str": [
+   [
+    10,
+    16,
+    "合服后可重置首充多倍"
+   ],
+   [
+    20,
+    26,
+    "二次合服后可重置首充多倍"
+   ]
+  ]
+ },
+ "206": {
+  "q_id": 206,
+  "const_name": "Sand War rewardshow",
+  "const_desc": "开服活动攻占沙城奖励展示const_value_str",
+  "const_value_str": [
+   [
+    20100044,
+    1
+   ],
+   [
+    20120009,
+    1
+   ],
+   [
+    20620001,
+    1
+   ],
+   [
+    20610031,
+    1
+   ],
+   [
+    20620008,
+    1
+   ]
+  ]
+ },
+ "207": {
+  "q_id": 207,
+  "const_name": "limit_time_pet",
+  "const_value": 20130200,
+  "const_desc": "新手流程送的限时宠物的code"
+ },
+ "208": {
+  "q_id": 208,
+  "const_name": "GuildRedPacketNum",
+  "const_value": 5,
+  "const_value_ex": 100,
+  "const_desc": "value：每日可发自费红包次数,value_ex：自费红包最小额度"
+ },
+ "209": {
+  "q_id": 209,
+  "const_name": "Ring",
+  "const_desc": "哪些特戒（填道具小类）在特戒界面要显示图片（没配的则显示技能）",
+  "const_value_str": [
+   27,
+   28,
+   29,
+   30,
+   31
+  ]
+ },
+ "210": {
+  "q_id": 210,
+  "const_name": "GemstoneColour",
+  "const_desc": "宝石左上角标颜色[[等级小值、等级大值，颜色]]",
+  "const_value_str": [
+   [
+    0,
+    3,
+    2
+   ],
+   [
+    4,
+    6,
+    3
+   ],
+   [
+    7,
+    9,
+    4
+   ],
+   [
+    10,
+    999,
+    5
+   ]
+  ]
+ },
+ "211": {
+  "q_id": 211,
+  "const_name": "QuickUse",
+  "const_value": 100,
+  "const_desc": "右下使用弹窗，一键使用的出现等级条件"
+ },
+ "212": {
+  "q_id": 212,
+  "const_name": "UseCareerSkillGetYuanbao",
+  "const_value": 100,
+  "const_value_ex": 40000,
+  "const_desc": "使用职业技能获得元宝，val：每次数量，valEx：每日总量"
+ },
+ "213": {
+  "q_id": 213,
+  "const_name": "BossCDDecrease",
+  "const_value": 50,
+  "const_desc": "bossCD减少活动，val：减少到的百分比"
+ },
+ "214": {
+  "q_id": 214,
+  "const_name": "CopyPeakDuelTitle",
+  "const_value": 20120036,
+  "const_desc": "const_value：给王者之巅排名第一的玩家发放的称号code",
+  "const_value_str": [
+   [
+    1,
+    20120036
+   ],
+   [
+    2,
+    20120036
+   ],
+   [
+    3,
+    20120036
+   ]
+  ]
+ },
+ "215": {
+  "q_id": 215,
+  "const_name": "KingWaySpecialMap",
+  "const_desc": "传奇之路特殊处理地图",
+  "const_value_str": [
+   1002,
+   1203,
+   1204,
+   1205
+  ]
+ },
+ "216": {
+  "q_id": 216,
+  "const_name": "VoiceDailyMaxNum1",
+  "const_value": 0,
+  "const_value_ex": 0,
+  "const_desc": "充值对应发言上限",
+  "const_value_str_ex": "[0,200000]"
+ },
+ "217": {
+  "q_id": 217,
+  "const_name": "VoiceDailyMaxNum2",
+  "const_value": 2,
+  "const_value_ex": 0,
+  "const_desc": "充值对应发言上限",
+  "const_value_str_ex": "[201000,300000]"
+ },
+ "218": {
+  "q_id": 218,
+  "const_name": "VoiceDailyMaxNum3",
+  "const_value": 10,
+  "const_value_ex": 0,
+  "const_desc": "充值对应发言上限",
+  "const_value_str_ex": "[301000,500000]"
+ },
+ "219": {
+  "q_id": 219,
+  "const_name": "VoiceDailyMaxNum4",
+  "const_value": 999999,
+  "const_value_ex": 0,
+  "const_desc": "充值对应发言上限",
+  "const_value_str_ex": "[501000,999999999999999999]"
+ },
+ "220": {
+  "q_id": 220,
+  "const_name": "AutoUseItem",
+  "const_desc": "开通特权后，自动使用物品",
+  "const_value_str_ex": "20010001,20010002,20010003,20010004,20010005,20010006,20010007,20010008,20010009,20010010,20010011,20010012,20010013,20010014,20010015,20010016,20010017,20010018,20010019,20010020,20010021,20010022,20010023,20010024,20010025,20010026,20010027,20010028,20010029,20010030,20010031,20010032,20010033,20010034,20010035,20010036,20010048,20010037,20010038,20010039,20010063,20010040,20010056,20010057,20010041,20010042,20010062,20010043,20010044,20010045,20010046,20010047,20010049,20010050,20010051,20010052,20010053,20010054,20010055,20010064,20010065,20010066,20010067,20010068,20010069,20010070,20010071,20010072,20010073,20010074,20010075,20010076,20010077,20010078,20010079,20010080,20010081,20620001,20620002,20620003,20620004,20620005,20620006,20620007,20620008,20620009,20620010,20620017,20620014,20620011,20620015,20620016,20620012,20620013,20620018"
+ },
+ "221": {
+  "q_id": 221,
+  "const_name": "GuildBuff",
+  "const_desc": "公会战旗buff，str_ex:[排名,buffCode]",
+  "const_value_str_ex": "[1,910001][2,910002]"
+ },
+ "222": {
+  "q_id": 222,
+  "const_name": "GuardDeathTips",
+  "const_desc": "触发条件：玩家未购买虎卫特技第二本，当护卫的血量(注意是血量)小于20%时，出现此气泡，持续30s，点击气泡区域均跳转，跳转过去关气泡",
+  "const_value_str_ex": "实力还是稍差一着，若能提高我<color=#FF0000>神盾</color>的强度，对手未必能赢我 <color=#3ce50e><u><on click ='hyperLink' param = '486'>提升护卫</on></u></color>"
+ },
+ "223": {
+  "q_id": 223,
+  "const_name": "GuardPowerTips",
+  "const_desc": "触发条件：玩家买完虎卫特技第1本 且 未开通鹰卫 攻击BOSS开始计时80s后出此气泡。持续50s，点击气泡区域均跳转，跳转过去关气泡",
+  "const_value_str_ex": "真是皮糙肉厚，激活鹰卫可提高<color=#FF0000>攻速和攻击</color>，砍他如切菜 <color=#3ce50e><u><on click ='hyperLink' param = '489'>护卫开通</on></u></color>"
+ },
+ "224": {
+  "q_id": 224,
+  "const_name": "LimitTargetItemTips",
+  "const_desc": "达标钜惠关联售卖道具展示tips，[达标钜惠类型关联q_type，道具code，资源底图]",
+  "const_value_str": [
+   [
+    6,
+    20600001,
+    "tips_text_xianshi_dbjh"
+   ],
+   [
+    2,
+    20590002,
+    "tips_text_xianshi_dbjh"
+   ],
+   [
+    6,
+    20590003,
+    "tips_text_xianshi_dbjh"
+   ],
+   [
+    4,
+    20590004,
+    "tips_text_xianshi_dbjh"
+   ],
+   [
+    5,
+    20590005,
+    "tips_text_xianshi_dbjh"
+   ],
+   [
+    8,
+    20150002,
+    "tips_text_xianshi_dbjh"
+   ],
+   [
+    9,
+    20150003,
+    "tips_text_xianshi_dbjh"
+   ]
+  ]
+ },
+ "225": {
+  "q_id": 225,
+  "const_name": "LimitTargetIUITips",
+  "const_desc": "限时达标关联系统界面展示UI，[限时达标类型关联q_type，道具code，资源图]",
+  "const_value_str": [
+   [
+    1,
+    20740003,
+    "xsdbhd_text_djdb"
+   ],
+   [
+    2,
+    20130003,
+    "xsdbhd_text_qldb"
+   ],
+   [
+    3,
+    20610021,
+    "xsdbhd_text_bhdb"
+   ],
+   [
+    4,
+    20250101,
+    "xsdbhd_text_zqdb"
+   ],
+   [
+    5,
+    20240001,
+    "xsdbhd_text_xwdb"
+   ],
+   [
+    8,
+    20170052,
+    "xsdbhd_text_ywdb"
+   ],
+   [
+    9,
+    20170101,
+    "xsdbhd_text_lwdb"
+   ]
+  ]
+ },
+ "226": {
+  "q_id": 226,
+  "const_name": "expAquarius3",
+  "const_desc": "经验宝瓶 value_str：基础提取概率[转生等级,概率]",
+  "const_value_str": [
+   [
+    0,
+    10
+   ],
+   [
+    3,
+    12
+   ],
+   [
+    4,
+    14
+   ],
+   [
+    5,
+    16
+   ],
+   [
+    6,
+    18
+   ],
+   [
+    7,
+    20
+   ]
+  ]
+ },
+ "227": {
+  "q_id": 227,
+  "const_name": "expAquarius4",
+  "const_desc": "经验宝瓶 value_str：付费提取概率[转生等级,概率]",
+  "const_value_str": [
+   [
+    0,
+    40
+   ],
+   [
+    3,
+    48
+   ],
+   [
+    4,
+    56
+   ],
+   [
+    5,
+    64
+   ],
+   [
+    6,
+    72
+   ],
+   [
+    7,
+    80
+   ]
+  ]
+ },
+ "228": {
+  "q_id": 228,
+  "const_name": "ExerciseRoomLoginView",
+  "const_value": 14400,
+  "const_desc": "value：练功房登录弹窗弹出判断：累计x秒"
+ },
+ "229": {
+  "q_id": 229,
+  "const_name": "GuarddunTips1",
+  "const_desc": "触发条件，虎卫的[虎卫神盾]技能=0级。 且护卫的护盾小于等于30%触发。气泡持续40s",
+  "const_value_str_ex": "激活我的<color=#FF0000>神盾</color>技能更能扛BOSS，能打更长时间的输出<color=#3ce50e><u><on click ='hyperLink' param = '486'>提升护卫</on></u></color>"
+ },
+ "230": {
+  "q_id": 230,
+  "const_name": "GuarddunTips2",
+  "const_desc": "触发条件，虎卫的[虎卫神盾]技能=1级。 且护卫的护盾小于等于30%触发。气泡持续40s",
+  "const_value_str_ex": "激活我的<color=#FF0000>神盾</color>技能更能扛BOSS，能打更长时间的输出<color=#3ce50e><u><on click ='hyperLink' param = '486'>提升护卫</on></u></color>"
+ },
+ "231": {
+  "q_id": 231,
+  "const_name": "GuardskillTips1",
+  "const_desc": "切割1-[优先级1]-[前置:开通鹰卫]",
+  "const_value_str_ex": "BOSS皮糙肉厚，激活鹰卫<color=#FF0000>切割特技</color>，砍BOSS砍瓜切菜<color=#3ce50e><u><on click ='hyperLink' param = '904'>激活切割</on></u></color>"
+ },
+ "232": {
+  "q_id": 232,
+  "const_name": "GuardskillTips2",
+  "const_desc": "切割2-[优先级2]-[前置:开通切割1]",
+  "const_value_str_ex": "BOSS皮糙肉厚，升级鹰卫<color=#FF0000>切割特技</color>，砍BOSS砍瓜切菜<color=#3ce50e><u><on click ='hyperLink' param = '904'>提升切割</on></u></color>"
+ },
+ "233": {
+  "q_id": 233,
+  "const_name": "GuardskillTips3",
+  "const_desc": "攻速1-[优先级3]-[前置:开通切割2]",
+  "const_value_str_ex": "砍BOSS太慢？激活鹰卫<color=#FF0000>攻速特技</color>，一秒九刀不是梦提升攻速<color=#3ce50e><u><on click ='hyperLink' param = '904'>提升攻速</on></u></color>"
+ },
+ "234": {
+  "q_id": 234,
+  "const_name": "GuardskillTips4",
+  "const_desc": "攻速2-[优先级4]-[前置:开通攻速1]",
+  "const_value_str_ex": "砍BOSS太慢？激活鹰卫<color=#FF0000>攻速特技</color>，攻速飞快输出爆炸<color=#3ce50e><u><on click ='hyperLink' param = '904'>提升攻速</on></u></color>"
+ },
+ "235": {
+  "q_id": 235,
+  "const_name": "GuardskillTips5",
+  "const_desc": "狂暴1-[优先级5]-[前置:开通攻速2 AND 前置:开通鹿卫]",
+  "const_value_str_ex": "砍BOSS太慢？激活鹿卫<color=#FF0000>狂暴特技</color>，百分比增伤输出爆炸<color=#3ce50e><u><on click ='hyperLink' param = '905'>提升狂暴</on></u></color>"
+ },
+ "236": {
+  "q_id": 236,
+  "const_name": "GuardskillTips6",
+  "const_desc": "狂暴2-[优先级6]-[前置:开通狂暴1 AND 前置:开通鹿卫]",
+  "const_value_str_ex": "砍BOSS太慢？激活鹿卫<color=#FF0000>狂暴特技</color>，百分比增伤输出爆炸<color=#3ce50e><u><on click ='hyperLink' param = '905'>提升狂暴</on></u></color>"
+ },
+ "237": {
+  "q_id": 237,
+  "const_name": "GuardskillTips7",
+  "const_desc": "当护卫死亡检测以下每一条的前置条件。符合提条件中的，优先级最低的则是要出现的气泡内容；这个气泡可以顶掉上述技能书气泡回复1-[优先级1]-[前置:开通鹿卫]气泡持续40s",
+  "const_value_str_ex": "回复跟不上，激活鹿卫<color=#FF0000>回复特技</color>，无限续航抗到爽<color=#3ce50e><u><on click ='hyperLink' param = '905'>提升回复</on></u></color>"
+ },
+ "238": {
+  "q_id": 238,
+  "const_name": "GuardskillTips8",
+  "const_desc": "当护卫死亡检测以下每一条的前置条件。符合提条件中的，优先级最低的则是要出现的气泡内容；这个气泡可以顶掉上述技能书气泡回复2-[优先级2]-[前置:开通回复1]气泡持续40s",
+  "const_value_str_ex": "回复跟不上，激活鹿卫<color=#FF0000>回复特技</color>，无限续航抗到爽<color=#3ce50e><u><on click ='hyperLink' param = '905'>提升回复</on></u></color>"
+ },
+ "239": {
+  "q_id": 239,
+  "const_name": "GuardskillTips9",
+  "const_desc": "触发条件：玩家买完虎卫特技第第1本 且 开通了鹰卫且未开通鹿卫 攻击BOSS开始计时80s后出此气泡。持续50s，点击气泡区域均跳转，跳转过去关气泡",
+  "const_value_str_ex": "真是皮糙肉厚，激活鹿卫可提高<color=#FF0000>回复和增伤</color>，砍他如切菜 <color=#3ce50e><u><on click ='hyperLink' param = '489'>护卫开通</on></u></color>"
+ },
+ "240": {
+  "q_id": 240,
+  "const_name": "LimitTargetItemTips1",
+  "const_desc": "开服礼包关联售卖道具展示tips，[开服礼包关联商品idq_type，道具code，资源底图]",
+  "const_value_str": [
+   [
+    1001,
+    20150001,
+    "tips_text_xianshi_kflb"
+   ],
+   [
+    1002,
+    20600001,
+    "tips_text_xianshi_kflb"
+   ],
+   [
+    1003,
+    20590002,
+    "tips_text_xianshi_kflb"
+   ],
+   [
+    1004,
+    20590003,
+    "tips_text_xianshi_kflb"
+   ],
+   [
+    1005,
+    20590004,
+    "tips_text_xianshi_kflb"
+   ],
+   [
+    1006,
+    20590005,
+    "tips_text_xianshi_kflb"
+   ]
+  ]
+ },
+ "241": {
+  "q_id": 241,
+  "const_name": "ClassicsEquipQuickCompcose",
+  "const_value": 2,
+  "const_value_ex": 200,
+  "const_desc": "经典装备一件合成的出现条件，const_value天数，const_value_ex等级"
+ },
+ "242": {
+  "q_id": 242,
+  "const_name": "BossComeReward",
+  "const_desc": "str:金龟BOSS击杀奖励 strEx：金龟BOSS参与奖励（屏蔽）",
+  "const_value_str": [
+   [
+    20020002,
+    50000
+   ]
+  ]
+ },
+ "243": {
+  "q_id": 243,
+  "const_name": "SystemSet",
+  "const_desc": "系统设置",
+  "const_value_str_ex": "[102,5000][103,0][104,5000][105,0][201,0][204,0][210,0][212,0][213,0][214,0][215,0][217,0][219,0][220,0][223,0][224,0][225,0][226,0][227,0][228,0][401,0][402,2000][403,0][404,1000][602,0][701,0][702,0][703,0][704,0]"
+ },
+ "244": {
+  "q_id": 244,
+  "const_name": "PeriodCopyItemCode",
+  "const_desc": "魂环秘境卷轴对应地图：const_value_str：[[mapCode,道具code],[mapCode,道具code]]",
+  "const_value_str": [
+   [
+    100701,
+    20830001
+   ],
+   [
+    100702,
+    20830002
+   ],
+   [
+    100703,
+    20830003
+   ],
+   [
+    100704,
+    20830004
+   ],
+   [
+    100705,
+    20830005
+   ]
+  ]
+ },
+ "245": {
+  "q_id": 245,
+  "const_name": "ThreeDayTargetControl1",
+  "const_desc": "三日达标条件限制,[天数，等级条件，转生条件，累充条件]",
+  "const_value_str": [
+   [
+    1,
+    198,
+    7,
+    450
+   ],
+   [
+    2,
+    198,
+    7
+   ]
+  ]
+ },
+ "246": {
+  "q_id": 246,
+  "const_name": "RingBossDrop",
+  "const_desc": "魂环狂欢额外掉落奖励展示",
+  "const_value_str": [
+   [
+    20830006,
+    1,
+    0
+   ],
+   [
+    20830005,
+    1,
+    0
+   ],
+   [
+    20830004,
+    1,
+    0
+   ],
+   [
+    20830003,
+    1,
+    0
+   ],
+   [
+    615100500,
+    1,
+    0
+   ],
+   [
+    615101500,
+    1,
+    0
+   ]
+  ]
+ },
+ "247": {
+  "q_id": 247,
+  "const_name": "RingSoulFreeGift",
+  "const_desc": "魂环活动--马踏沙城奖励",
+  "const_value_str": [
+   [
+    20120051,
+    1,
+    0
+   ],
+   [
+    23420001,
+    1,
+    0
+   ],
+   [
+    21050001,
+    20,
+    0
+   ],
+   [
+    21050002,
+    20,
+    0
+   ]
+  ]
+ },
+ "248": {
+  "q_id": 248,
+  "const_name": "NewPlayerSpecialBossShow",
+  "const_desc": "新手分线boss界面特殊数量显示",
+  "const_value_str": [
+   [
+    5000029,
+    1206,
+    4
+   ],
+   [
+    5000030,
+    1207,
+    4
+   ],
+   [
+    511001,
+    2201,
+    2
+   ],
+   [
+    511002,
+    2202,
+    2
+   ],
+   [
+    501001,
+    2101,
+    2
+   ],
+   [
+    501002,
+    2101,
+    2
+   ]
+  ]
+ },
+ "249": {
+  "q_id": 249,
+  "const_name": "RingBossServerDrop",
+  "const_desc": "魂环狂欢额外掉落 【boss类型，最小等级，掉落ID】",
+  "const_value_str": [
+   [
+    1004,
+    2200,
+    142001
+   ],
+   [
+    1003,
+    2200,
+    142002
+   ],
+   [
+    1002,
+    1800,
+    142003
+   ],
+   [
+    1021,
+    100,
+    142004
+   ],
+   [
+    1022,
+    100,
+    142004
+   ],
+   [
+    1023,
+    100,
+    142004
+   ],
+   [
+    1017,
+    2400,
+    142005
+   ],
+   [
+    1006,
+    2400,
+    142006
+   ],
+   [
+    1007,
+    2400,
+    142007
+   ]
+  ]
+ },
+ "250": {
+  "q_id": 250,
+  "const_name": "GuardskillTips10",
+  "const_desc": "先判断护卫阶数星级。如果虎卫的阶数星级小于4阶1星：则出推荐升星的气泡",
+  "const_value_str_ex": "真是难缠，提升我的阶数可以获得更多<color=#FF0000>护盾</color>,获取更多输出时间!<color=#3ce50e><u><on click ='hyperLink' param = '429'>虎卫升阶</on></u></color>"
+ },
+ "251": {
+  "q_id": 251,
+  "const_name": "CriticalTurntableControl",
+  "const_desc": "暴击宝箱 倍数控制 【倍数，最小控制，最大控制，概率】",
+  "const_value_str": [
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    0,
+    0,
+    800
+   ],
+   [
+    3,
+    0,
+    0,
+    6000
+   ],
+   [
+    4,
+    0,
+    6,
+    1800
+   ],
+   [
+    5,
+    3,
+    15,
+    600
+   ],
+   [
+    6,
+    5,
+    21,
+    300
+   ],
+   [
+    7,
+    10,
+    34,
+    200
+   ],
+   [
+    8,
+    30,
+    60,
+    150
+   ],
+   [
+    9,
+    50,
+    89,
+    100
+   ],
+   [
+    10,
+    70,
+    116,
+    50
+   ]
+  ]
+ },
+ "252": {
+  "q_id": 252,
+  "const_name": "expAquarius5",
+  "const_desc": "经验宝瓶 付费暴击特殊控制",
+  "const_value_str": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    3,
+    1
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    2
+   ],
+   [
+    7,
+    1
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    10,
+    2
+   ],
+   [
+    11,
+    2
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    13,
+    1
+   ],
+   [
+    14,
+    3
+   ],
+   [
+    15,
+    2
+   ],
+   [
+    16,
+    1
+   ],
+   [
+    17,
+    1
+   ],
+   [
+    18,
+    2
+   ],
+   [
+    19,
+    2
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    21,
+    1
+   ],
+   [
+    22,
+    1
+   ],
+   [
+    23,
+    2
+   ],
+   [
+    24,
+    2
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    26,
+    1
+   ],
+   [
+    27,
+    2
+   ],
+   [
+    28,
+    3
+   ],
+   [
+    29,
+    1
+   ],
+   [
+    30,
+    1
+   ]
+  ]
+ },
+ "253": {
+  "q_id": 253,
+  "const_name": "RealmSpecialSet",
+  "const_desc": "2024/12/14更新境界任务，外网修改境界重数",
+  "const_value_str": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    5
+   ],
+   [
+    8,
+    6
+   ],
+   [
+    9,
+    6
+   ],
+   [
+    10,
+    7
+   ],
+   [
+    11,
+    7
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    13,
+    8
+   ],
+   [
+    14,
+    9
+   ],
+   [
+    15,
+    9
+   ],
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    11
+   ],
+   [
+    19,
+    11
+   ],
+   [
+    20,
+    12
+   ],
+   [
+    21,
+    12
+   ],
+   [
+    22,
+    13
+   ],
+   [
+    23,
+    14
+   ],
+   [
+    24,
+    15
+   ],
+   [
+    25,
+    16
+   ],
+   [
+    26,
+    17
+   ],
+   [
+    27,
+    18
+   ],
+   [
+    28,
+    19
+   ],
+   [
+    29,
+    20
+   ],
+   [
+    30,
+    21
+   ],
+   [
+    31,
+    22
+   ],
+   [
+    32,
+    23
+   ],
+   [
+    33,
+    24
+   ],
+   [
+    34,
+    25
+   ]
+  ]
+ },
+ "254": {
+  "q_id": 254,
+  "const_name": "BOSSmapSet",
+  "const_desc": "BOSS之家的地图类型的推荐穿戴装备飘字对照，格式为[MAPID,推荐穿戴阶数，推荐穿戴星级，推荐传递件数]，如果星级为0级则不显示0级",
+  "const_value_str": [
+   [
+    16005,
+    14,
+    0,
+    8
+   ],
+   [
+    16006,
+    18,
+    0,
+    8
+   ],
+   [
+    16007,
+    20,
+    0,
+    8
+   ],
+   [
+    16008,
+    22,
+    0,
+    8
+   ],
+   [
+    16009,
+    24,
+    0,
+    8
+   ],
+   [
+    16010,
+    26,
+    0,
+    8
+   ],
+   [
+    16011,
+    28,
+    0,
+    8
+   ],
+   [
+    16012,
+    30,
+    0,
+    8
+   ],
+   [
+    16013,
+    32,
+    0,
+    8
+   ],
+   [
+    16014,
+    34,
+    0,
+    8
+   ],
+   [
+    16015,
+    36,
+    0,
+    8
+   ],
+   [
+    16016,
+    38,
+    0,
+    8
+   ],
+   [
+    16017,
+    40,
+    0,
+    8
+   ],
+   [
+    16018,
+    42,
+    0,
+    8
+   ],
+   [
+    16019,
+    46,
+    0,
+    8
+   ],
+   [
+    16020,
+    48,
+    0,
+    8
+   ],
+   [
+    16021,
+    48,
+    2,
+    8
+   ],
+   [
+    16022,
+    48,
+    3,
+    8
+   ],
+   [
+    16023,
+    50,
+    2,
+    8
+   ],
+   [
+    16024,
+    50,
+    3,
+    8
+   ],
+   [
+    16025,
+    52,
+    2,
+    8
+   ],
+   [
+    16026,
+    52,
+    3,
+    8
+   ],
+   [
+    16027,
+    54,
+    2,
+    8
+   ],
+   [
+    16028,
+    54,
+    3,
+    8
+   ],
+   [
+    16029,
+    56,
+    2,
+    8
+   ],
+   [
+    16030,
+    56,
+    3,
+    8
+   ],
+   [
+    16031,
+    58,
+    2,
+    8
+   ],
+   [
+    16032,
+    58,
+    3,
+    8
+   ],
+   [
+    16033,
+    60,
+    2,
+    8
+   ]
+  ]
+ },
+ "255": {
+  "q_id": 255,
+  "const_name": "Luweispattr1",
+  "const_value": 0,
+  "const_desc": "鹿卫特殊属性显示1，const_value=默认值显示；const_value_str=绿字显示",
+  "const_value_str": [
+   [
+    10000,
+    30000,
+    60000,
+    100000
+   ]
+  ]
+ },
+ "256": {
+  "q_id": 256,
+  "const_name": "Luweispattr2",
+  "const_value": 0,
+  "const_desc": "鹿卫特殊属性显示2，const_value=默认值显示；const_value_str=绿字显示",
+  "const_value_str": [
+   [
+    1,
+    3,
+    6,
+    10
+   ]
+  ]
+ },
+ "257": {
+  "q_id": 257,
+  "const_name": "Luweispattr3",
+  "const_value": 0,
+  "const_desc": "鹿卫特殊属性显示3，const_value=默认值显示；const_value_str=绿字显示",
+  "const_value_str": [
+   [
+    10,
+    30,
+    60,
+    100
+   ]
+  ]
+ },
+ "258": {
+  "q_id": 258,
+  "const_name": "chatbiaoqingbao",
+  "const_value": 1,
+  "const_desc": "聊天频道允许输入的表情包数量"
+ },
+ "259": {
+  "q_id": 259,
+  "const_name": "LimitTargetLink",
+  "const_desc": "限时达标关联指定达标跳转，[限时达标类型关联q_type，超链接id]",
+  "const_value_str": [
+   [
+    1,
+    1159
+   ],
+   [
+    2,
+    1160
+   ],
+   [
+    3,
+    1161
+   ],
+   [
+    4,
+    1162
+   ],
+   [
+    5,
+    1163
+   ],
+   [
+    8,
+    1164
+   ],
+   [
+    9,
+    1165
+   ]
+  ]
+ },
+ "269": {
+  "q_id": 269,
+  "const_name": "ActivityWorldBoss",
+  "const_value_ex": 150901,
+  "const_desc": "世界boss限时活动配置 value_ex：地图mapCode, const_value_str:[[开服天数,BOSSrefashid]参与奖掉落ID：const_value_str_ex",
+  "const_value_str_ex": "50202",
+  "const_value_str": [
+   [
+    5,
+    1509010001
+   ],
+   [
+    10,
+    1509010002
+   ],
+   [
+    20,
+    1509010003
+   ],
+   [
+    30,
+    1509010004
+   ],
+   [
+    99999,
+    1509010005
+   ]
+  ]
+ },
+ "270": {
+  "q_id": 270,
+  "const_name": "ActivityCrossBoss1",
+  "const_value_ex": 151001,
+  "const_desc": "必爆法宝限时活动配置value_ex：地图mapCode，const_value_str:[[跨服平均天数(取区间最大值）,BOSSrefashid],[跨服平均天数(取区间最大值）,dropid]…]  const_value_str_ex：配不同的广播，第几天的BOSS取广播1、广播2...",
+  "const_value_str": [
+   [
+    7,
+    1510010001
+   ],
+   [
+    15,
+    1510010002
+   ],
+   [
+    28,
+    1510010003
+   ],
+   [
+    49,
+    1510010008
+   ],
+   [
+    69,
+    1510010009
+   ],
+   [
+    99,
+    1510010010
+   ],
+   [
+    119,
+    1510010011
+   ],
+   [
+    149,
+    1510010012
+   ],
+   [
+    9999,
+    1510010013
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    28,
+    1
+   ],
+   [
+    9999,
+    2
+   ]
+  ]
+ },
+ "271": {
+  "q_id": 271,
+  "const_name": "ActivityCrossBoss2",
+  "const_value_ex": 151101,
+  "const_desc": "必爆仙装限时活动配置 value_ex：地图mapCode，const_value_str:[[跨服平均天数(取区间最大值）,BOSSrefashid],[跨服平均天数(取区间最大值）,dropid]…]",
+  "const_value_str": [
+   [
+    7,
+    1511010001
+   ],
+   [
+    15,
+    1511010002
+   ],
+   [
+    30,
+    1511010003
+   ],
+   [
+    45,
+    1511010004
+   ],
+   [
+    60,
+    1511010005
+   ],
+   [
+    90,
+    1511010006
+   ],
+   [
+    9999,
+    1511010007
+   ]
+  ]
+ },
+ "272": {
+  "q_id": 272,
+  "const_name": "ActivityCrossBoss3",
+  "const_value_ex": 151201,
+  "const_desc": "必爆天书限时活动配置 value_ex：地图mapCode，const_value_str:[[跨服平均天数(取区间最大值）,BOSSrefashid],[跨服平均天数(取区间最大值）,dropid]…]",
+  "const_value_str": [
+   [
+    7,
+    1512010001
+   ],
+   [
+    15,
+    1512010002
+   ],
+   [
+    28,
+    1512010003
+   ],
+   [
+    49,
+    1510010008
+   ],
+   [
+    69,
+    1510010009
+   ],
+   [
+    99,
+    1510010010
+   ],
+   [
+    119,
+    1510010011
+   ],
+   [
+    149,
+    1510010012
+   ],
+   [
+    9999,
+    1510010013
+   ]
+  ]
+ },
+ "273": {
+  "q_id": 273,
+  "const_name": "ActivityCrossBossJoinReward",
+  "const_desc": "跨服boss参与奖天数配置 value_str：[[最大天数,灵符],[最大天数,灵符]...]",
+  "const_value_str": [
+   [
+    19,
+    400000
+   ],
+   [
+    9999,
+    500000
+   ]
+  ]
+ },
+ "274": {
+  "q_id": 274,
+  "const_name": "MonsterCostume",
+  "const_value": 200065,
+  "const_desc": "怪物简装的稻草人模型id value：稻草人皮肤code"
+ },
+ "275": {
+  "q_id": 275,
+  "const_name": "SandWarFlag",
+  "const_value": 20020023,
+  "const_value_ex": 20020002,
+  "const_desc": "value:score_cost对应的货币类型，value_ex:money_cost对应的货币类型"
+ },
+ "276": {
+  "q_id": 276,
+  "const_name": "RagePower1",
+  "const_value": 1,
+  "const_value_ex": 10000,
+  "const_desc": "val:货币类型，ex:货币数量，str:属性,str_ex:[序列帧，x轴，y轴，缩放大小]",
+  "const_value_str": [
+   [
+    1,
+    33333
+   ],
+   [
+    65,
+    0
+   ],
+   [
+    66,
+    3333
+   ],
+   [
+    192,
+    0
+   ],
+   [
+    193,
+    3333
+   ],
+   [
+    42,
+    2000
+   ],
+   [
+    111,
+    2000
+   ]
+  ],
+  "const_value_str_ex": [
+   9981001,
+   0,
+   -15,
+   1.5
+  ]
+ },
+ "277": {
+  "q_id": 277,
+  "const_name": "RagePower2",
+  "const_value": 1,
+  "const_value_ex": 30000,
+  "const_desc": "val:货币类型，ex:货币数量，str:属性,str_ex:[序列帧，x轴，y轴，缩放大小]",
+  "const_value_str": [
+   [
+    1,
+    88888
+   ],
+   [
+    65,
+    0
+   ],
+   [
+    66,
+    8888
+   ],
+   [
+    192,
+    0
+   ],
+   [
+    193,
+    8888
+   ],
+   [
+    42,
+    5000
+   ],
+   [
+    111,
+    5000
+   ]
+  ],
+  "const_value_str_ex": [
+   9981002,
+   0,
+   -15,
+   1.5
+  ]
+ },
+ "278": {
+  "q_id": 278,
+  "const_name": "RagePower3",
+  "const_value": 21670001,
+  "const_value_ex": 1,
+  "const_desc": "val:道具，ex:货币数量，str:属性,str_ex:[序列帧，x轴，y轴，缩放大小]",
+  "const_value_str": [
+   [
+    1,
+    88888
+   ],
+   [
+    65,
+    0
+   ],
+   [
+    66,
+    8888
+   ],
+   [
+    192,
+    0
+   ],
+   [
+    193,
+    8888
+   ],
+   [
+    16,
+    500
+   ],
+   [
+    42,
+    5000
+   ],
+   [
+    111,
+    5000
+   ],
+   [
+    112,
+    5000
+   ]
+  ],
+  "const_value_str_ex": [
+   9981003,
+   0,
+   -8,
+   1.5
+  ]
+ },
+ "279": {
+  "q_id": 279,
+  "const_name": "SandWarFlagBuff",
+  "const_value": 122010020,
+  "const_value_ex": 122010010,
+  "const_desc": "沙城战旗buff配置 value：第一名玩家buff，value_ex：第二名玩家buff"
+ },
+ "280": {
+  "q_id": 280,
+  "const_name": "NonRagePower",
+  "const_desc": "str被击杀不掉落狂暴之力的地图类型[xxxx,xxxxx…]",
+  "const_value_str": [
+   1505,
+   1503
+  ]
+ },
+ "281": {
+  "q_id": 281,
+  "const_name": "NameRight",
+  "const_desc": "冠名特权激活：str:[激活方式,消耗], 激活方式1钻石，激活方式2真实充值，激活方式3道具str_ex:称号",
+  "const_value_str": [
+   [
+    1,
+    8888888
+   ],
+   [
+    2,
+    488000
+   ],
+   [
+    3,
+    20960001
+   ]
+  ],
+  "const_value_str_ex": [
+   1005140,
+   1005150,
+   1005160
+  ]
+ },
+ "282": {
+  "q_id": 282,
+  "const_name": "NameRightSuit",
+  "const_value": 173010010,
+  "const_desc": "冠名特权套装：value:技能code(此技能为空技能)， str:属性",
+  "const_value_str_ex": "鞭尸几率：<color=#3ce50e>+10%</color><br/><br/><br/><br/>专属BUFF：<color=#e5e61d>击杀boss和小怪有概率触发双倍掉落，收益加倍，大量提高挂机收益！</color> ",
+  "const_value_str": [
+   [
+    34,
+    1000
+   ],
+   [
+    150,
+    1000
+   ]
+  ]
+ },
+ "283": {
+  "q_id": 283,
+  "const_name": "WelfareBossChance",
+  "const_value": 1,
+  "const_desc": "value:每日可挑战福利BOSS次数"
+ },
+ "284": {
+  "q_id": 284,
+  "const_name": "RingWraiths",
+  "const_value": 30,
+  "const_value_ex": 10,
+  "const_desc": "value:生命戒灵每xx级弹技能弹窗；const_value_ex：时间戒灵每xx级弹技能弹窗"
+ },
+ "285": {
+  "q_id": 285,
+  "const_name": "FreeGiftPack",
+  "const_desc": "0元礼包 const_value_str：[[职业，购买全部礼包赠送的道具code]…]",
+  "const_value_str": [
+   [
+    1,
+    20950004
+   ],
+   [
+    2,
+    20950004
+   ],
+   [
+    3,
+    20950004
+   ]
+  ]
+ },
+ "286": {
+  "q_id": 286,
+  "const_name": "XiuxianCopyTimes",
+  "const_value": 3,
+  "const_desc": "value:每日可挑战修仙秘境次数"
+ },
+ "287": {
+  "q_id": 287,
+  "const_name": "dragon_gold_cost",
+  "const_value": 21150001,
+  "const_desc": "寻龙摸金消耗品"
+ },
+ "288": {
+  "q_id": 288,
+  "const_name": "smelt_gold_cost",
+  "const_value": 1000,
+  "const_desc": "熔炼单个元宝消耗"
+ },
+ "289": {
+  "q_id": 289,
+  "const_name": "JubaoTowerlottery",
+  "const_value": 10,
+  "const_value_ex": 100,
+  "const_desc": "聚宝楼抽奖配置value:第一次抽奖平台充值额度(元），value ex:第二次抽奖平台充值额度（元）"
+ },
+ "290": {
+  "q_id": 290,
+  "const_name": "JubaoTowerMoneylottery",
+  "const_desc": "聚宝楼货币抽奖配置const_value_str:第二次抽奖使用钻石代替的数量",
+  "const_value_str": [
+   [
+    20020001,
+    5000000
+   ]
+  ]
+ },
+ "291": {
+  "q_id": 291,
+  "const_name": "Manhuang_join",
+  "const_value": 151401,
+  "const_value_ex": 600,
+  "const_desc": "海底禁地(蛮荒)付费进入消耗",
+  "const_value_str": [
+   [
+    21160001,
+    1
+   ]
+  ]
+ },
+ "292": {
+  "q_id": 292,
+  "const_name": "DouqiBoss",
+  "const_value": 3,
+  "const_value_ex": 3,
+  "const_desc": "const_value:挑战次数,const_value_str:协助奖励,const_value_ex:配协助次数；const_value_str_ex：配异火BOSS协助奖励",
+  "const_value_str": [
+   [
+    20020002,
+    200000
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    20020002,
+    400000
+   ]
+  ]
+ },
+ "293": {
+  "q_id": 293,
+  "const_name": "Forgetcity_join",
+  "const_value": 51401,
+  "const_value_str": [
+   [
+    21160001,
+    1
+   ]
+  ]
+ },
+ "294": {
+  "q_id": 294,
+  "const_name": "Oldworld_join",
+  "const_value": 51601,
+  "const_value_str": [
+   [
+    21160001,
+    1
+   ]
+  ]
+ },
+ "295": {
+  "q_id": 295,
+  "const_name": "WelfareLottery_draw",
+  "const_value": 20020001,
+  "const_desc": "龙魂聚灵的抽奖消耗",
+  "const_value_str": [
+   [
+    1,
+    100,
+    5000
+   ],
+   [
+    101,
+    300,
+    10000
+   ],
+   [
+    301,
+    4000,
+    20000
+   ]
+  ],
+  "const_value_str_ex": [
+   "common_xbkq_text_2.5zhe",
+   "common_xbkq_text_5zhe"
+  ]
+ },
+ "296": {
+  "q_id": 296,
+  "const_name": "new_player_add_exp",
+  "const_value": 1000,
+  "const_value_ex": 100000,
+  "const_desc": "新手每秒增加经验 const_value:等级限制,const_value_ex:增加经验数const_value_str:包含地图,",
+  "const_value_str_ex": "910000",
+  "const_value_str": [
+   100010,
+   110010,
+   110020,
+   110030,
+   110040,
+   120010,
+   120020,
+   130010
+  ]
+ },
+ "297": {
+  "q_id": 297,
+  "const_name": "WelfareLottery_show",
+  "const_desc": "龙魂聚灵的奖励展示",
+  "const_value_str": [
+   [
+    21130004,
+    1,
+    0
+   ],
+   [
+    21120003,
+    1,
+    0
+   ],
+   [
+    20250106,
+    1,
+    0
+   ],
+   [
+    21110074,
+    1,
+    0
+   ],
+   [
+    21110100,
+    1,
+    0
+   ],
+   [
+    21110099,
+    1,
+    0
+   ]
+  ]
+ },
+ "298": {
+  "q_id": 298,
+  "const_name": "PassPay",
+  "const_desc": "传送付费消耗",
+  "const_value_str": [
+   [
+    20020002,
+    50000
+   ]
+  ]
+ },
+ "299": {
+  "q_id": 299,
+  "const_name": "holyBeastTotemAllUpgrade",
+  "const_value": 888,
+  "const_value_ex": 8880000,
+  "const_desc": "圣兽图腾一键满级，value 需要次数，valueEx 需要消耗钻石"
+ },
+ "300": {
+  "q_id": 300,
+  "const_name": "crackegg_cost",
+  "const_value": 21190001,
+  "const_desc": "惊喜砸蛋道具和消耗",
+  "const_value_str": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    5,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    8
+   ],
+   [
+    9,
+    9
+   ],
+   [
+    10,
+    10
+   ],
+   [
+    11,
+    11
+   ],
+   [
+    12,
+    12
+   ]
+  ]
+ },
+ "301": {
+  "q_id": 301,
+  "const_name": "HBMagic",
+  "const_desc": "圣兽神兵描述",
+  "const_value_str_ex": "四象神兵同时达到以下等级可激活：\n全部达到<color=#ed9814>5级</color>： pk减免<color=#1ac708>+20%</color>\n全部达到<color=#ed9814>10级</color>：pk减免<color=#1ac708>+30%</color>\n全部达到<color=#ed9814>15级</color>：pk减免<color=#1ac708>+40%</color>\n全部达到<color=#ed9814>20级</color>：pk减免<color=#1ac708>+50%</color>\n                     抵挡<color=#1ac708>100%</color>的倍攻伤害"
+ },
+ "302": {
+  "q_id": 302,
+  "const_name": "douqizanzhu",
+  "const_value_ex": 20,
+  "const_desc": "斗气boss赞助礼包假次数上限与递增时间",
+  "const_value_str": [
+   [
+    21600,
+    3
+   ]
+  ]
+ },
+ "303": {
+  "q_id": 303,
+  "const_name": "SpecialTreasureHuntOpen",
+  "const_value": 7200,
+  "const_value_ex": 0,
+  "const_desc": "value:X秒后开启 valueEx：活动持续X秒"
+ },
+ "304": {
+  "q_id": 304,
+  "const_name": "SpecialGlobalBossOpen",
+  "const_value": 7200,
+  "const_value_ex": 900,
+  "const_desc": "value:X秒后开启 valueEx：活动持续X秒 value_str:开启秒数数组",
+  "const_value_str": [
+   7200,
+   14400
+  ]
+ },
+ "305": {
+  "q_id": 305,
+  "const_name": "GoldExchangeEMoney",
+  "const_desc": "元宝兑换钻石比例 valueStr:[[元宝数量，钻石数量],...]",
+  "const_value_str": [
+   [
+    1000000,
+    1000,
+    10
+   ],
+   [
+    10000000,
+    10000,
+    99
+   ],
+   [
+    100000000,
+    100000,
+    290
+   ]
+  ]
+ },
+ "306": {
+  "q_id": 306,
+  "const_name": "EMoneyExchangeRechargeNum",
+  "const_value": 1000,
+  "const_desc": "钻石兑换充值额度 value：每日充值额度兑换上限，valueStr:[[钻石数量，充值额度],...]",
+  "const_value_str": [
+   [
+    6000,
+    1,
+    10
+   ],
+   [
+    60000,
+    10,
+    9
+   ],
+   [
+    600000,
+    100,
+    9
+   ]
+  ]
+ },
+ "307": {
+  "q_id": 307,
+  "const_name": "ReviveBuff",
+  "const_value": 50101,
+  "const_desc": "使用复活次数的时候加的buff"
+ },
+ "308": {
+  "q_id": 308,
+  "const_name": "anisignPossess",
+  "const_value": 125000010,
+  "const_desc": "生肖附魔配置 value：默认学习技能，valueStr:最大属性",
+  "const_value_str": [
+   [
+    2,
+    300000
+   ],
+   [
+    3,
+    300000
+   ],
+   [
+    4,
+    300000
+   ],
+   [
+    5,
+    300000
+   ],
+   [
+    6,
+    300000
+   ],
+   [
+    7,
+    300000
+   ]
+  ]
+ },
+ "309": {
+  "q_id": 309,
+  "const_name": "SuckUpDelay2",
+  "const_value": 800,
+  "const_desc": "吸取延迟时间（毫秒）（这是真实入包后延迟X毫秒开始飞）"
+ },
+ "310": {
+  "q_id": 310,
+  "const_name": "KillPlayerAddMaxLife",
+  "const_value": 5000000,
+  "const_value_ex": 3000,
+  "const_desc": "val：击杀玩家加血， ex：最大次数"
+ },
+ "311": {
+  "q_id": 311,
+  "const_name": "DayRedPack",
+  "const_value": 500,
+  "const_value_ex": 2000,
+  "const_desc": "每日红包 val：红包小， ex：红包大，str：物品code",
+  "const_value_str": "20620001"
+ },
+ "312": {
+  "q_id": 312,
+  "const_name": "playerBaseMaxLevel",
+  "const_value": 30000,
+  "const_desc": "玩家最大可升级等级"
+ },
+ "313": {
+  "q_id": 313,
+  "const_name": "weaponshow_maxlevel",
+  "const_desc": "const_value_str:[装备大类，最高等级]",
+  "const_value_str": [
+   [
+    50,
+    2
+   ]
+  ]
+ },
+ "314": {
+  "q_id": 314,
+  "const_name": "SpecialChaoticBattlefieldOpen",
+  "const_value": 0,
+  "const_value_ex": 600,
+  "const_desc": "value:X秒后开启 valueEx：活动持续X秒"
+ },
+ "315": {
+  "q_id": 315,
+  "const_name": "SandWarWorshipReward",
+  "const_desc": "valueStr=膜拜城主奖励",
+  "const_value_str": [
+   [
+    20020002,
+    66666
+   ]
+  ]
+ },
+ "316": {
+  "q_id": 316,
+  "const_name": "ImmortalRuins",
+  "const_value": 64800,
+  "const_value_ex": 21600,
+  "const_desc": "value=副本开启时间，value_ex=副本结束时间，value_str=付费入场消耗",
+  "const_value_str_ex": 151501,
+  "const_value_str": [
+   [
+    21160001,
+    1
+   ]
+  ]
+ },
+ "317": {
+  "q_id": 317,
+  "const_name": "tingquan_lottery_cost",
+  "const_desc": "const_value_str[[code,消耗次数,类型]…]",
+  "const_value_str": [
+   [
+    21440001,
+    1,
+    1
+   ],
+   [
+    21440002,
+    10,
+    2
+   ],
+   [
+    21440003,
+    20,
+    3
+   ]
+  ]
+ },
+ "318": {
+  "q_id": 318,
+  "const_name": "WelfareLottery_show_effect",
+  "const_desc": "神龙宝库奖励的特效展示",
+  "const_value_str": [
+   [
+    "21130004_icon",
+    "21120003_icon"
+   ]
+  ]
+ },
+ "319": {
+  "q_id": 319,
+  "const_name": "SpecialMountID",
+  "const_value": 140022,
+  "const_desc": "特殊坐骑，带有坐骑法宝升星消耗 constvalue=坐骑ID"
+ },
+ "320": {
+  "q_id": 320,
+  "const_name": "ImmortalRuins_end",
+  "const_value": 64800,
+  "const_value_ex": 28800,
+  "const_desc": "value=副本开启时间，value_ex=副本结束时间，value_str=付费入场消耗",
+  "const_value_str": [
+   [
+    21160001,
+    1
+   ]
+  ]
+ },
+ "321": {
+  "q_id": 321,
+  "const_name": "KillPlayerAddMaxLife2",
+  "const_value": 2000,
+  "const_desc": "val：沙城地图击杀玩家加血"
+ },
+ "322": {
+  "q_id": 322,
+  "const_name": "GuildBuff2",
+  "const_value": 173030010,
+  "const_value_ex": 6,
+  "const_desc": "公会buff，val:buffCode, ex:最大生效的人数"
+ },
+ "323": {
+  "q_id": 323,
+  "const_name": "DouqiTequan",
+  "const_desc": "value_str=斗气丹激活后的每日发放的奖励",
+  "const_value_str": [
+   [
+    20970001,
+    128
+   ]
+  ]
+ },
+ "324": {
+  "q_id": 324,
+  "const_name": "WushenCopyTimes",
+  "const_value": 1,
+  "const_desc": "value:每日可挑战演武场次数"
+ },
+ "325": {
+  "q_id": 325,
+  "const_name": "DrawTurntable",
+  "const_value": 5,
+  "const_desc": "抽奖盘配置，value=下一轮时间，const_value_str=消耗",
+  "const_value_str": [
+   [
+    21010032,
+    1
+   ]
+  ]
+ },
+ "326": {
+  "q_id": 326,
+  "const_name": "WanguifanTipsDesc",
+  "const_desc": "const_value_str_ex = tips成长经验部分描述",
+  "const_value_str_ex": "<color=#AC9B83>通过击杀<color=#1ac708>飞仙禁地怪物</color>可获得成长经验</color><br/><color=#1ac708>每1点成长经验可获得成长属性:<br/>最大生命: 100000<br/>最大攻魔道: 2000-2000</color>"
+ },
+ "327": {
+  "q_id": 327,
+  "const_name": "GuoqiCode",
+  "const_desc": "const_value_str = 6个国器的code",
+  "const_value_str": [
+   [
+    21490005,
+    1
+   ],
+   [
+    21490002,
+    1
+   ],
+   [
+    21490004,
+    1
+   ],
+   [
+    21490006,
+    1
+   ],
+   [
+    21490001,
+    1
+   ],
+   [
+    21490003,
+    1
+   ]
+  ]
+ },
+ "328": {
+  "q_id": 328,
+  "const_name": "额外的副本掉落updatecode。配了才会在这个地图中触发拾取自动熔炼分解",
+  "const_desc": "updatecode",
+  "const_value_str": [
+   229,
+   259,
+   486,
+   487,
+   488,
+   511,
+   525,
+   543,
+   622,
+   623,
+   698,
+   741,
+   849,
+   868,
+   869,
+   865,
+   1048,
+   1085,
+   983,
+   1121,
+   1126
+  ]
+ },
+ "329": {
+  "q_id": 329,
+  "const_name": "JianhunTequan",
+  "const_desc": "value_str=剑魄特权激活后的每日发放的奖励",
+  "const_value_str": [
+   [
+    21330001,
+    188
+   ]
+  ]
+ },
+ "330": {
+  "q_id": 330,
+  "const_name": "Cruise_up",
+  "const_desc": "value_str=配集齐全套记忆装备的公共条件",
+  "const_value_str": [
+   [
+    [
+     10,
+     3,
+     270,
+     5
+    ]
+   ]
+  ]
+ },
+ "331": {
+  "q_id": 331,
+  "const_name": "TrialShopDirectPurchase",
+  "const_value": 10010,
+  "const_desc": "const_value：直购id const_value_str：直购奖励",
+  "const_value_str": [
+   [
+    20750028,
+    1,
+    0
+   ],
+   [
+    21220001,
+    688,
+    0
+   ],
+   [
+    21440002,
+    40,
+    0
+   ],
+   [
+    21010032,
+    1,
+    0
+   ]
+  ]
+ },
+ "332": {
+  "q_id": 332,
+  "const_name": "EFightAttrResistCtrl",
+  "const_desc": "对属性EFightAttrResistCtrl（114）生效的buff的kind",
+  "const_value_str": "211002,220001,231001,231002"
+ },
+ "333": {
+  "q_id": 333,
+  "const_name": "StarPalaceBoss",
+  "const_value": 100,
+  "const_value_ex": 21700001,
+  "const_desc": "const_value:上限值",
+  "const_value_str": [
+   720,
+   1
+  ]
+ },
+ "334": {
+  "q_id": 334,
+  "const_name": "AuctionStall1",
+  "const_value": 100010,
+  "const_desc": "拍卖摊位前2天配置，val：地图code，str：地图点[x,y,方向]",
+  "const_value_str": "[89,88,5][90,89,5][91,90,5][92,91,5][87,89,5][86,90,5][85,91,5][86,32,5]"
+ },
+ "335": {
+  "q_id": 335,
+  "const_name": "AuctionStall2",
+  "const_value": 100100,
+  "const_desc": "拍卖摊位3天开始后配置，val：地图code，str：地图点[x,y,方向]",
+  "const_value_str": "[166,214,5][168,215,5][170,216,5][172,217,5][174,218,5][176,219,5]"
+ },
+ "336": {
+  "q_id": 336,
+  "const_name": "NamingTime",
+  "const_value": 1,
+  "const_value_ex": 3,
+  "const_desc": "value:开始日期(几号) value_ex:结束日期(几号) value_str_ex:限制天数(开服14天限制)",
+  "const_value_str_ex": 14
+ },
+ "337": {
+  "q_id": 337,
+  "const_name": "NamingRank",
+  "const_value": 2000000,
+  "const_value_ex": 1000000,
+  "const_desc": "NamingRank： value:上榜金额(钻石数量) value_ex:领取奖励所需的金额(钻石数量) value_str:奖励value_str_ex榜一奖励",
+  "const_value_str": [
+   [
+    21010025,
+    1,
+    0,
+    0,
+    29
+   ],
+   [
+    20640001,
+    388,
+    0,
+    0,
+    29
+   ],
+   [
+    20020002,
+    2000000,
+    0,
+    0,
+    29
+   ],
+   [
+    20020004,
+    20000000,
+    0,
+    0,
+    29
+   ],
+   [
+    21010025,
+    1,
+    0,
+    30,
+    59
+   ],
+   [
+    21440003,
+    30,
+    0,
+    30,
+    59
+   ],
+   [
+    20790158,
+    1,
+    0,
+    30,
+    59
+   ],
+   [
+    20020002,
+    2880000,
+    0,
+    30,
+    59
+   ],
+   [
+    21010025,
+    1,
+    0,
+    60,
+    89
+   ],
+   [
+    21440003,
+    40,
+    0,
+    60,
+    89
+   ],
+   [
+    20790172,
+    1,
+    0,
+    60,
+    89
+   ],
+   [
+    20020002,
+    2880000,
+    0,
+    60,
+    89
+   ],
+   [
+    21010025,
+    1,
+    0,
+    90,
+    9999
+   ],
+   [
+    21440003,
+    40,
+    0,
+    90,
+    9999
+   ],
+   [
+    20790152,
+    1,
+    0,
+    90,
+    9999
+   ],
+   [
+    20020002,
+    3880000,
+    0,
+    90,
+    9999
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    20120068,
+    1
+   ]
+  ]
+ },
+ "338": {
+  "q_id": 338,
+  "const_name": "FlySwordLevelChange",
+  "const_desc": "valueStr:[[外网等级,更新后等级],[外网等级,更新后等级]]",
+  "const_value_str": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    6
+   ],
+   [
+    4,
+    8
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    6,
+    12
+   ]
+  ]
+ },
+ "339": {
+  "q_id": 339,
+  "const_name": "YinYangCopy",
+  "const_value": 21600,
+  "const_value_ex": 68400,
+  "const_desc": "value=副本开启时间，value_ex=副本结束时间",
+  "const_value_str_ex": 151501
+ },
+ "340": {
+  "q_id": 340,
+  "const_name": "Fenshen2ClothDefaultModel",
+  "const_value": 1046020,
+  "const_desc": "分身2默认身体"
+ },
+ "341": {
+  "q_id": 341,
+  "const_name": "Fenshen2WeaponDefaultModel",
+  "const_value": 1046030,
+  "const_desc": "分身2默认武器"
+ },
+ "342": {
+  "q_id": 342,
+  "const_name": "ServerBuff",
+  "const_value": 173040010,
+  "const_desc": "区服buff"
+ },
+ "343": {
+  "q_id": 343,
+  "const_name": "dragon_grand_prize_mount",
+  "const_desc": "关联神龙大奖坐骑外形code，激活触发传闻，const_value_str：外形code",
+  "const_value_str": [
+   140003
+  ]
+ },
+ "344": {
+  "q_id": 344,
+  "const_name": "EquipSuitLimit",
+  "const_desc": "套装限制[套装等级,品质,重数,星数]…",
+  "const_value_str": [
+   [
+    1,
+    5,
+    1,
+    0
+   ],
+   [
+    2,
+    5,
+    1,
+    0
+   ],
+   [
+    3,
+    5,
+    1,
+    0
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    1,
+    "<color=#e70d0d>红品1重</color>以上巅峰装备可锻造狂龙套装"
+   ],
+   [
+    2,
+    "<color=#e70d0d>红品1重</color>以上巅峰装备可锻造魔龙套装"
+   ],
+   [
+    3,
+    "<color=#e70d0d>红品1重</color>以上巅峰装备可锻造神龙套装"
+   ]
+  ]
+ },
+ "345": {
+  "q_id": 345,
+  "const_name": "guild_points_exchange_gold",
+  "const_value": 10000000,
+  "const_value_ex": 100,
+  "const_desc": "1000w行会积分兑换100行会贡献：value配兑换消耗的行会积分，value_ex配兑换给的行会贡献"
+ },
+ "346": {
+  "q_id": 346,
+  "const_name": "DevineWeponTequan",
+  "const_desc": "value_str=武道神兵赞助礼包激活后的每日发放的奖励",
+  "const_value_str": [
+   [
+    21800013,
+    600
+   ]
+  ]
+ },
+ "347": {
+  "q_id": 347,
+  "const_name": "DouyinMiniProgramShareGift",
+  "const_desc": "value_str=抖音小游戏录屏分享礼包",
+  "const_value_str": [
+   [
+    20020002,
+    50000,
+    0
+   ],
+   [
+    21010010,
+    1,
+    0
+   ]
+  ]
+ },
+ "348": {
+  "q_id": 348,
+  "const_name": "divineWeaponOpenMap",
+  "const_desc": "value_str=开启地图",
+  "const_value_str": [
+   [
+    13,
+    52502
+   ],
+   [
+    20,
+    52601
+   ]
+  ]
+ },
+ "349": {
+  "q_id": 349,
+  "const_name": "EFightAttrSummon2",
+  "const_value": 4,
+  "const_desc": "召唤兽升级，val：bossCode，"
+ },
+ "350": {
+  "q_id": 350,
+  "const_name": "RepresentTravel",
+  "const_value": 10,
+  "const_desc": "代言人-探索之旅，val：增加进度的次数，value_str：增加的进度[天数，进度目标]",
+  "const_value_str": [
+   [
+    2,
+    30000
+   ],
+   [
+    3,
+    50000
+   ],
+   [
+    4,
+    80000
+   ],
+   [
+    5,
+    100000
+   ],
+   [
+    6,
+    120000
+   ]
+  ]
+ },
+ "351": {
+  "q_id": 351,
+  "const_name": "SurpriseBox_cost",
+  "const_value": 24,
+  "const_desc": "代言人惊喜盲盒单次开启盲盒道具消耗，value_str=付费入场消耗；const_value：特大奖所需数量（前端显示用）",
+  "const_value_str": [
+   [
+    20640004,
+    1
+   ]
+  ]
+ },
+ "352": {
+  "q_id": 352,
+  "const_name": "RepresentTravel_drop",
+  "const_value": 50,
+  "const_value_ex": 2,
+  "const_desc": "代言人-探索之旅，val：足迹道具掉落日上限；value_str：x大陆及以上掉落；const_value_str_ex额外掉落id const_value_str:特殊处理第一大陆的地图不掉落，配置地图code ",
+  "const_value_str_ex": 63001,
+  "const_value_str": [
+   100010,
+   110010,
+   110020,
+   110030,
+   110040,
+   120010,
+   120020,
+   130010,
+   51901,
+   51902,
+   51903
+  ]
+ },
+ "353": {
+  "q_id": 353,
+  "const_name": "reportMoney",
+  "const_desc": "value_str：货币类型，货币名称；const_value_str_ex：操作类型",
+  "const_value_str": [
+   [
+    1,
+    "钻石"
+   ],
+   [
+    2,
+    "绑定钻石"
+   ],
+   [
+    3,
+    "元宝"
+   ],
+   [
+    4,
+    "绑定元宝"
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    1,
+    "获取"
+   ],
+   [
+    2,
+    "消耗"
+   ]
+  ]
+ },
+ "354": {
+  "q_id": 354,
+  "const_name": "AirDropInfo",
+  "const_desc": "空投活动，value_str：消耗；const_value_str_ex：奖励",
+  "const_value_str": [
+   [
+    21900001,
+    1
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    20620001,
+    1300,
+    0
+   ],
+   [
+    20020004,
+    2000000,
+    0
+   ],
+   [
+    20930001,
+    1,
+    0
+   ],
+   [
+    20930002,
+    1,
+    0
+   ],
+   [
+    21310001,
+    1,
+    0
+   ]
+  ]
+ },
+ "355": {
+  "q_id": 355,
+  "const_name": "ActivityKillBoss",
+  "const_desc": "全民boss积分 value_str：积分配置",
+  "const_value_str": [
+   [
+    1034,
+    80
+   ],
+   [
+    1047,
+    80
+   ],
+   [
+    1038,
+    20
+   ],
+   [
+    1055,
+    10
+   ],
+   [
+    1056,
+    10
+   ],
+   [
+    1065,
+    10
+   ],
+   [
+    1085,
+    10
+   ],
+   [
+    1096,
+    10
+   ]
+  ]
+ },
+ "356": {
+  "q_id": 356,
+  "const_name": "ShenlongPKBuff",
+  "const_value": 173050010,
+  "const_desc": "神龙战场Pkbuff，value填buffcode，value_str填等级对应的加成值",
+  "const_value_str": [
+   [
+    1,
+    400
+   ],
+   [
+    2,
+    600
+   ],
+   [
+    3,
+    800
+   ],
+   [
+    4,
+    1000
+   ],
+   [
+    5,
+    1200
+   ],
+   [
+    6,
+    1400
+   ],
+   [
+    7,
+    1600
+   ],
+   [
+    8,
+    1800
+   ],
+   [
+    9,
+    2000
+   ]
+  ]
+ },
+ "357": {
+  "q_id": 357,
+  "const_name": "RareAnimalLand",
+  "const_value": 10,
+  "const_desc": "异兽岛最大挑战次数；异兽岛挑战次数回复",
+  "const_value_str": [
+   7200,
+   1
+  ]
+ },
+ "358": {
+  "q_id": 358,
+  "const_name": "Rebound2Buff",
+  "const_desc": "异兽岛技能，反伤特效",
+  "const_value_str": "311010000,1000067"
+ },
+ "359": {
+  "q_id": 359,
+  "const_name": "TalentReset_cost",
+  "const_desc": "天赋重置消耗，value_str=消耗；",
+  "const_value_str": [
+   [
+    20020001,
+    2000000
+   ]
+  ]
+ },
+ "360": {
+  "q_id": 360,
+  "const_name": "3V3_war_order",
+  "const_desc": "战令购买弹框",
+  "const_value_str_ex": [
+   [
+    20770086,
+    1
+   ],
+   [
+    21010049,
+    1
+   ],
+   [
+    20770059,
+    1
+   ],
+   [
+    20770085,
+    4
+   ],
+   [
+    21930001,
+    20
+   ],
+   [
+    21930003,
+    160
+   ],
+   [
+    21930020,
+    10
+   ],
+   [
+    21930021,
+    40
+   ],
+   [
+    21940001,
+    210
+   ]
+  ]
+ },
+ "361": {
+  "q_id": 361,
+  "const_name": "SpecialBossComeOpen",
+  "const_value_ex": 900,
+  "const_desc": "valueEx：活动持续X秒 value_str:开启秒数数组",
+  "const_value_str": [
+   3600,
+   10800,
+   18000,
+   21600
+  ]
+ },
+ "362": {
+  "q_id": 362,
+  "const_name": "AIGirlfriend",
+  "const_value": 5,
+  "const_value_ex": 10000000,
+  "const_desc": "value:获取奖励间隔 valueEx:每日获取最大钻石数量；"
+ },
+ "363": {
+  "q_id": 363,
+  "const_name": "travel_grand_reward0",
+  "const_desc": "旅游抽奖直播，value_str=下发奖励；",
+  "const_value_str": [
+   [
+    21880002,
+    1
+   ]
+  ]
+ },
+ "364": {
+  "q_id": 364,
+  "const_name": "travel_grand_reward1",
+  "const_desc": "旅游抽奖直播，value_str=下发奖励；",
+  "const_value_str": [
+   [
+    21880003,
+    1
+   ]
+  ]
+ },
+ "365": {
+  "q_id": 365,
+  "const_name": "travel_grand_reward2",
+  "const_desc": "旅游抽奖直播，value_str=下发奖励；",
+  "const_value_str": [
+   [
+    21880004,
+    1
+   ]
+  ]
+ },
+ "366": {
+  "q_id": 366,
+  "const_name": "travel_grand_reward3",
+  "const_desc": "旅游抽奖直播，value_str=下发奖励；",
+  "const_value_str": [
+   [
+    21880005,
+    1
+   ]
+  ]
+ },
+ "367": {
+  "q_id": 367,
+  "const_name": "travel_grand_reward4",
+  "const_desc": "旅游抽奖直播，value_str=下发奖励；",
+  "const_value_str": [
+   [
+    21010059,
+    1
+   ]
+  ]
+ },
+ "368": {
+  "q_id": 368,
+  "const_name": "Laolan_Speedy_Delivery_Reward",
+  "const_desc": "老蓝速递活动界面奖励展示",
+  "const_value_str": [
+   [
+    21010014,
+    1,
+    0
+   ],
+   [
+    20620007,
+    1,
+    0
+   ],
+   [
+    20620006,
+    1,
+    0
+   ],
+   [
+    20010015,
+    1,
+    0
+   ]
+  ]
+ },
+ "369": {
+  "q_id": 369,
+  "const_name": "FashionHuChi",
+  "const_desc": "value_str:互斥类型",
+  "const_value_str": [
+   [
+    221,
+    222,
+    224,
+    225,
+    226
+   ],
+   [
+    222,
+    221,
+    224,
+    225,
+    226
+   ],
+   [
+    224,
+    221,
+    222,
+    225,
+    226
+   ],
+   [
+    225,
+    221,
+    222,
+    224,
+    226
+   ],
+   [
+    226,
+    221,
+    222,
+    224,
+    225
+   ],
+   [
+    209,
+    223
+   ],
+   [
+    223,
+    209
+   ],
+   [
+    247,
+    255
+   ],
+   [
+    255,
+    247
+   ],
+   [
+    201,
+    228
+   ],
+   [
+    202,
+    228
+   ],
+   [
+    205,
+    228
+   ],
+   [
+    228,
+    201,
+    202,
+    205
+   ],
+   [
+    240,
+    259
+   ],
+   [
+    241,
+    259
+   ],
+   [
+    242,
+    259
+   ],
+   [
+    259,
+    240,
+    241,
+    242
+   ]
+  ]
+ },
+ "370": {
+  "q_id": 370,
+  "const_name": "WechatMiniProgramCollectReward",
+  "const_desc": "value_str=微信收藏奖励",
+  "const_value_str": [
+   [
+    21010014,
+    1,
+    0
+   ],
+   [
+    20640001,
+    38,
+    0
+   ],
+   [
+    20020004,
+    1000000,
+    0
+   ],
+   [
+    21100001,
+    50,
+    0
+   ],
+   [
+    20990001,
+    50,
+    0
+   ]
+  ]
+ },
+ "371": {
+  "q_id": 371,
+  "const_name": "ChatBotLimit",
+  "const_value": 30,
+  "const_value_ex": 20,
+  "const_desc": "AI聊天机器人限制，const_value=每次发送字数显示，const_value_ex=每日限制发送条数上限"
+ },
+ "372": {
+  "q_id": 372,
+  "const_name": "HallFameReward",
+  "const_desc": "名人堂膜拜奖励const_value_str [奖励，数量]",
+  "const_value_str": [
+   [
+    20020002,
+    188888
+   ]
+  ]
+ },
+ "373": {
+  "q_id": 373,
+  "const_name": "XCXNoticeReward",
+  "const_desc": "value_str=微信订阅奖励",
+  "const_value_str": [
+   [
+    20020002,
+    50000,
+    0
+   ],
+   [
+    20020004,
+    500000,
+    0
+   ],
+   [
+    21100001,
+    30,
+    0
+   ],
+   [
+    20990001,
+    30,
+    0
+   ]
+  ]
+ },
+ "374": {
+  "q_id": 374,
+  "const_name": "AntiHacker",
+  "const_value_ex": 30,
+  "const_desc": "防挂答题奖励",
+  "const_value_str": [
+   [
+    20620001,
+    1,
+    0
+   ]
+  ]
+ },
+ "375": {
+  "q_id": 375,
+  "const_name": "DeityBoss",
+  "const_value": 3,
+  "const_value_ex": 8,
+  "const_desc": "天神BOSS相关参数；value:进入最大次数 valueEx:归属最大次数 value_str:消耗 value_str_ex:开放时间",
+  "const_value_str": [
+   [
+    21980001,
+    1
+   ],
+   [
+    21980001,
+    1
+   ],
+   [
+    21980001,
+    2
+   ],
+   [
+    21980001,
+    2
+   ],
+   [
+    21980001,
+    3
+   ],
+   [
+    21980001,
+    3
+   ],
+   [
+    21980001,
+    3
+   ]
+  ],
+  "const_value_str_ex": [
+   68400,
+   77400
+  ]
+ },
+ "376": {
+  "q_id": 376,
+  "const_name": "DeityBossRage",
+  "const_value": 100,
+  "const_value_ex": 30,
+  "const_desc": "天神BOSS怒气相关参数；value:踢出最大怒气 valueEx:强制踢出倒计时"
+ },
+ "377": {
+  "q_id": 377,
+  "const_name": "DeityBossTicket",
+  "const_desc": "天神BOSS进图门票的价格(用于门票不足时前端显示，实际价格在商城配）",
+  "const_value_str": [
+   [
+    20020002,
+    500000
+   ]
+  ]
+ },
+ "378": {
+  "q_id": 378,
+  "const_name": "MJB_map",
+  "const_desc": "马甲包地图配置",
+  "const_value_str": {
+   "100010": {
+    "mj1": "100011",
+    "mj2": "100012"
+   },
+   "110010": {
+    "mj1": "110010_mjb",
+    "mj2": "110010_mjb2"
+   },
+   "110020": {
+    "mj1": "110020_mjb",
+    "mj2": "110020_mjb2"
+   },
+   "110030": {
+    "mj1": "110030_mjb",
+    "mj2": "110030_mjb2"
+   },
+   "110040": {
+    "mj1": "110040_mjb",
+    "mj2": "110040_mjb2"
+   }
+  }
+ },
+ "379": {
+  "q_id": 379,
+  "const_name": "ShuXingDuiBi",
+  "const_desc": "属性对比设置",
+  "const_value_str": [
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    3,
+    2,
+    1
+   ],
+   [
+    123,
+    3,
+    1
+   ],
+   [
+    37,
+    4,
+    1
+   ],
+   [
+    38,
+    5,
+    1
+   ],
+   [
+    190,
+    8,
+    227
+   ],
+   [
+    290,
+    9,
+    298
+   ],
+   [
+    291,
+    10,
+    332
+   ],
+   [
+    137,
+    11,
+    1
+   ],
+   [
+    138,
+    12,
+    1
+   ],
+   [
+    124,
+    13,
+    1
+   ],
+   [
+    125,
+    14,
+    1
+   ],
+   [
+    24,
+    15,
+    1
+   ],
+   [
+    25,
+    16,
+    1
+   ],
+   [
+    16,
+    17,
+    1
+   ],
+   [
+    17,
+    18,
+    1
+   ],
+   [
+    18,
+    19,
+    1
+   ],
+   [
+    19,
+    20,
+    1
+   ],
+   [
+    164,
+    21,
+    1
+   ],
+   [
+    165,
+    22,
+    1
+   ],
+   [
+    166,
+    23,
+    1
+   ],
+   [
+    167,
+    24,
+    1
+   ],
+   [
+    198,
+    25,
+    1
+   ],
+   [
+    199,
+    26,
+    1
+   ],
+   [
+    278,
+    29,
+    1
+   ],
+   [
+    279,
+    30,
+    1
+   ],
+   [
+    255,
+    31,
+    383
+   ],
+   [
+    256,
+    32,
+    383
+   ],
+   [
+    257,
+    33,
+    383
+   ],
+   [
+    258,
+    34,
+    383
+   ],
+   [
+    259,
+    35,
+    383
+   ],
+   [
+    260,
+    36,
+    383
+   ]
+  ]
+ },
+ "380": {
+  "q_id": 380,
+  "const_name": "SuperiorEquipJeweSkill",
+  "const_desc": "至尊神装宝石技能，str [buffCode,对应的装备类型]，str [buffCode,对应的套装组]",
+  "const_value_str": [
+   [
+    355020010,
+    21
+   ],
+   [
+    355030010,
+    22
+   ],
+   [
+    355040010,
+    23
+   ],
+   [
+    355050010,
+    24
+   ],
+   [
+    355060010,
+    25
+   ],
+   [
+    355070010,
+    26
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    355020010,
+    1500
+   ],
+   [
+    355030010,
+    1500
+   ],
+   [
+    355040010,
+    1200
+   ],
+   [
+    355050010,
+    1300
+   ],
+   [
+    355060010,
+    1200
+   ],
+   [
+    355070010,
+    1300
+   ]
+  ]
+ },
+ "381": {
+  "q_id": 381,
+  "const_name": "SuperiorEquipJeweRate",
+  "const_desc": "至尊神装宝石技能概率，str [差额小,差额大,概率]",
+  "const_value_str": [
+   [
+    -9999,
+    -8,
+    0
+   ],
+   [
+    -7,
+    -7,
+    100
+   ],
+   [
+    -6,
+    -6,
+    200
+   ],
+   [
+    -5,
+    -5,
+    300
+   ],
+   [
+    -4,
+    4,
+    500
+   ],
+   [
+    5,
+    5,
+    600
+   ],
+   [
+    6,
+    6,
+    700
+   ],
+   [
+    7,
+    7,
+    800
+   ],
+   [
+    8,
+    8,
+    900
+   ],
+   [
+    9,
+    9,
+    1000
+   ],
+   [
+    10,
+    10,
+    1100
+   ],
+   [
+    11,
+    11,
+    1200
+   ],
+   [
+    12,
+    12,
+    1300
+   ],
+   [
+    13,
+    13,
+    1400
+   ],
+   [
+    14,
+    14,
+    1500
+   ],
+   [
+    15,
+    9999,
+    1600
+   ]
+  ]
+ },
+ "382": {
+  "q_id": 382,
+  "const_name": "WarOrderServerWar",
+  "const_value": 4,
+  "const_desc": "百服大战战令，value填增加的场次"
+ },
+ "383": {
+  "q_id": 383,
+  "const_name": "WarOrder3v3",
+  "const_value": 10,
+  "const_desc": "3v3战令，value填增加的场次"
+ },
+ "384": {
+  "q_id": 384,
+  "const_name": "ServerWarGiftReward",
+  "const_value": 10001,
+  "const_value_ex": 30000,
+  "const_desc": "服战豪礼，const_value直购id，const_value_ex价格，const_value_str奖励",
+  "const_value_str": [
+   [
+    20120143,
+    1,
+    0
+   ],
+   [
+    20770110,
+    1,
+    0
+   ],
+   [
+    21420001,
+    688,
+    0
+   ],
+   [
+    21010023,
+    1,
+    0
+   ],
+   [
+    20020002,
+    5880000,
+    0
+   ]
+  ]
+ },
+ "385": {
+  "q_id": 385,
+  "const_name": "ServerWarPKBuff",
+  "const_value": 173060010,
+  "const_desc": "服战buff，value配buffCode"
+ },
+ "386": {
+  "q_id": 386,
+  "const_name": "SourceAbyss",
+  "const_value": 3,
+  "const_desc": "海底世界，value:进入最大次数  value_str:消耗",
+  "const_value_str": [
+   [
+    22130001,
+    1
+   ],
+   [
+    22130001,
+    2
+   ],
+   [
+    22130001,
+    2
+   ],
+   [
+    22130001,
+    3
+   ],
+   [
+    22130001,
+    3
+   ]
+  ]
+ },
+ "387": {
+  "q_id": 387,
+  "const_name": "SourceAbyssTicket",
+  "const_desc": "海底世界，进图门票的价格(用于门票不足时前端显示，实际价格在商城配）",
+  "const_value_str": [
+   [
+    20020002,
+    500000
+   ]
+  ]
+ },
+ "388": {
+  "q_id": 388,
+  "const_name": "kaoshangBeginDay",
+  "const_value": 72,
+  "const_desc": "周一时，满足这个天数的服会交替开印记悬赏或斗气悬赏"
+ },
+ "389": {
+  "q_id": 389,
+  "const_name": "GodWeaponBox_show",
+  "const_value": 21780015,
+  "const_desc": "const_value抽奖消耗，const_value_str道具展示，const_value_str_ex神器展示",
+  "const_value_str": [
+   [
+    20100102
+   ],
+   [
+    20840010
+   ],
+   [
+    20840011
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    400106610,
+    20701
+   ],
+   [
+    400106620,
+    20702
+   ],
+   [
+    400106630,
+    20703
+   ]
+  ]
+ },
+ "390": {
+  "q_id": 390,
+  "const_name": "SubsidyDiamond",
+  "const_desc": "百亿补贴--钻石奖金池数",
+  "const_value_str": "10000000000"
+ },
+ "391": {
+  "q_id": 391,
+  "const_name": "SubsidyXianYu",
+  "const_desc": "百亿补贴--仙玉奖金池数",
+  "const_value_str": "10000000000"
+ },
+ "392": {
+  "q_id": 392,
+  "const_name": "SifuInviteReward",
+  "const_value": 5,
+  "const_desc": "全服师徒，val:师父邀请次数，str_ex:徒弟奖励",
+  "const_value_str_ex": [
+   [
+    21010019,
+    1,
+    0
+   ],
+   [
+    20020002,
+    888888,
+    0
+   ],
+   [
+    20020004,
+    8888888,
+    0
+   ]
+  ]
+ },
+ "393": {
+  "q_id": 393,
+  "const_name": "SifuReward1",
+  "const_desc": "全服师徒，str:师父睇1次奖励",
+  "const_value_str": [
+   [
+    20750107,
+    1,
+    0
+   ]
+  ]
+ },
+ "394": {
+  "q_id": 394,
+  "const_name": "SifuReward3",
+  "const_desc": "全服师徒，str:师父睇3次奖励",
+  "const_value_str": [
+   [
+    20750108,
+    1,
+    0
+   ]
+  ]
+ },
+ "395": {
+  "q_id": 395,
+  "const_name": "SifuReward5",
+  "const_desc": "全服师徒，str:师父睇5次奖励",
+  "const_value_str": [
+   [
+    20750109,
+    1,
+    0
+   ]
+  ]
+ },
+ "396": {
+  "q_id": 396,
+  "const_name": "huntoffer_show",
+  "const_desc": "杀怪送盲盒界面奖励展示value_str",
+  "const_value_str": [
+   [
+    22230101,
+    1,
+    0
+   ],
+   [
+    22230102,
+    1,
+    0
+   ],
+   [
+    22230103,
+    1,
+    0
+   ],
+   [
+    22230104,
+    1,
+    0
+   ],
+   [
+    22230105,
+    1,
+    0
+   ],
+   [
+    22230001,
+    1,
+    0
+   ],
+   [
+    22230002,
+    1,
+    0
+   ],
+   [
+    22230003,
+    1,
+    0
+   ],
+   [
+    22230004,
+    1,
+    0
+   ],
+   [
+    22230005,
+    1,
+    0
+   ]
+  ]
+ },
+ "397": {
+  "q_id": 397,
+  "const_name": "selectGodsAndDemons_1",
+  "const_desc": "成神条件",
+  "const_value_str": [
+   [
+    14,
+    1,
+    39
+   ],
+   [
+    34,
+    1,
+    6
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    22550526,
+    1,
+    0
+   ]
+  ]
+ },
+ "398": {
+  "q_id": 398,
+  "const_name": "selectGodsAndDemons_2",
+  "const_desc": "入魔条件",
+  "const_value_str": [
+   [
+    29,
+    1,
+    8
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    22550516,
+    1,
+    0
+   ]
+  ]
+ },
+ "399": {
+  "q_id": 399,
+  "const_name": "reincarnationDevour",
+  "const_value": 20,
+  "const_desc": "轮回吞噬每天次数"
+ },
+ "400": {
+  "q_id": 400,
+  "const_name": "DestinyPosweight",
+  "const_value": 100,
+  "const_desc": "命格空孔位权重"
+ },
+ "401": {
+  "q_id": 401,
+  "const_name": "UtopiaOpen",
+  "const_value": 64800,
+  "const_value_ex": 21600,
+  "const_desc": "value=副本开启时间，value_ex=副本结束时间，value_str=付费入场消耗",
+  "const_value_str_ex": 153001,
+  "const_value_str": [
+   [
+    153002,
+    21160001,
+    1
+   ],
+   [
+    153003,
+    21160001,
+    2
+   ]
+  ]
+ },
+ "402": {
+  "q_id": 402,
+  "const_name": "UtopiaDuration",
+  "const_value": 64800,
+  "const_value_ex": 28800,
+  "const_desc": "value=副本开启时间，value_ex=副本结束时间，value_str=付费入场消耗",
+  "const_value_str": [
+   [
+    153002,
+    21160001,
+    1
+   ],
+   [
+    153003,
+    21160001,
+    2
+   ]
+  ]
+ },
+ "403": {
+  "q_id": 403,
+  "const_name": "ShenmoTickeyRewardShow",
+  "const_value_str": [
+   [
+    21090002,
+    "3~8"
+   ],
+   [
+    21420001,
+    "500~1000"
+   ],
+   [
+    21660001,
+    "8~15"
+   ],
+   [
+    20480004,
+    "1"
+   ]
+  ]
+ },
+ "404": {
+  "q_id": 404,
+  "const_name": "SacrificeRateAndCost",
+  "const_desc": "str:献祭消耗 strEx:[最小次数,最大次数,最小扣血比例,最大扣血比例]",
+  "const_value_str": [
+   [
+    22330001,
+    10
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    1,
+    1,
+    11000,
+    15000
+   ],
+   [
+    2,
+    3,
+    9750,
+    14750
+   ],
+   [
+    4,
+    5,
+    9500,
+    14500
+   ],
+   [
+    6,
+    7,
+    9250,
+    14250
+   ],
+   [
+    8,
+    9,
+    9000,
+    14000
+   ],
+   [
+    10,
+    11,
+    8750,
+    13750
+   ],
+   [
+    12,
+    12,
+    5000,
+    9999
+   ]
+  ]
+ },
+ "405": {
+  "q_id": 405,
+  "const_name": "MainLineEquipRefresh",
+  "const_desc": "value:成功概率万分比  valueEx:保底次数,str:[最小次数,最大次数,成功万分比]",
+  "const_value_str": [
+   [
+    1,
+    20,
+    0
+   ],
+   [
+    21,
+    40,
+    10
+   ],
+   [
+    41,
+    60,
+    30
+   ],
+   [
+    61,
+    70,
+    100
+   ],
+   [
+    71,
+    80,
+    500
+   ],
+   [
+    81,
+    90,
+    2000
+   ],
+   [
+    91,
+    91,
+    10000
+   ]
+  ]
+ },
+ "406": {
+  "q_id": 406,
+  "const_name": "QishiluTipsDesc",
+  "const_desc": "const_value_str_ex = tips成长经验部分描述",
+  "const_value_str_ex": "<color=#AC9B83>通过击杀<color=#1ac708>乌托邦禁地怪物</color>可获得成长经验</color><br/><color=#1ac708>每1点成长经验可获得成长属性:<br/>最大生命: 300000<br/>真实伤害: 5000<br/>绝对防御: 8000</color>"
+ },
+ "407": {
+  "q_id": 407,
+  "const_name": "GodRingPolish",
+  "const_desc": "value:单次最小进度  valueEx:单次最大进度，str:[增加进度,权重]",
+  "const_value_str": [
+   [
+    1,
+    6000
+   ],
+   [
+    2,
+    3000
+   ],
+   [
+    3,
+    1000
+   ]
+  ]
+ },
+ "408": {
+  "q_id": 408,
+  "const_name": "DestinyDayBuff",
+  "const_desc": "str:根据362属性值，在每天0点随机加指定buff",
+  "const_value_str": "1,414160010,414160011,414160012,414160013,414160014,414160015;2,414160020,414160021,414160022,414160023,414160024,414160025;3,414160030,414160031,414160032,414160033,414160034,414160035"
+ },
+ "409": {
+  "q_id": 409,
+  "const_name": "DestinyFightBuff",
+  "const_desc": "str:根据363属性值，进入战斗时随机加指定buff",
+  "const_value_str": "1,414170010,414170011,414170012,414170013,414170014,414170015,414170016;2,414170020,414170021,414170022,414170023,414170024,414170025,414170026;3,414170030,414170031,414170032,414170033,414170034"
+ },
+ "410": {
+  "q_id": 410,
+  "const_name": "DestinyDeathDropBuff",
+  "const_desc": "str:根据366属性值，死亡爆装时加指定buff",
+  "const_value_str": "1,414190010;2,414190020;3,414190030"
+ },
+ "411": {
+  "q_id": 411,
+  "const_name": "DestinyKillGold",
+  "const_value": 1000,
+  "const_value_ex": 10000000,
+  "const_desc": "value概率，valueEx单次最大金额，value_str每日最大金额",
+  "const_value_str": "50000000"
+ },
+ "412": {
+  "q_id": 412,
+  "const_name": "MainlineAniSignFuling",
+  "const_desc": "str:主线生肖提交条件1 str_ex:主线生肖提交条件2",
+  "const_value_str": [
+   [
+    55,
+    2,
+    1101,
+    8
+   ],
+   [
+    9,
+    8,
+    1101,
+    3
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    55,
+    2,
+    1102,
+    8
+   ],
+   [
+    9,
+    8,
+    1102,
+    3
+   ]
+  ]
+ },
+ "413": {
+  "q_id": 413,
+  "const_name": "MainlineEquipFumo",
+  "const_desc": "str:主线装备洗炼条件",
+  "const_value_str": [
+   [
+    54,
+    2,
+    2,
+    20
+   ],
+   [
+    54,
+    2,
+    4,
+    20
+   ]
+  ]
+ },
+ "414": {
+  "q_id": 414,
+  "const_name": "StarPavilionBossLimit",
+  "const_desc": "str:boss对应的星辰值限制",
+  "const_value_str": [
+   [
+    10630001,
+    120
+   ],
+   [
+    10630002,
+    180
+   ],
+   [
+    10630003,
+    240
+   ],
+   [
+    10630004,
+    300
+   ]
+  ]
+ },
+ "415": {
+  "q_id": 415,
+  "const_name": "ShenmoIntroduction",
+  "const_desc": "str:说明内容",
+  "const_value_str": "完成神王传承，即可解锁终极形态 ——<color=#3ce50e>神魔变身</color>！<br/>当自身血量消耗殆尽的瞬间，潜能将全面爆发，进入<color=#3ce50e>神化 / 魔化</color>形态。此状态下，将大幅减免神性、魔性伤害之外的所有伤害，直至神命值归零。<br/><color=#ed9814>神命</color> 影响神魔变身形态下的可承载得伤害的属性。属性值越高，形态存续期间可承受的伤害越高；承受的伤害超出神命时，自身将以神魔之躯陨落！<br/><color=#ed9814>神性攻击</color> 影响<color=#3ce50e>神性伤害的攻击属性</color>。属性值越高，造成的神性伤害越高，对目标的神命消减得越多<br/><color=#ed9814>魔性攻击</color> 影响<color=#3ce50e>魔性伤害的攻击属性</color>。属性值越高，造成的魔性伤害越高，对目标的神命消减得越多<br/><color=#ed9814>神性防御</color> <color=#3ce50e>减少受到的神性伤害的防御属性</color>。属性值越高，受到的神性伤害越低<br/><color=#ed9814>魔性防御</color><color=#3ce50e> 减少受到的魔性伤害的防御属性</color>。属性值越高，受到的魔性伤害越低<br/><color=#ed9814>神伤加成</color> <color=#3ce50e>百分比增幅神性伤害的属性</color>。可按比例加成自身造成的所有神性伤害<br/><color=#ed9814>神伤减免</color><color=#3ce50e> 百分比减免神性伤害的属性</color>。可按比例减免自身承受的所有神性伤害<br/><color=#ed9814>魔伤加成</color> <color=#3ce50e>百分比魔性伤害的增幅属性</color>。可按比例加成自身造成的所有魔性伤害<br/><color=#ed9814>魔伤减免</color> <color=#3ce50e>百分比魔性伤害的减免属性</color>。可按比例减免自身承受的所有魔性伤害"
+ },
+ "416": {
+  "q_id": 416,
+  "const_name": "FlySwordSkin2_Show",
+  "const_value": 10308,
+  "const_desc": "value:活动code"
+ },
+ "417": {
+  "q_id": 417,
+  "const_name": "AntiHackerMap",
+  "const_value_ex": 30,
+  "const_desc": "切图防挂答题奖励",
+  "const_value_str": [
+   [
+    20020004,
+    100000,
+    0
+   ]
+  ]
+ },
+ "418": {
+  "q_id": 418,
+  "const_name": "RebateBossReward_8",
+  "const_desc": "str：福利boss8层奖励展示",
+  "const_value_str": [
+   [
+    21620001,
+    "640"
+   ],
+   [
+    21010030,
+    "1"
+   ],
+   [
+    21090001,
+    "250"
+   ],
+   [
+    21050006,
+    "5~10"
+   ],
+   [
+    21040014,
+    "10"
+   ],
+   [
+    20020004,
+    "2400万"
+   ],
+   [
+    21050001,
+    "100"
+   ],
+   [
+    21050002,
+    "100"
+   ]
+  ]
+ },
+ "419": {
+  "q_id": 419,
+  "const_name": "MainlineInfinityGems",
+  "const_desc": "str:主线灭世手套提交条件",
+  "const_value_str": [
+   [
+    25,
+    3,
+    110,
+    6,
+    6
+   ]
+  ]
+ },
+ "420": {
+  "q_id": 420,
+  "const_name": "ZhiboTreasureDraw",
+  "const_value": 22780001,
+  "const_desc": "value:抽奖所需道具 str:抽奖消耗",
+  "const_value_str": [
+   [
+    22790001,
+    1
+   ]
+  ]
+ },
+ "421": {
+  "q_id": 421,
+  "const_name": "AddToDesktopReward",
+  "const_desc": " str:道具奖励",
+  "const_value_str": [
+   [
+    20120340,
+    1,
+    0
+   ],
+   [
+    21010011,
+    1,
+    0
+   ],
+   [
+    20020002,
+    88888,
+    0
+   ],
+   [
+    20020003,
+    1888888,
+    0
+   ]
+  ]
+ },
+ "422": {
+  "q_id": 422,
+  "const_name": "TimelessForeverEquipJeweSkill",
+  "const_desc": "传世神装宝石技能，str [buffCode,对应的装备类型]，str [buffCode,对应的套装组]",
+  "const_value_str": [
+   [
+    511010010,
+    621
+   ],
+   [
+    512010010,
+    622
+   ],
+   [
+    513010010,
+    623
+   ],
+   [
+    514010010,
+    624
+   ],
+   [
+    515010010,
+    625
+   ],
+   [
+    516010010,
+    626
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    511010010,
+    44000
+   ],
+   [
+    512010010,
+    44000
+   ],
+   [
+    513010010,
+    42000
+   ],
+   [
+    514010010,
+    42000
+   ],
+   [
+    515010010,
+    43000
+   ],
+   [
+    516010010,
+    43000
+   ]
+  ]
+ },
+ "423": {
+  "q_id": 423,
+  "const_name": "TimelessForeverEquipJeweRate",
+  "const_desc": "传世神装宝石技能概率，str [差额小,差额大,概率]",
+  "const_value_str": [
+   [
+    -9999,
+    -8,
+    0
+   ],
+   [
+    -7,
+    -7,
+    100
+   ],
+   [
+    -6,
+    -6,
+    200
+   ],
+   [
+    -5,
+    -5,
+    300
+   ],
+   [
+    -4,
+    4,
+    500
+   ],
+   [
+    5,
+    5,
+    600
+   ],
+   [
+    6,
+    6,
+    700
+   ],
+   [
+    7,
+    7,
+    800
+   ],
+   [
+    8,
+    8,
+    900
+   ],
+   [
+    9,
+    9,
+    1000
+   ],
+   [
+    10,
+    10,
+    1100
+   ],
+   [
+    11,
+    11,
+    1200
+   ],
+   [
+    12,
+    12,
+    1300
+   ],
+   [
+    13,
+    13,
+    1400
+   ],
+   [
+    14,
+    14,
+    1500
+   ],
+   [
+    15,
+    9999,
+    1600
+   ]
+  ]
+ },
+ "424": {
+  "q_id": 424,
+  "const_name": "AlipayMiniProgramSetHomepageReward",
+  "const_desc": "value_str=支付宝设置首页功能奖励",
+  "const_value_str": [
+   [
+    20020002,
+    188888,
+    0
+   ],
+   [
+    20020004,
+    888888,
+    0
+   ],
+   [
+    21050002,
+    30,
+    0
+   ],
+   [
+    21050001,
+    30,
+    0
+   ]
+  ]
+ },
+ "425": {
+  "q_id": 425,
+  "const_name": "AlipayMiniProgramRevisitReward",
+  "const_value": 7,
+  "const_desc": "value:可领奖次数 value_str=支付宝支付宝复访奖励",
+  "const_value_str": [
+   [
+    20620009,
+    1,
+    0
+   ],
+   [
+    21010010,
+    1,
+    0
+   ],
+   [
+    21100001,
+    30,
+    0
+   ],
+   [
+    20990001,
+    30,
+    0
+   ]
+  ]
+ },
+ "426": {
+  "q_id": 426,
+  "const_name": "DayRechargeCard",
+  "const_desc": "每日0点发充值卡[物品code,数量,是否非绑,概率]",
+  "const_value_str": "[21010001,1,0,1000][21010002,1,0,500][21010005,1,0,200][21010010,1,0,100][21010020,1,0,1]"
+ },
+ "427": {
+  "q_id": 427,
+  "const_name": "DayAttr1",
+  "const_desc": "每日登陆获得属性1",
+  "const_value_str": "[57,10000][59,10000]"
+ },
+ "428": {
+  "q_id": 428,
+  "const_name": "AttackGetGoldBind",
+  "const_value": 100,
+  "const_value_ex": 1000000,
+  "const_desc": "攻击获得元宝，val：每次数量，valEx：每日总量"
+ },
+ "429": {
+  "q_id": 429,
+  "const_name": "AttackGetEMoneyBind",
+  "const_value": 1,
+  "const_value_ex": 10000,
+  "const_desc": "攻击获得钻石，val：每次数量，valEx：每日总量"
+ },
+ "430": {
+  "q_id": 430,
+  "const_name": "RideBattleBuff",
+  "const_desc": "骑战标识[模型1,buffCode][模型2,buffCode]",
+  "const_value_str": "[86000,351010000][86001,351010000][86002,501010000]"
+ },
+ "431": {
+  "q_id": 431,
+  "const_name": "AlipayMiniProgramPCReward",
+  "const_desc": "value_str=支付宝PC奖励--",
+  "const_value_str": [
+   [
+    20620007,
+    1,
+    0
+   ],
+   [
+    20990001,
+    10,
+    0
+   ],
+   [
+    21100001,
+    10,
+    0
+   ],
+   [
+    20020004,
+    1000000,
+    0
+   ]
+  ]
+ },
+ "432": {
+  "q_id": 432,
+  "const_name": "AlipaySpecialCreateRole_reward",
+  "const_desc": "value_str=支付宝自动创号，发邮件给转职卡和改名卡",
+  "const_value_str": [
+   [
+    21950002,
+    1,
+    0
+   ],
+   [
+    20890001,
+    1,
+    0
+   ]
+  ]
+ },
+ "433": {
+  "q_id": 433,
+  "const_name": "Summon3",
+  "const_value": 13,
+  "const_value_ex": 6010,
+  "const_desc": "直播宠物，val：bossCode，val_ex：buffCode"
+ },
+ "434": {
+  "q_id": 434,
+  "const_name": "LiveCapturePet",
+  "const_value_ex": 5,
+  "const_desc": " value_ex:宠物数量 str:抓取概率 str_ex:神器装备Code",
+  "const_value_str": [
+   [
+    1,
+    1000
+   ],
+   [
+    2,
+    2000
+   ],
+   [
+    3,
+    3000
+   ],
+   [
+    4,
+    4000
+   ],
+   [
+    5,
+    5000
+   ],
+   [
+    6,
+    6000
+   ],
+   [
+    7,
+    10000
+   ]
+  ],
+  "const_value_str_ex": [
+   400106670,
+   400108170,
+   400109170
+  ]
+ },
+ "435": {
+  "q_id": 435,
+  "const_name": "LiveCapturePetSkill",
+  "const_desc": "const_value_str：宠物数量，对应技能",
+  "const_value_str": [
+   [
+    1,
+    371120010
+   ],
+   [
+    2,
+    371120020
+   ],
+   [
+    3,
+    371120030
+   ],
+   [
+    4,
+    371120040
+   ],
+   [
+    5,
+    371120050
+   ]
+  ]
+ },
+ "436": {
+  "q_id": 436,
+  "const_name": "ZFB_attr",
+  "const_desc": "const_value_str：拾取属性",
+  "const_value_str": [
+   [
+    113,
+    -4
+   ]
+  ]
+ },
+ "437": {
+  "q_id": 437,
+  "const_name": "model_scale_buff",
+  "const_value": 176060000,
+  "const_desc": "val:buffCode"
+ },
+ "438": {
+  "q_id": 438,
+  "const_name": "ForeignLanguageAccountBindingReward",
+  "const_desc": "value_str=外文版本--帐号绑定奖励",
+  "const_value_str": [
+   [
+    20640001,
+    18,
+    0
+   ],
+   [
+    20020002,
+    188888,
+    0
+   ],
+   [
+    20020004,
+    888888,
+    0
+   ]
+  ]
+ },
+ "439": {
+  "q_id": 439,
+  "const_name": "ForeignLanguageFaceBookReward",
+  "const_desc": "value_str=外文版本-FaceBook奖励",
+  "const_value_str": [
+   [
+    20020002,
+    66666,
+    0
+   ],
+   [
+    20020004,
+    666666,
+    0
+   ]
+  ]
+ },
+ "440": {
+  "q_id": 440,
+  "const_name": "Mafatreasure_Shilian",
+  "const_desc": "value_str=玛法寻宝 装备10个部位常规部位 对应累计抽奖次数。累抽2K次开十连",
+  "const_value_str": [
+   [
+    1,
+    8
+   ],
+   [
+    2,
+    16
+   ],
+   [
+    3,
+    24
+   ],
+   [
+    4,
+    32
+   ],
+   [
+    5,
+    48
+   ],
+   [
+    6,
+    64
+   ],
+   [
+    7,
+    80
+   ],
+   [
+    8,
+    96
+   ],
+   [
+    9,
+    120
+   ],
+   [
+    10,
+    144
+   ],
+   [
+    11,
+    168
+   ],
+   [
+    12,
+    192
+   ],
+   [
+    13,
+    224
+   ],
+   [
+    14,
+    256
+   ],
+   [
+    15,
+    288
+   ],
+   [
+    16,
+    320
+   ],
+   [
+    17,
+    360
+   ],
+   [
+    18,
+    400
+   ],
+   [
+    19,
+    440
+   ],
+   [
+    20,
+    480
+   ],
+   [
+    21,
+    528
+   ],
+   [
+    22,
+    576
+   ],
+   [
+    23,
+    624
+   ],
+   [
+    24,
+    680
+   ],
+   [
+    25,
+    736
+   ],
+   [
+    26,
+    792
+   ],
+   [
+    27,
+    856
+   ],
+   [
+    28,
+    920
+   ],
+   [
+    29,
+    984
+   ],
+   [
+    30,
+    1064
+   ],
+   [
+    31,
+    1144
+   ],
+   [
+    32,
+    1224
+   ],
+   [
+    33,
+    1320
+   ],
+   [
+    34,
+    1416
+   ],
+   [
+    35,
+    1512
+   ],
+   [
+    36,
+    1624
+   ],
+   [
+    37,
+    1736
+   ],
+   [
+    38,
+    1848
+   ],
+   [
+    39,
+    1976
+   ],
+   [
+    40,
+    2104
+   ],
+   [
+    41,
+    2248
+   ],
+   [
+    42,
+    2392
+   ],
+   [
+    43,
+    2552
+   ],
+   [
+    44,
+    2712
+   ],
+   [
+    45,
+    2904
+   ],
+   [
+    46,
+    3096
+   ],
+   [
+    47,
+    3320
+   ],
+   [
+    48,
+    3544
+   ],
+   [
+    49,
+    3800
+   ],
+   [
+    50,
+    4056
+   ],
+   [
+    51,
+    4376
+   ],
+   [
+    52,
+    4696
+   ],
+   [
+    53,
+    5080
+   ],
+   [
+    54,
+    5464
+   ],
+   [
+    55,
+    5912
+   ],
+   [
+    56,
+    6360
+   ],
+   [
+    57,
+    6872
+   ],
+   [
+    58,
+    7384
+   ],
+   [
+    59,
+    7960
+   ],
+   [
+    60,
+    8536
+   ]
+  ]
+ },
+ "441": {
+  "q_id": 441,
+  "const_name": "Mafatreasure_remain",
+  "const_desc": "value_str=玛法寻宝结束提醒邮件",
+  "const_value_str": [
+   [
+    304,
+    "treasure_lastday_content2"
+   ],
+   [
+    306,
+    "treasure_lastday_content3"
+   ]
+  ]
+ },
+ "442": {
+  "q_id": 442,
+  "const_name": "LiveMapReward",
+  "const_desc": "value_str=地图展示奖励，const_value_str_ex=地图文本",
+  "const_value_str_ex": "<color=#f3b759>极品领主: </color><color=#E66BAB>赤月恶魔『红包』</color>\n魔龙祭坛曾是上古龙族祭祀祖龙的圣地，万龙来朝，龙吟震天。龙凤大战祖龙陨落于此，龙血浸染大地，圣地也逐渐被无尽魔气侵蚀，怨念与魔气在祭坛深处不断汇聚，成为生灵禁足的死亡之地。",
+  "const_value_str": [
+   [
+    630100800,
+    1,
+    0
+   ],
+   [
+    425109500,
+    1,
+    0
+   ],
+   [
+    430101900,
+    1,
+    0
+   ],
+   [
+    43905001,
+    1,
+    0
+   ],
+   [
+    434700100,
+    1,
+    0
+   ],
+   [
+    43502001,
+    1,
+    0
+   ],
+   [
+    426501500,
+    1,
+    0
+   ],
+   [
+    21110081,
+    1,
+    0
+   ],
+   [
+    403300700,
+    1,
+    0
+   ]
+  ]
+ },
+ "443": {
+  "q_id": 443,
+  "const_name": "WaKuangDuiren",
+  "const_desc": "const_value_str:挖矿玩法怼人快捷语录",
+  "const_value_str": [
+   "抢矿算什么阴招？有种出去单挑！",
+   "哟，手速挺快啊，这点东西就当赏给你的。",
+   "也就只能趁我挂机的时候偷点矿了，正面打你连我三刀都接不住。",
+   "今天这点矿我让给你，下次再敢伸手，我让你连背包都给我吐出来。",
+   "怎么？自己没手挖还是没脚跑？就会捡别人现成的？",
+   "记住这个 ID，以后在跨服里看见我绕道走，不然见你一次爆你一次装备。"
+  ]
+ },
+ "444": {
+  "q_id": 444,
+  "const_name": "WaKuangChaofeng",
+  "const_desc": "const_value_str:挖矿玩法嘲讽快捷语录",
+  "const_value_str": [
+   "谢谢你啊，专门跑过来给我送人头，太客气了。",
+   "就这？我站着让你打都打不动，还敢来抢我的矿？",
+   "真是难为你了，明知道打不过我还硬着头皮来抢，勇气可嘉啊。",
+   "我都懒得打你，是你自己非要送上门来挨揍的，怪谁呢？",
+   "我矿镐都没放下呢，你就躺地上了，这也太不禁打了吧？",
+   "本来想留你条活路的，谁知道你非要往我刀口上撞，怪我咯？",
+   "我都没认真打，你自己就先倒地了，是不是演我呢？"
+  ]
+ },
+ "445": {
+  "q_id": 445,
+  "const_name": "HextechShare_Win",
+  "const_desc": "const_value_str: moba匹配战绩分享语录",
+  "const_value_str": [
+   "红名警告！我已经杀疯了，下一个就是你",
+   "抱歉，今天手感太好，不小心把对面杀得不敢出来了",
+   "轻轻松松Carry全场，巅峰大乱斗是我个人秀场",
+   "不是对手太弱，是我太强了！超神完美战绩奉上",
+   "巅峰大乱斗砍人一时爽，一直砍人一直爽！",
+   "对面的兄弟们，对不住了，我下手太重了",
+   "队友太给力了，我就随便砍了几刀就赢了"
+  ]
+ },
+ "446": {
+  "q_id": 446,
+  "const_name": "HextechShare_Lose",
+  "const_desc": "const_value_str: moba匹配战绩分享语录",
+  "const_value_str": [
+   "这局我尽力了，剩下的交给天意",
+   "心态崩了，谁来安慰我一下",
+   "输赢看淡，不服就干，干不过就散",
+   "虽然脸被打肿了，但我还是不服！",
+   "我以为我能一刀秒了他，结果被他一刀秒了，脸疼",
+   "巅峰大乱斗一日游，脸被打肿三日消",
+   "我承认，我是来凑人数的"
+  ]
+ },
+ "447": {
+  "q_id": 447,
+  "const_name": "Hextech_Waiting",
+  "const_desc": "const_value_str: moba匹配等待文字语录",
+  "const_value_str": [
+   "匹配加载中，静待五人成团",
+   "召集玛法大陆勇士中",
+   "等候队友即刻开启大乱斗",
+   "正在整理装备奔赴战场",
+   "召集行会兄弟共赴乱斗赛场",
+   "队友正在进入房间",
+   "队友们正在热身，准备团战",
+   "整队完毕，静待大乱斗开启",
+   "大腿已就位，来的都躺赢",
+   "就缺一个强力外援"
+  ]
+ },
+ "448": {
+  "q_id": 448,
+  "const_name": "MarriedRingAttrShow",
+  "const_desc": "const_value_str: [[等阶,属性枚举,万分比],[],...]",
+  "const_value_str": [
+   [
+    2,
+    16,
+    500
+   ],
+   [
+    3,
+    25,
+    500
+   ],
+   [
+    5,
+    24,
+    500
+   ],
+   [
+    7,
+    17,
+    500
+   ],
+   [
+    10,
+    124,
+    500
+   ],
+   [
+    10,
+    125,
+    500
+   ],
+   [
+    15,
+    16,
+    1000
+   ],
+   [
+    20,
+    25,
+    1000
+   ],
+   [
+    25,
+    24,
+    1000
+   ],
+   [
+    30,
+    17,
+    1000
+   ]
+  ]
+ },
+ "449": {
+  "q_id": 449,
+  "const_name": "NiceToMeetU_gift",
+  "const_value": 21020010,
+  "const_desc": "const_name: 见面大礼的礼包内容：10元平台充值"
+ },
+ "450": {
+  "q_id": 450,
+  "const_name": "ThreeGiftPackage_Show",
+  "const_desc": "const_value_str=188礼包道具展示",
+  "const_value_str": [
+   [
+    416709999,
+    1,
+    0
+   ],
+   [
+    21260017,
+    1,
+    0
+   ],
+   [
+    20130001,
+    1,
+    0
+   ],
+   [
+    21120001,
+    1,
+    0
+   ],
+   [
+    20950009,
+    1,
+    0
+   ],
+   [
+    20960001,
+    1,
+    0
+   ],
+   [
+    417201600,
+    1,
+    0
+   ],
+   [
+    417101500,
+    1,
+    0
+   ],
+   [
+    417001500,
+    1,
+    0
+   ],
+   [
+    21010032,
+    2,
+    0
+   ]
+  ]
+ },
+ "451": {
+  "q_id": 451,
+  "const_name": "SifuPupilRecharge",
+  "const_value": 10,
+  "const_value_ex": 20410002,
+  "const_desc": "师徒-徒弟充值，val：转换比例，val2：物品code，str1：单次活动获取物品最大数量",
+  "const_value_str": "500"
+ },
+ "452": {
+  "q_id": 452,
+  "const_name": "RechargeBackToNew",
+  "const_value": 100,
+  "const_desc": "直充返利，val：转换比例，str：每次奖励",
+  "const_value_str": [
+   [
+    20020002,
+    1000000,
+    0
+   ],
+   [
+    21090001,
+    400,
+    0
+   ],
+   [
+    21010019,
+    1,
+    0
+   ]
+  ]
+ },
+ "453": {
+  "q_id": 453,
+  "const_name": "SifuInviteRewardV2",
+  "const_value": 5,
+  "const_desc": "全服师徒V2，val:师父邀请次数，str_ex:徒弟奖励",
+  "const_value_str_ex": [
+   [
+    21010019,
+    1,
+    0
+   ],
+   [
+    20020002,
+    888888,
+    0
+   ],
+   [
+    20020004,
+    8888888,
+    0
+   ]
+  ]
+ },
+ "454": {
+  "q_id": 454,
+  "const_name": "SifuRewardV21",
+  "const_desc": "全服师徒V2，str:师父睇1次奖励",
+  "const_value_str": [
+   [
+    20640001,
+    188,
+    0
+   ],
+   [
+    21010019,
+    1,
+    0
+   ],
+   [
+    20020002,
+    2000000,
+    0
+   ]
+  ]
+ },
+ "455": {
+  "q_id": 455,
+  "const_name": "SifuRewardV23",
+  "const_desc": "全服师徒V2，str:师父睇3次奖励",
+  "const_value_str": [
+   [
+    20640001,
+    288,
+    0
+   ],
+   [
+    21010059,
+    1,
+    0
+   ],
+   [
+    20020002,
+    5000000,
+    0
+   ]
+  ]
+ },
+ "456": {
+  "q_id": 456,
+  "const_name": "SifuRewardV25",
+  "const_desc": "全服师徒V2，str:师父睇5次奖励",
+  "const_value_str": [
+   [
+    20120156,
+    1,
+    0
+   ],
+   [
+    20410002,
+    188,
+    0
+   ],
+   [
+    20640001,
+    488,
+    0
+   ],
+   [
+    20020002,
+    10000000,
+    0
+   ]
+  ]
+ },
+ "457": {
+  "q_id": 457,
+  "const_name": "RingDisableBuff",
+  "const_desc": "pk神戒技能，str [buffCode,对应的装备类型]，str [buffCode,对应的套装组]",
+  "const_value_str": [
+   [
+    137020012,
+    61
+   ],
+   [
+    137020013,
+    62
+   ],
+   [
+    137020014,
+    63
+   ],
+   [
+    137020015,
+    64
+   ],
+   [
+    137020016,
+    65
+   ],
+   [
+    137020017,
+    66
+   ]
+  ],
+  "const_value_str_ex": [
+   [
+    137020012,
+    1700
+   ],
+   [
+    137020013,
+    1700
+   ],
+   [
+    137020014,
+    1700
+   ],
+   [
+    137020015,
+    1700
+   ],
+   [
+    137020016,
+    1700
+   ],
+   [
+    137020017,
+    1700
+   ]
+  ]
+ },
+ "458": {
+  "q_id": 458,
+  "const_name": "RallyLotteryRewardMax",
+  "const_desc": "周年庆 周年福袋 实物次数控制，const_value_str_ex。哪些要发邮件1的，[itemCode1,itemCode2]",
+  "const_value_str": [
+   [
+    101,
+    7
+   ],
+   [
+    111,
+    15
+   ],
+   [
+    121,
+    22
+   ],
+   [
+    131,
+    35
+   ],
+   [
+    141,
+    1
+   ],
+   [
+    151,
+    25
+   ],
+   [
+    161,
+    30
+   ],
+   [
+    171,
+    35
+   ],
+   [
+    181,
+    40
+   ],
+   [
+    191,
+    90
+   ],
+   [
+    201,
+    7
+   ],
+   [
+    211,
+    15
+   ],
+   [
+    221,
+    22
+   ],
+   [
+    231,
+    35
+   ],
+   [
+    241,
+    1
+   ],
+   [
+    251,
+    25
+   ],
+   [
+    261,
+    30
+   ],
+   [
+    271,
+    35
+   ],
+   [
+    281,
+    40
+   ],
+   [
+    291,
+    90
+   ],
+   [
+    301,
+    6
+   ],
+   [
+    311,
+    12
+   ],
+   [
+    321,
+    16
+   ],
+   [
+    331,
+    30
+   ],
+   [
+    341,
+    1
+   ],
+   [
+    351,
+    20
+   ],
+   [
+    361,
+    24
+   ],
+   [
+    371,
+    28
+   ],
+   [
+    381,
+    34
+   ],
+   [
+    391,
+    70
+   ],
+   [
+    401,
+    5
+   ],
+   [
+    411,
+    6
+   ],
+   [
+    421,
+    8
+   ],
+   [
+    431,
+    15
+   ],
+   [
+    441,
+    1
+   ],
+   [
+    451,
+    10
+   ],
+   [
+    461,
+    11
+   ],
+   [
+    471,
+    14
+   ],
+   [
+    481,
+    18
+   ],
+   [
+    491,
+    35
+   ],
+   [
+    501,
+    6
+   ],
+   [
+    511,
+    12
+   ],
+   [
+    521,
+    16
+   ],
+   [
+    531,
+    30
+   ],
+   [
+    541,
+    1
+   ],
+   [
+    551,
+    20
+   ],
+   [
+    561,
+    24
+   ],
+   [
+    571,
+    28
+   ],
+   [
+    581,
+    34
+   ],
+   [
+    591,
+    70
+   ],
+   [
+    601,
+    1
+   ],
+   [
+    611,
+    2
+   ],
+   [
+    621,
+    1
+   ],
+   [
+    631,
+    2
+   ],
+   [
+    641,
+    1
+   ],
+   [
+    651,
+    1
+   ],
+   [
+    661,
+    1
+   ],
+   [
+    671,
+    2
+   ],
+   [
+    681,
+    1
+   ],
+   [
+    691,
+    2
+   ],
+   [
+    701,
+    4
+   ],
+   [
+    702,
+    8
+   ],
+   [
+    703,
+    15
+   ],
+   [
+    704,
+    15
+   ],
+   [
+    705,
+    1
+   ],
+   [
+    706,
+    6
+   ],
+   [
+    707,
+    3
+   ],
+   [
+    708,
+    26
+   ],
+   [
+    709,
+    32
+   ],
+   [
+    710,
+    35
+   ],
+   [
+    711,
+    35
+   ],
+   [
+    721,
+    4
+   ],
+   [
+    722,
+    8
+   ],
+   [
+    723,
+    15
+   ],
+   [
+    724,
+    15
+   ],
+   [
+    725,
+    1
+   ],
+   [
+    726,
+    6
+   ],
+   [
+    727,
+    3
+   ],
+   [
+    728,
+    26
+   ],
+   [
+    729,
+    32
+   ],
+   [
+    730,
+    35
+   ],
+   [
+    731,
+    35
+   ],
+   [
+    741,
+    4
+   ],
+   [
+    742,
+    8
+   ],
+   [
+    743,
+    15
+   ],
+   [
+    744,
+    15
+   ],
+   [
+    745,
+    1
+   ],
+   [
+    746,
+    6
+   ],
+   [
+    747,
+    3
+   ],
+   [
+    748,
+    26
+   ],
+   [
+    749,
+    32
+   ],
+   [
+    750,
+    35
+   ],
+   [
+    751,
+    35
+   ],
+   [
+    761,
+    2
+   ],
+   [
+    762,
+    4
+   ],
+   [
+    763,
+    8
+   ],
+   [
+    764,
+    8
+   ],
+   [
+    765,
+    1
+   ],
+   [
+    766,
+    4
+   ],
+   [
+    767,
+    3
+   ],
+   [
+    768,
+    13
+   ],
+   [
+    769,
+    16
+   ],
+   [
+    770,
+    17
+   ],
+   [
+    771,
+    17
+   ],
+   [
+    781,
+    4
+   ],
+   [
+    782,
+    8
+   ],
+   [
+    783,
+    15
+   ],
+   [
+    784,
+    15
+   ],
+   [
+    785,
+    1
+   ],
+   [
+    786,
+    6
+   ],
+   [
+    787,
+    3
+   ],
+   [
+    788,
+    26
+   ],
+   [
+    789,
+    32
+   ],
+   [
+    790,
+    35
+   ],
+   [
+    791,
+    35
+   ]
+  ],
+  "const_value_str_ex": [
+   20840047,
+   20840048,
+   20840049
+  ]
+ },
+ "459": {
+  "q_id": 459,
+  "const_name": "VIP_Rose_Ex",
+  "const_desc": "贵族补发玫瑰@20260723版本处理；格式为[贵族等级，补发code=23070002的数量，补发code=23070003的数量] （可为空",
+  "const_value_str": [
+   [
+    8,
+    1,
+    0
+   ],
+   [
+    9,
+    2,
+    0
+   ],
+   [
+    10,
+    4,
+    0
+   ],
+   [
+    11,
+    6,
+    0
+   ],
+   [
+    12,
+    9,
+    0
+   ],
+   [
+    13,
+    13,
+    0
+   ],
+   [
+    14,
+    17,
+    0
+   ],
+   [
+    15,
+    17,
+    1
+   ],
+   [
+    16,
+    17,
+    2
+   ],
+   [
+    17,
+    17,
+    3
+   ]
+  ]
+ },
+ "460": {
+  "q_id": 460,
+  "const_name": "DaHuaBossName",
+  "const_desc": "str: 北",
+  "const_value_str": [
+   [
+    "北",
+    "白骨精"
+   ],
+   [
+    "西",
+    "蜘蛛精"
+   ],
+   [
+    "南",
+    "铁扇公主"
+   ],
+   [
+    "东",
+    "牛魔王"
+   ]
+  ]
+ },
+ "461": {
+  "q_id": 461,
+  "const_name": "MarriedWishReward",
+  "const_desc": "str: 祝福奖励",
+  "const_value_str": [
+   [
+    20020002,
+    10000
+   ]
+  ]
+ },
+ "462": {
+  "q_id": 462,
+  "const_name": "RallyLotteryReward_message",
+  "const_desc": "周年庆 周年福袋抽中非实物触发广播传闻，const_value_str_ex。哪些要触发广播弹幕的，[itemCode1,itemCode2]",
+  "const_value_str_ex": [
+   20410002,
+   20790162,
+   20790137,
+   20770022,
+   20770025,
+   215800003,
+   21850041,
+   215800011,
+   22690001,
+   22690001
+  ]
+ },
+ "466": {
+  "q_id": 466,
+  "const_name": "HomelandGardenChaofeng",
+  "const_desc": "const_value_str:家园牧场玩法嘲讽快捷语录",
+  "const_value_str": [
+   "偷点东西吃不饱，一个骂名背到老！",
+   "龙生龙，凤生凤，老鼠的孩子会摸羊！",
+   "做偷肉摸羊之事，以后买方便面必没有调料包！",
+   "偷我牧场？有本事再来，我养只大鹅来咬你！",
+   "年纪轻轻有手有脚，做点什么不好，要来偷牧场？",
+   "刷图爆装脸黑的不行，所以偷产物找存在感吗？",
+   "战场打架唯唯诺诺，偷我牧场倒是重拳出击，可笑！",
+   "祖上若有风骨，怎会沦落到偷薅牧场，可悲！"
+  ]
+ },
+ "467": {
+  "q_id": 467,
+  "const_name": "LiveServerSiegeReward",
+  "const_desc": "怪物攻城活动页奖励展示",
+  "const_value_str": [
+   [
+    21010005,
+    1,
+    0
+   ],
+   [
+    21010002,
+    3,
+    0
+   ],
+   [
+    21010001,
+    5,
+    0
+   ],
+   [
+    20620007,
+    3,
+    0
+   ],
+   [
+    20620006,
+    5,
+    0
+   ],
+   [
+    20620005,
+    10,
+    0
+   ],
+   [
+    20620002,
+    15,
+    0
+   ],
+   [
+    20620001,
+    10,
+    0
+   ],
+   [
+    20010011,
+    12,
+    0
+   ],
+   [
+    20010012,
+    2,
+    0
+   ]
+  ]
+ },
+ "468": {
+  "q_id": 468,
+  "const_name": "HomelandVipQipao",
+  "const_desc": "牧场界面大鹅气泡配置",
+  "const_value_str": [
+   "俺可以给牧场额外解锁2个兽栏哦~",
+   "俺每天都会出门溜达溜达，给主人带回惊喜奖励",
+   "俺会从小偷手里抢回被偷走的产物"
+  ]
+ },
+ "469": {
+  "q_id": 469,
+  "const_name": "PageGameSuperVipReward",
+  "const_desc": "页游-超级VIP弹窗奖励展示",
+  "const_value_str": [
+   [
+    20120413,
+    1,
+    0
+   ],
+   [
+    21010022,
+    1,
+    0
+   ],
+   [
+    21100001,
+    300,
+    0
+   ],
+   [
+    20990001,
+    300,
+    0
+   ]
+  ]
+ },
+ "470": {
+  "q_id": 470,
+  "const_name": "PageGameMiniClientDownloadReward",
+  "const_desc": "页游-微端下载",
+  "const_value_str": [
+   [
+    21100001,
+    50,
+    0
+   ],
+   [
+    21010014,
+    1,
+    0
+   ],
+   [
+    20990001,
+    50,
+    0
+   ],
+   [
+    20010001,
+    500000,
+    0
+   ]
+  ]
+ },
+ "471": {
+  "q_id": 471,
+  "const_name": "PageGameBindGift",
+  "const_desc": "页游-绑定有礼",
+  "const_value_str": [
+   [
+    20020002,
+    288888,
+    0
+   ],
+   [
+    21100001,
+    50,
+    0
+   ],
+   [
+    20990001,
+    50,
+    0
+   ],
+   [
+    20020004,
+    500000,
+    0
+   ]
+  ]
+ },
+ "472": {
+  "q_id": 472,
+  "const_name": "HardcorePositiveReviewReward",
+  "const_desc": "硬核-好评引导",
+  "const_value_str": [
+   [
+    20120423,
+    1,
+    0
+   ],
+   [
+    21010019,
+    1,
+    0
+   ],
+   [
+    20020002,
+    388888,
+    0
+   ],
+   [
+    20990001,
+    100,
+    0
+   ],
+   [
+    21100001,
+    100,
+    0
+   ]
+  ]
+ },
+ "473": {
+  "q_id": 473,
+  "const_name": "KoreanStoreReviewsReward",
+  "const_desc": "韩文-商店评论引导",
+  "const_value_str": [
+   [
+    20020002,
+    68888,
+    0
+   ],
+   [
+    20020004,
+    88888,
+    0
+   ],
+   [
+    20990001,
+    18,
+    0
+   ]
+  ]
+ },
+ "474": {
+  "q_id": 474,
+  "const_name": "ActivityLimitFashion",
+  "const_value": 51340,
+  "const_value_ex": 10001,
+  "const_desc": "value:限时时装code； value_ex:直购ID； value_str:直购礼包；const_value_str_ex:正式时装code",
+  "const_value_str_ex": "51300",
+  "const_value_str": [
+   [
+    21970130,
+    1,
+    0
+   ],
+   [
+    21090001,
+    688,
+    0
+   ],
+   [
+    20640001,
+    688,
+    0
+   ],
+   [
+    21010033,
+    1,
+    0
+   ]
+  ]
+ },
+ "475": {
+  "q_id": 475,
+  "const_name": "HomeShareContent",
+  "const_desc": "value_str:消息内容",
+  "const_value_str": [
+   "我完善了家园的全部陈设，细节用心十足，大伙看完别忘了给我家园点个赞！",
+   "我打怪运气一般，布置家园倒是拿手，不懂家具搭配的就速来我家观摩观摩！",
+   "不知道家园怎么搭配家具？不妨来我家园看看，找找搭配思路！",
+   "我忙活半天收拾家园，整体氛围拉满，欢迎兄弟们上门打卡！",
+   "我捣鼓完自家家园，装潢相当到位，大伙看完记得吹两句！"
+  ]
+ },
+ "476": {
+  "q_id": 476,
+  "const_name": "SurveyReward",
+  "const_desc": "问卷调查， value_str：奖励展示",
+  "const_value_str": [
+   [
+    20020002,
+    388888,
+    0
+   ],
+   [
+    20020004,
+    3888000,
+    0
+   ]
+  ]
+ },
+ "477": {
+  "q_id": 477,
+  "const_name": "OpeningGamePlayReward",
+  "const_desc": "19大陆开门玩法通关奖励",
+  "const_value_str": [
+   [
+    20120451,
+    1,
+    0
+   ],
+   [
+    23160001,
+    10,
+    0
+   ],
+   [
+    21010055,
+    1,
+    0
+   ],
+   [
+    20020002,
+    10000000,
+    0
+   ]
+  ]
+ },
+ "478": {
+  "q_id": 478,
+  "const_name": "PageGameMiniClientDownloadReward_ex",
+  "const_desc": "页游-微端下载",
+  "const_value_str": [
+   [
+    21120075,
+    1,
+    0
+   ],
+   [
+    20120342,
+    1,
+    0
+   ],
+   [
+    20620001,
+    388,
+    0
+   ],
+   [
+    21010020,
+    1,
+    0
+   ]
+  ]
+ },
+ "479": {
+  "q_id": 479,
+  "const_name": "WechatGiftReward",
+  "const_desc": "企微-微信礼包奖励展示，纯展示",
+  "const_value_str": [
+   [
+    20120087,
+    1,
+    0
+   ],
+   [
+    21010011,
+    1,
+    0
+   ],
+   [
+    20020004,
+    100,
+    0
+   ],
+   [
+    21100001,
+    100,
+    0
+   ]
+  ]
+ },
+ "480": {
+  "q_id": 480,
+  "const_name": "PageGameVerificationRewardGift",
+  "const_desc": "页游-认证礼包",
+  "const_value_str": [
+   [
+    20620009,
+    1,
+    0
+   ],
+   [
+    21100001,
+    30,
+    0
+   ],
+   [
+    20990001,
+    30,
+    0
+   ]
+  ]
+ },
+ "481": {
+  "q_id": 481,
+  "const_name": "PageGameWebgame9377LobbyGift",
+  "const_desc": "页游-9377大厅礼包",
+  "const_value_str": [
+   [
+    20620009,
+    1,
+    0
+   ],
+   [
+    21100001,
+    30,
+    0
+   ],
+   [
+    20990001,
+    30,
+    0
+   ]
+  ]
+ },
+ "482": {
+  "q_id": 482,
+  "const_name": "GodBoxSpecialItem",
+  "const_value": 21780036,
+  "const_value_ex": 2000,
+  "const_desc": "value:盲盒code valueEx:概率 value_str:盲盒总数量 value_str_ex:特殊物品",
+  "const_value_str": "500",
+  "const_value_str_ex": [
+   [
+    23260001,
+    1
+   ]
+  ]
+ },
+ "483": {
+  "q_id": 483,
+  "const_name": "MiningCopyFreeJoin",
+  "const_value": 600,
+  "const_desc": "const_value:匠神矿场免费入口开放时长，单位秒"
+ },
+ "484": {
+  "q_id": 484,
+  "const_name": "MiningCopyOpen",
+  "const_value": 79200,
+  "const_value_ex": 21600,
+  "const_desc": "const_value:匠神矿场入场起止时间，const_value_ex:结束时间，每日零点起秒数"
+ },
+ "485": {
+  "q_id": 485,
+  "const_name": "MiningCopyEnd",
+  "const_value": 28800,
+  "const_desc": "onst_value:匠神矿场卷轴场次统一踢出时间，每日零点起秒数"
+ },
+ "486": {
+  "q_id": 486,
+  "const_name": "MiningCopyDoubleMaxTime",
+  "const_value": 43200,
+  "const_desc": "onst_value:匠神矿场累计双倍时长上限，单位秒"
+ },
+ "487": {
+  "q_id": 487,
+  "const_name": "HundredDropRateDragon",
+  "const_value": 1028010005,
+  "const_desc": "value:中央boss刷新ID value_str:四周boss刷新ID value_str_ex:阻挡坐标",
+  "const_value_str": [
+   1028010001,
+   1028010002,
+   1028010003,
+   1028010004
+  ],
+  "const_value_str_ex": [
+   [
+    24,
+    21
+   ],
+   [
+    24,
+    22
+   ],
+   [
+    25,
+    22
+   ],
+   [
+    25,
+    23
+   ],
+   [
+    25,
+    29
+   ],
+   [
+    25,
+    30
+   ],
+   [
+    24,
+    30
+   ],
+   [
+    24,
+    31
+   ],
+   [
+    23,
+    31
+   ],
+   [
+    15,
+    31
+   ],
+   [
+    16,
+    30
+   ],
+   [
+    14,
+    30
+   ],
+   [
+    14,
+    29
+   ],
+   [
+    13,
+    29
+   ],
+   [
+    13,
+    22
+   ],
+   [
+    14,
+    21
+   ],
+   [
+    15,
+    20
+   ],
+   [
+    13,
+    21
+   ],
+   [
+    14,
+    20
+   ],
+   [
+    15,
+    29
+   ],
+   [
+    15,
+    30
+   ]
+  ]
+ },
+ "488": {
+  "q_id": 488,
+  "const_name": "iceSealArtifactChange",
+  "const_desc": "value_str:冰封神器血量对应模型[血量万分比,模型id]",
+  "const_value_str": [
+   [
+    10000,
+    1039867
+   ],
+   [
+    5000,
+    1039867,
+    1039868
+   ],
+   [
+    500,
+    1039869,
+    1039870
+   ],
+   [
+    0,
+    1039871
+   ]
+  ]
+ },
+ "489": {
+  "q_id": 489,
+  "const_name": "MiningCopyModel",
+  "const_value": 50000,
+  "const_desc": "const_value:匠神矿场特权矿车模型ID，0表示不显示"
+ },
+ "490": {
+  "q_id": 490,
+  "const_name": "Tiangong_Lottery_cost",
+  "const_desc": "const_value_str[[code,消耗次数,类型]…]",
+  "const_value_str": [
+   [
+    23280001,
+    1,
+    1
+   ],
+   [
+    23280002,
+    10,
+    2
+   ],
+   [
+    23280003,
+    20,
+    3
+   ]
+  ]
+ },
+ "492": {
+  "q_id": 492,
+  "const_name": "Pet_incubation_acceleration",
+  "const_value": 23350001,
+  "const_desc": "const_value：加速使用的道具code"
+ },
+ "493": {
+  "q_id": 493,
+  "const_name": "PetFirstEgg",
+  "const_desc": "CONST_VALUE_STR=首个宠物蛋奖励",
+  "const_value_str": [
+   [
+    23340001,
+    1,
+    1
+   ]
+  ]
+ },
+ "494": {
+  "q_id": 494,
+  "const_name": "DominantBoss",
+  "const_desc": "value_str:刷新时间秒数",
+  "const_value_str": [
+   45000
+  ]
+ },
+ "495": {
+  "q_id": 495,
+  "const_name": "PetAlert",
+  "const_desc": "value_str:推送数组",
+  "const_value_str": [
+   {
+    "Delay": 50,
+    "Chapter": 3,
+    "SubChapter": 3001,
+    "Map": [
+     110050
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 3,
+    "SubChapter": 3004,
+    "Map": [
+     120040
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 4,
+    "SubChapter": 4001,
+    "Map": [
+     110070
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 4,
+    "SubChapter": 4003,
+    "Map": [
+     120050
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 5,
+    "SubChapter": 5001,
+    "Map": [
+     110090
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 5,
+    "SubChapter": 5003,
+    "Map": [
+     120070
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 6,
+    "SubChapter": 6001,
+    "Map": [
+     110110
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 6,
+    "SubChapter": 6002,
+    "Map": [
+     110120
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 7,
+    "SubChapter": 7001,
+    "Map": [
+     110130
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 7,
+    "SubChapter": 7003,
+    "Map": [
+     120110
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 8,
+    "SubChapter": 8001,
+    "Map": [
+     110150
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 8,
+    "SubChapter": 8002,
+    "Map": [
+     110160
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 9,
+    "SubChapter": 9001,
+    "Map": [
+     110170
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 9,
+    "SubChapter": 9002,
+    "Map": [
+     110180
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 10,
+    "SubChapter": 10001,
+    "Map": [
+     110190
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 10,
+    "SubChapter": 10002,
+    "Map": [
+     110200
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 11,
+    "SubChapter": 11001,
+    "Map": [
+     110210
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 11,
+    "SubChapter": 11002,
+    "Map": [
+     120190
+    ]
+   },
+   {
+    "Delay": 50,
+    "Chapter": 11,
+    "SubChapter": 11003,
+    "Map": [
+     120200
+    ]
+   }
+  ]
+ },
+ "496": {
+  "q_id": 496,
+  "const_name": "AuctionSell",
+  "const_value": 10,
+  "const_desc": "value:最小价格  str:特殊道具的最小价格",
+  "const_value_str": [
+   [
+    215800003,
+    100
+   ],
+   [
+    215900003,
+    20
+   ],
+   [
+    217300002,
+    20
+   ]
+  ]
+ }
+}

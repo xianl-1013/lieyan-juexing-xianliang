@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_guardian_id":1,"q_name":"盟重铁虎","q_name_res":"hw_name_mcth","q_show_pos":[-205,-147,1]},
+"2":{"q_id":2,"q_guardian_id":2,"q_name":"沙城猎鹰","q_name_res":"hw_name_scly","q_tag_res":"hw_text_2000","q_show_pos":[-205,-147,1]},
+"3":{"q_id":3,"q_guardian_id":3,"q_name":"圣音使者","q_name_res":"hw_name_sysz","q_tag_res":"hw_text_3000","q_show_pos":[-205,-147,1]},
+"____filedDesc":{"q_id":"配置唯一id","q_guardian_id":"护卫的类型ID","q_name":"护卫名称","q_name_res":"名称美术资源","q_tag_res":"标语美术资源","q_show_pos":"模型挂点"},
+"____excelName":{"q_name":"H-护卫系统.xlsx"}
+}

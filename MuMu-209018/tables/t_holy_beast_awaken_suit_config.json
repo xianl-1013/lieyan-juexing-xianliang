@@ -1,0 +1,19 @@
+{
+"1005":{"q_id":1005,"q_system_sub_type":1,"q_need_level":5,"q_need_level_desc":"陆吾觉醒5级 蟠龙觉醒5级<br/>霸下觉醒5级 金乌觉醒5级","q_attr":[[49,1000000000],[42,5000]]},
+"1010":{"q_id":1010,"q_system_sub_type":1,"q_need_level":10,"q_need_level_desc":"陆吾觉醒10级  蟠龙觉醒10级<br/>霸下觉醒10级 金乌觉醒10级","q_attr":[[49,5000000000],[42,10000]]},
+"1015":{"q_id":1015,"q_system_sub_type":1,"q_need_level":15,"q_need_level_desc":"陆吾觉醒15级 蟠龙觉醒15级<br/>霸下觉醒15级 金乌觉醒15级","q_attr":[[49,12000000000],[42,15000]]},
+"1020":{"q_id":1020,"q_system_sub_type":1,"q_need_level":20,"q_need_level_desc":"陆吾觉醒20级  蟠龙觉醒20级<br/>霸下觉醒20级 金乌觉醒20级","q_attr":[[49,30000000000],[42,20000]]},
+"1025":{"q_id":1025,"q_system_sub_type":1,"q_need_level":25,"q_need_level_desc":"陆吾觉醒25级 蟠龙觉醒25级<br/>霸下觉醒25级 金乌觉醒25级","q_attr":[[49,75000000000],[42,30000]]},
+"2005":{"q_id":2005,"q_system_sub_type":2,"q_need_level":5,"q_need_level_desc":"穷奇觉醒5级 苍龙觉醒5级<br/>旋龟觉醒5级 凤凰觉醒5级","q_attr":[[51,5000000],[53,5000000],[55,5000000],[67,5000]]},
+"2010":{"q_id":2010,"q_system_sub_type":2,"q_need_level":10,"q_need_level_desc":"穷奇觉醒10级 苍龙觉醒10级<br/>旋龟觉醒10级 凤凰觉醒10级","q_attr":[[51,25000000],[53,25000000],[55,25000000],[67,10000]]},
+"2015":{"q_id":2015,"q_system_sub_type":2,"q_need_level":15,"q_need_level_desc":"穷奇觉醒15级 苍龙觉醒15级<br/>旋龟觉醒15级 凤凰觉醒15级","q_attr":[[51,75000000],[53,75000000],[55,75000000],[67,15000]]},
+"2020":{"q_id":2020,"q_system_sub_type":2,"q_need_level":20,"q_need_level_desc":"穷奇觉醒20级 苍龙觉醒20级<br/>旋龟觉醒20级 凤凰觉醒20级","q_attr":[[51,200000000],[53,200000000],[55,200000000],[67,20000]]},
+"2025":{"q_id":2025,"q_system_sub_type":2,"q_need_level":25,"q_need_level_desc":"穷奇觉醒25级 苍龙觉醒25级<br/>旋龟觉醒25级 凤凰觉醒25级","q_attr":[[51,500000000],[53,500000000],[55,500000000],[67,30000]]},
+"3005":{"q_id":3005,"q_system_sub_type":3,"q_need_level":5,"q_need_level_desc":"白虎觉醒5级 青龙觉醒5级<br/>玄武觉醒5级 朱雀觉醒5级","q_attr":[[24,500],[25,500]]},
+"3010":{"q_id":3010,"q_system_sub_type":3,"q_need_level":10,"q_need_level_desc":"白虎觉醒10级 青龙觉醒10级<br/>玄武觉醒10级 朱雀觉醒10级","q_attr":[[24,1000],[25,1000]]},
+"3015":{"q_id":3015,"q_system_sub_type":3,"q_need_level":15,"q_need_level_desc":"白虎觉醒15级 青龙觉醒15级<br/>玄武觉醒15级 朱雀觉醒15级","q_attr":[[24,1500],[25,1500]]},
+"3020":{"q_id":3020,"q_system_sub_type":3,"q_need_level":20,"q_need_level_desc":"白虎觉醒20级 青龙觉醒20级<br/>玄武觉醒20级 朱雀觉醒20级","q_attr":[[24,2000],[25,2000]]},
+"3025":{"q_id":3025,"q_system_sub_type":3,"q_need_level":25,"q_need_level_desc":"白虎觉醒25级 青龙觉醒25级<br/>玄武觉醒25级 朱雀觉醒25级","q_attr":[[24,3000],[25,3000]]},
+"____filedDesc":{"q_id":"ID","q_system_sub_type":"觉醒小类","q_need_level":"需要最小等级","q_need_level_desc":"等级条件描述","q_attr":"属性"},
+"____excelName":{"q_name":"S-圣兽觉醒.xlsx"}
+}

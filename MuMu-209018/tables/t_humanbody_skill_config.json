@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"q_skill_sign":1,"q_level":1,"q_cost":[[21540001,1]],"q_skill_code":211010010},
+"2":{"q_id":2,"q_skill_sign":2,"q_level":1,"q_cost":[[21540002,1]],"q_skill_code":211020010},
+"3":{"q_id":3,"q_skill_sign":3,"q_level":1,"q_cost":[[21540003,1]],"q_skill_code":211030010},
+"4":{"q_id":4,"q_skill_sign":4,"q_level":1,"q_cost":[[21540004,1]],"q_skill_code":211040010},
+"5":{"q_id":5,"q_skill_sign":5,"q_level":1,"q_cost":[[21540005,1]],"q_skill_code":211050010},
+"____filedDesc":{"q_id":"ID（无用）","q_skill_sign":"技能标识","q_level":"等级","q_cost":"升级消耗(0升1读1）","q_skill_code":"对应生效的技能code"},
+"____excelName":{"q_name":"肉身成圣.xlsx"}
+}

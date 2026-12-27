@@ -1,0 +1,9 @@
+{
+"2":{"q_id":2,"q_server_count":999,"q_reward_index":1,"q_need_level":6,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930002,10],[21940001,10],[20020035,500],[20790116,1],[21010014,1]],"q_name":"不屈白银"},
+"3":{"q_id":3,"q_server_count":999,"q_reward_index":2,"q_need_level":11,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930002,20],[21940001,10],[20020035,1000],[20790116,1],[21010014,1]],"q_name":"荣耀黄金"},
+"4":{"q_id":4,"q_server_count":999,"q_reward_index":3,"q_need_level":16,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930002,30],[21940001,15],[20020035,1500],[20790116,2],[21010020,1]],"q_name":"华贵铂金"},
+"5":{"q_id":5,"q_server_count":999,"q_reward_index":4,"q_need_level":21,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[21930002,40],[21940001,15],[20020035,2000],[20790116,2],[21010022,1]],"q_name":"永恒钻石"},
+"6":{"q_id":6,"q_server_count":999,"q_reward_index":5,"q_need_level":26,"q_min_round":1,"q_max_round":9999,"q_join_num":0,"q_reward":[[20770085,1],[21940001,20],[20020035,3000],[20790116,3],[21010023,1]],"q_name":"最强王者"},
+"____filedDesc":{"q_id":"id","q_server_count":"区服排名数（最大）","q_reward_index":"奖励标识","q_need_level":"领奖条件(段位等级）","q_min_round":"最小轮次","q_max_round":"最大轮次","q_join_num":"需要参与场次","q_reward":"奖励","q_name":"段位名字","q_level_icon":"段位图标"},
+"____excelName":{"q_name":"K-跨服3V3t_biwu_arena_3v3_base.xlsx"}
+}

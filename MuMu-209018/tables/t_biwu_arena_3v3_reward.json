@@ -1,0 +1,6 @@
+{
+"1":{"q_id":1,"q_server_count":999,"q_type":1,"q_min_round":1,"q_max_round":9999,"q_reward":[[21930003,2],[20020035,200],[20020002,100000],[21010005,2]]},
+"2":{"q_id":2,"q_server_count":999,"q_type":2,"q_min_round":1,"q_max_round":9999,"q_reward":[[21930003,2],[20020035,160],[20020002,80000],[21010005,2]]},
+"____filedDesc":{"q_id":"id","q_server_count":"区服排名数（最大）","q_type":"类型(1战斗胜利 2战斗失败)","q_min_round":"最小赛季","q_max_round":"最大赛季","q_reward":"奖励"},
+"____excelName":{"q_name":"K-跨服3V3t_biwu_arena_3v3_base.xlsx"}
+}

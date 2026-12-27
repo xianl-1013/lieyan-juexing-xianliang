@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_name":"等级榜","q_type":11,"q_title":[[1,1005420],[10,1005490]],"q_bianqiang":[[0,2,135],[0,2,185],[1,3,186],[4,9999,233]],"q_viewname":"RankLevelPanel","q_condition":150},
+"2":{"q_id":2,"q_name":"战神榜","q_type":1,"q_title":[[1,1005450]],"q_bianqiang":[[0,2,135],[0,2,185],[1,3,186],[4,9999,233]],"q_viewname":"RankZhanShenPanel","q_condition":100000},
+"3":{"q_id":3,"q_name":"法神榜","q_type":2,"q_title":[[1,1005430]],"q_bianqiang":[[0,2,135],[0,2,185],[1,3,186],[4,9999,233]],"q_viewname":"RankFaShenPanel","q_condition":100000},
+"4":{"q_id":4,"q_name":"道神榜","q_type":3,"q_title":[[1,1005440]],"q_bianqiang":[[0,2,135],[0,2,185],[1,3,186],[4,9999,233]],"q_viewname":"RankDaoShenPanel","q_condition":100000},
+"____filedDesc":{"q_id":"ID，不能随意改","q_name":"榜单名","q_type":"榜单类型","q_title":"名号","q_bianqiang":"变强推荐","q_viewname":"系统开启id","q_condition":"上榜条件"},
+"____excelName":{"q_name":"PH-排行榜-t_rank.xlsx"}
+}

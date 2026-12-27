@@ -1,0 +1,12 @@
+{
+"1001":{"q_code":1001,"q_type":1,"q_name":"野外矿洞","q_icon":"yj_icon_jzw_01","q_desc":"玛法大陆上随处可见的小型矿洞，被开采到一半便荒废了，无人知晓其荒废的前因。低风险可随意探索，<color=#77dc60>无需他人协助</color>。","q_name_res":"yjzl_dtm_text_yewaikd","q_map_res":20001,"q_cg":["wakuangyewai","wakuangyewai"]},
+"2001":{"q_code":2001,"q_type":2,"q_name":"蜈蚣洞","q_icon":"yj_icon_wgd_02","q_desc":"奉为邪神的千年蜈蚣“触龙神”被击败后，其残存血肉腐蚀大地形成的洞窟，大量玉髓材料掩埋其中，<color=#77dc60>危险异常，最好多人协助</color>。","q_name_res":"yjzl_dtm_text_wugongdong","q_map_res":20003,"q_cg":["wakuangwugon","wakuangwugon"]},
+"2002":{"q_code":2002,"q_type":2,"q_name":"火龙洞","q_icon":"yj_icon_jzw_04","q_desc":"悲壮的古代龙族战场，洞穴深处，还封印着当年入侵的魔族火焰领主的残魂和大量玉髓材料，<color=#77dc60>凶险异常，最好多人协助</color>。","q_name_res":"yjzl_dtm_text_huolongdk","q_map_res":20004,"q_cg":["wukuanghuolong","wukuanghuolong"]},
+"2003":{"q_code":2003,"q_type":2,"q_name":"骷髅洞","q_icon":"yj_icon_kld_05","q_desc":"昔日兽人族入侵比奇时开凿的据点，地面上生长着的诡异结晶，布满了闪烁着幽光的玉髓材料，<color=#77dc60>此地阴森诡谲，最好多人协助</color>。","q_name_res":"yjzl_dtm_text_kuloudong","q_map_res":20006,"q_cg":["wakuangkulou","wakuangkulou"]},
+"2004":{"q_code":2004,"q_type":2,"q_name":"蜈蚣洞","q_icon":"yj_icon_wgd_02","q_desc":"奉为邪神的千年蜈蚣“触龙神”被击败后，其残存血肉腐蚀大地形成的洞窟，大量玉髓材料掩埋其中，<color=#77dc60>危险异常，最好多人协助</color>。","q_name_res":"yjzl_dtm_text_wugongdong","q_map_res":20003,"q_cg":["wakuangwugon","wakuangwugon"]},
+"2005":{"q_code":2005,"q_type":2,"q_name":"火龙洞","q_icon":"yj_icon_jzw_04","q_desc":"悲壮的古代龙族战场，洞穴深处，还封印着当年入侵的魔族火焰领主的残魂和大量玉髓材料，<color=#77dc60>凶险异常，最好多人协助</color>。","q_name_res":"yjzl_dtm_text_huolongdk","q_map_res":20004,"q_cg":["wukuanghuolong","wukuanghuolong"]},
+"2006":{"q_code":2006,"q_type":2,"q_name":"骷髅洞","q_icon":"yj_icon_kld_05","q_desc":"昔日兽人族入侵比奇时开凿的据点，地面上生长着的诡异结晶，布满了闪烁着幽光的玉髓材料，<color=#77dc60>此地阴森诡谲，最好多人协助</color>。","q_name_res":"yjzl_dtm_text_kuloudong","q_map_res":20006,"q_cg":["wakuangkulou","wakuangkulou"]},
+"3001":{"q_code":3001,"q_type":3,"q_name":"虚空遗迹","q_icon":"yj_icon_jzw_03","q_desc":"虚空能量开启的扭曲场所，穿越回玛法大陆诞生之时，方可获得最纯粹的玉髓材料，<br>▶占领期间<color=#77dc60>不可被抢夺</color><br>·占领或协助虚空遗迹需<color=#77dc60>消耗1次</color>奖励次数","q_name_res":"yjzl_dtm_text_xukongyj","q_map_res":20008,"q_cg":["wakuangxukong","wakuangxukong"]},
+"____filedDesc":{"q_code":"名称code","q_type":"资源点类型，1=低级；2=高级；3=特级","q_name":"名称","q_icon":"图标","q_desc":"描述","q_name_res":"名称美术字","q_map_res":"挂机表现的地图ID","q_cg":"展示用CG"},
+"____excelName":{"q_name":"WK-挖矿(洞天福地)-t_paleozoic_base.xlsx"}
+}

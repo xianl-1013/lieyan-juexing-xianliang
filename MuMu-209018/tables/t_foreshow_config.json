@@ -1,0 +1,10 @@
+{
+"1":{"q_id":1,"q_system_name":"魔血装备——完成传奇之路第1章第2节解锁","q_system_id_foreshow":154,"q_system_id_open":117,"q_open_reward":[[20010033,2,0],[20010026,1,0]],"q_client_str":["gnyg_bg_moxue","gnyg_text_moxue","zjm_icon_moxue","gnyg_text_bt_zuanshiboss"]},
+"2":{"q_id":2,"q_system_name":"3大BOSS开启","q_system_id_foreshow":155,"q_system_id_open":45,"q_open_reward":[[20010033,2,0],[20010026,1,0]],"q_client_str":["gnyg_bg_3dboss","gnyg_text_3dboss","zjm_icon_sdlz","gnyg_text_bt_sandaboss"]},
+"3":{"q_id":3,"q_system_name":"钻石BOSS开启","q_system_id_foreshow":156,"q_system_id_open":53,"q_open_reward":[[20010033,2,0],[20010026,1,0]],"q_client_str":["gnyg_bg_zsboss","gnyg_text_zsboss","zjm_icon_zhuanslz","gnyg_text_bt_zuanshiboss"]},
+"5":{"q_id":5,"q_system_name":"修罗BOSS开启","q_system_id_foreshow":158,"q_system_id_open":93,"q_open_reward":[[20010033,2,0],[20010026,1,0]],"q_client_str":["gnyg_bg_xlboss","gnyg_text_xlboss","zjm_icon_xiuluoboss","gnyg_text_bt_xiuluoboss"]},
+"4":{"q_id":4,"q_system_name":"练功房开启","q_system_id_foreshow":157,"q_system_id_open":111,"q_open_reward":[[20010033,2,0],[20010026,1,0]],"q_client_str":["gnyg_bg_lgf","gnyg_text_lgf","zjm_icon_liangongf","gnyg_text_bt_liangongfang"]},
+"6":{"q_id":6,"q_system_name":"转生BOSS开启","q_system_id_foreshow":159,"q_system_id_open":52,"q_open_reward":[[20010033,2,0],[20010026,1,0]],"q_client_str":["gnyg_bg_zhsboss","gnyg_text_zhsboss","zjm_icon_zslz","gnyg_text_bt_zhuanshengboss"]},
+"____filedDesc":{"q_id":"预告id","q_system_name":"策划备注","q_system_id_foreshow":"这个预告显示出来关联的系统开启ID","q_system_id_open":"这个预告对应的可以达到预告领取标准的系统ID","q_open_reward":"系统开启后可以领取的奖励","q_client_str":"用于给客户端用的各种字符串扩展字段"},
+"____excelName":{"q_name":"功能预告-t_foreshow_config.xlsx"}
+}

@@ -1,0 +1,6 @@
+{
+"1001":{"q_id":1001,"q_task_id":1070,"q_rate":100,"q_field_id":7},
+"1002":{"q_id":1002,"q_task_id":1080,"q_money":100000,"q_field_id":8},
+"____filedDesc":{"q_id":"id","q_task_id":"悬赏任务id","q_rate":"倍率条件","q_money":"价值条件","q_field_id":"解锁田地id(7/8)，药神悬赏只解锁7/8      狗子直购解锁9"},
+"____excelName":{"q_name":"H-家园农场.xlsx"}
+}

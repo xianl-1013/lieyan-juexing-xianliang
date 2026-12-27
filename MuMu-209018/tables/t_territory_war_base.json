@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_season_open_time":"2017/01/01 12:00:00","q_challenge_score":2000,"q_protect_add_rate":2000,"q_score_limit":10000,"q_minute_add_score":7,"q_vip_add_limit":10000,"q_treasure_reward":[[21010010,10],[20020002,500000],[20790024,1]],"q_vip_add_rate":2000,"q_add_score_param_1":0.5,"q_add_score_param_2":0.862,"q_add_score_param_3":1,"q_union_open":[[6,1]],"q_disappear_day":1,"q_preview_day":3,"q_server_num":9,"q_1v1_day":2,"q_world_lord_reward":[[21120087,1],[20120377,1]]},
+"____filedDesc":{"q_id":"id","q_season_open_time":"赛季第一天开启的时间（年月日不用改，后端只取时、分","q_challenge_score":"单次派兵数量","q_protect_add_rate":"守护期间积分加成（万分比）","q_score_limit":"自动回复兵力上限","q_minute_add_score":"每分钟回复的兵力数量","q_vip_add_limit":"特权增加的兵力回复上限","q_treasure_reward":"金矿奖励","q_vip_add_rate":"兵符特权完成任务兵力加成（万分比）","q_add_score_param_1":"士气加成公式参数1","q_add_score_param_2":"士气加成公式参数2","q_add_score_param_3":"士气加成公式参数3","q_union_open":"结盟开启[天数,数量]","q_disappear_day":"图标几天后消失（客户端消失图标）","q_preview_day":"提前预告天数（客户端显示图标）","q_server_num":"结盟所需最小区服数量","q_1v1_day":"最后X天王城1V1","q_world_lord_reward":"天下共主奖励"},
+"____excelName":{"q_name":"M-谋定天下.xlsx"}
+}

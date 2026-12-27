@@ -1,0 +1,16 @@
+{
+"1":{"q_id":1,"q_type":2,"q_exchange_max":1,"q_day":1,"q_item":[[21130001,1,0]],"q_price":[[21150003,10000]],"q_page":1,"q_line":1},
+"2":{"q_id":2,"q_type":2,"q_exchange_max":1,"q_day":1,"q_item":[[20120023,1,0]],"q_price":[[21150003,1000]],"q_page":1,"q_line":2},
+"3":{"q_id":3,"q_type":2,"q_exchange_max":1,"q_day":1,"q_item":[[20100021,1,0]],"q_price":[[21150003,2000]],"q_page":1,"q_line":1},
+"4":{"q_id":4,"q_type":2,"q_exchange_max":1,"q_day":1,"q_item":[[20250108,1,0]],"q_price":[[21150003,5000]],"q_page":1,"q_line":2},
+"5":{"q_id":5,"q_type":2,"q_exchange_max":1,"q_day":1,"q_item":[[20130004,1,0]],"q_price":[[21150003,6000]],"q_page":1,"q_line":1},
+"6":{"q_id":6,"q_type":1,"q_exchange_max":5,"q_day":7,"q_item":[[21300001,1,0]],"q_price":[[21150003,1500]],"q_page":1,"q_line":2},
+"7":{"q_id":7,"q_type":1,"q_exchange_max":99,"q_day":7,"q_item":[[21430006,1,0]],"q_price":[[21150003,400]],"q_page":1,"q_line":1},
+"8":{"q_id":8,"q_type":1,"q_exchange_max":99,"q_day":7,"q_item":[[21430003,1,0]],"q_price":[[21150003,800]],"q_page":1,"q_line":2},
+"9":{"q_id":9,"q_type":1,"q_exchange_max":99,"q_day":7,"q_item":[[21430004,1,0]],"q_price":[[21150003,1200]],"q_page":1,"q_line":1},
+"10":{"q_id":10,"q_type":1,"q_exchange_max":99,"q_day":7,"q_item":[[21430008,1,0]],"q_price":[[21150003,1600]],"q_page":1,"q_line":2},
+"11":{"q_id":11,"q_type":1,"q_exchange_max":99,"q_day":7,"q_item":[[21430005,1,0]],"q_price":[[21150003,2400]],"q_page":1,"q_line":1},
+"12":{"q_id":12,"q_type":1,"q_exchange_max":99,"q_day":7,"q_item":[[21430007,1,0]],"q_price":[[21150003,3200]],"q_page":1,"q_line":2},
+"____filedDesc":{"q_id":"序号","q_type":"兑换类型\n1=每日兑换；\n2=终身兑换；\n3=全服限兑","q_exchange_max":"兑换次数上限","q_day":"可见天数\n(大于等于该配置时才可见）","q_item":"道具","q_price":"兑换价格","q_page":"所属分页\n1=极品兑换；\n2=修真兑换","q_line":"排列\n1=左列\n2=右列"},
+"____excelName":{"q_name":"寻龙摸金.xlsx"}
+}

@@ -1,0 +1,14 @@
+{
+"1":{"q_id":1,"q_unit":1,"q_discount":400,"q_weight":300,"q_refresh_min":3,"q_refresh_max":6},
+"2":{"q_id":2,"q_unit":1,"q_discount":450,"q_weight":500,"q_refresh_min":2,"q_refresh_max":4},
+"3":{"q_id":3,"q_unit":1,"q_discount":500,"q_weight":700,"q_refresh_min":1,"q_refresh_max":3},
+"4":{"q_id":4,"q_unit":1,"q_discount":550,"q_weight":900},
+"5":{"q_id":5,"q_unit":1,"q_discount":600,"q_weight":1200},
+"6":{"q_id":6,"q_unit":1,"q_discount":650,"q_weight":1200},
+"7":{"q_id":7,"q_unit":1,"q_discount":700,"q_weight":1200},
+"8":{"q_id":8,"q_unit":1,"q_discount":750,"q_weight":1200},
+"9":{"q_id":9,"q_unit":1,"q_discount":800,"q_weight":1200},
+"10":{"q_id":10,"q_unit":9,"q_discount":200,"q_weight":1200,"q_refresh_min":2},
+"____filedDesc":{"q_id":"折扣库ID","q_unit":"使用货币类型","q_discount":"折扣值","q_weight":"出现权重","q_refresh_min":"最小开始出现的刷新次数","q_refresh_max":"必定出的刷新次数"},
+"____excelName":{"q_name":"SC神秘商城表.xlsx"}
+}

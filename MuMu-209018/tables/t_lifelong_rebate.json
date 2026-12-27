@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_type":1,"q_gift_id":10001,"q_reward_buy":[[21010025,1,0]],"q_reissue_reward_day":[[21010020,1,0]],"q_reward_every_day":[[21010020,1,0],[21030023,1,0]]},
+"2":{"q_id":2,"q_type":2,"q_gift_id":10002,"q_reward_buy":[[21010032,1,0]],"q_reissue_reward_day":[[21010022,1,0]],"q_reward_every_day":[[21010022,1,0],[21030023,1,0]]},
+"3":{"q_id":3,"q_type":3,"q_gift_id":20001,"q_reward_buy":[[21120022,1,0],[21050003,100,0],[20020003,5000000,0]],"q_reward_buy_ex":[[21120022,1,0],[21050003,100,0],[21910002,1,0]]},
+"____filedDesc":{"q_id":"序号","q_type":"类型(1:68元超值理财 ,2:168元至尊理财,3:一键购买)","q_gift_id":"礼包ID","q_reward_buy":"购买奖励","q_reissue_reward_day":"未开通每日奖励","q_reward_every_day":"每日奖励","q_reward_buy_ex":"小程序购买奖励"},
+"____excelName":{"q_name":"终身返利-t_lifelong_rebate.xlsx"}
+}

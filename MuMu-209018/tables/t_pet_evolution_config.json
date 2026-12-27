@@ -1,0 +1,10 @@
+{
+"1":{"q_id":1,"q_evolution_sign":1,"q_phases":0,"q_name_img":"zl_hq_xxkl","q_phases_type":1,"q_finnal_pet_code":1001,"q_evolution_icon":"zljm_jh_icon_text_05","q_model_pos":[-53,-18.7,1]},
+"2":{"q_id":2,"q_evolution_sign":1,"q_phases":1,"q_cost":[[23430001,1]],"q_name_img":"zl_hq_bgjw","q_phases_type":1,"q_pre_pet_code":1001,"q_finnal_pet_code":2005,"q_evolution_icon":"zljm_jh_icon_text_03","q_model_pos":[-50,-26,1.1]},
+"3":{"q_id":3,"q_evolution_sign":1,"q_phases":2,"q_cost":[[23430001,2]],"q_name_img":"zl_hq_lhfw","q_phases_type":1,"q_pre_pet_code":2005,"q_finnal_pet_code":3009,"q_lock_desc":"需先进化为：白骨剑卫","q_evolution_icon":"zljm_jh_icon_text_01","q_model_pos":[-46.1,-21,0.9]},
+"4":{"q_id":4,"q_evolution_sign":1,"q_phases":3,"q_cost":[[23430001,3]],"q_name_img":"zl_hq_ayqs","q_phases_type":1,"q_pre_pet_code":3009,"q_finnal_pet_code":4005,"q_lock_desc":"需先进化为：裂魂斧王","q_evolution_icon":"zljm_jh_icon_text_04","q_model_pos":[-41.4,-22.3,0.7]},
+"5":{"q_id":5,"q_evolution_sign":1,"q_phases":4,"q_cost":[[23430001,4]],"q_name_img":"zl_hq_elgl","q_phases_type":2,"q_pre_pet_code":4005,"q_reward":[[21120098,1,0]],"q_lock_desc":"需先进化为：暗影骑士","q_evolution_icon":"zljm_jh_icon_text_02","q_model_pos":[-48,-7,0.4]},
+"6":{"q_id":6,"q_evolution_sign":1,"q_phases":5,"q_cost":[[23430001,5]],"q_name_img":"zl_hq_ymgl","q_phases_type":3,"q_attr":[[1,18888888],[2,1088888],[3,1088888],[4,1088888],[5,1088888],[6,1088888],[7,1088888],[42,28800],[43,28800],[44,28800],[45,28800]],"q_wai_guan_type":225,"q_wai_guan":149002,"q_lock_desc":"需先进化为：恶灵骨龙","q_evolution_icon":"zljm_jh_icon_text_02","q_model_pos":[-48,-21,0.5],"q_riding_battle_skill_show":[615020010]},
+"____filedDesc":{"q_id":"q_id--无用","q_evolution_sign":"进化路线标识，存在多条进化路线","q_phases":"阶段","q_cost":"消耗","q_name_img":"进化标签页名字","q_phases_type":"阶段类型 1为宠物进化，2为获得坐骑，3为获得骑战","q_pre_pet_code":"前置宠物","q_finnal_pet_code":"最终宠物","q_reward":"奖励--只有坐骑有","q_attr":"外形属性-只有骑战才有","q_wai_guan_type":"外形外观类型","q_wai_guan":"外形外观模型Code","q_lock_desc":"未解锁描述","q_evolution_icon":"进化按钮图标","q_model_pos":"按钮模型位置","q_riding_battle_skill_show":"骑战技能"},
+"____excelName":{"q_name":"Z-战宠配置t_pet_base_config.xlsx"}
+}

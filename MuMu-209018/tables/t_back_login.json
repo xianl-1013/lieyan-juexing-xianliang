@@ -1,0 +1,14 @@
+{
+"1010001":{"q_id":1010001,"q_activity_sign":1,"q_day":1,"q_reward":[[20120114,1,0],[21010014,1,0],[21050002,30,0],[21050001,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010002":{"q_id":1010002,"q_activity_sign":1,"q_day":2,"q_reward":[[21010014,1,0],[21050002,30,0],[21050001,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010003":{"q_id":1010003,"q_activity_sign":1,"q_day":3,"q_reward":[[20100112,1,0],[21050002,30,0],[21050001,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010004":{"q_id":1010004,"q_activity_sign":1,"q_day":4,"q_reward":[[21010014,1,0],[21050002,30,0],[21050001,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010005":{"q_id":1010005,"q_activity_sign":1,"q_day":5,"q_reward":[[20110077,1,0],[21010014,1,0],[21050003,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010006":{"q_id":1010006,"q_activity_sign":2,"q_day":1,"q_reward":[[20480004,1,0],[21050002,30,0],[21050001,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010007":{"q_id":1010007,"q_activity_sign":2,"q_day":2,"q_reward":[[21010022,1,0],[21050002,30,0],[21050001,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010008":{"q_id":1010008,"q_activity_sign":2,"q_day":3,"q_reward":[[20100112,1,0],[21050002,30,0],[21050001,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010009":{"q_id":1010009,"q_activity_sign":2,"q_day":4,"q_reward":[[21010023,1,0],[21050002,30,0],[21050001,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"1010010":{"q_id":1010010,"q_activity_sign":2,"q_day":5,"q_reward":[[20110077,1,0],[21010014,1,0],[21050003,30,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_activity_sign":"活动标识(1新服 2老服)","q_day":"登录天数","q_reward":"奖励内容","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"大陆版本--回归活动.xlsx"}
+}

@@ -1,0 +1,11 @@
+{
+"10010":{"q_id":10010,"q_content":101,"q_reward_sign":10110,"q_sort":10,"q_num":3000000,"q_reward":[[22940001,5,0]],"q_min_open_day":1,"q_max_open_day":9999,"q_desc":"累充{@}元"},
+"10020":{"q_id":10020,"q_content":101,"q_reward_sign":10120,"q_sort":20,"q_num":6000000,"q_reward":[[22940001,5,0]],"q_min_open_day":1,"q_max_open_day":9999,"q_desc":"累充{@}元"},
+"10030":{"q_id":10030,"q_content":101,"q_reward_sign":10130,"q_sort":30,"q_num":9000000,"q_reward":[[22940001,10,0]],"q_min_open_day":1,"q_max_open_day":9999,"q_desc":"累充{@}元"},
+"10040":{"q_id":10040,"q_content":101,"q_reward_sign":10140,"q_sort":40,"q_num":12000000,"q_reward":[[22940001,10,0]],"q_min_open_day":1,"q_max_open_day":9999,"q_desc":"累充{@}元"},
+"10050":{"q_id":10050,"q_content":101,"q_reward_sign":10150,"q_sort":50,"q_num":15000000,"q_reward":[[22940001,10,0]],"q_min_open_day":1,"q_max_open_day":9999,"q_desc":"累充{@}元"},
+"10060":{"q_id":10060,"q_content":101,"q_reward_sign":10160,"q_sort":60,"q_num":18000000,"q_reward":[[22940001,10,0]],"q_min_open_day":1,"q_max_open_day":9999,"q_desc":"累充{@}元"},
+"10070":{"q_id":10070,"q_content":101,"q_reward_sign":10170,"q_sort":70,"q_num":21000000,"q_reward":[[22940001,10,0]],"q_min_open_day":1,"q_max_open_day":9999,"q_desc":"累充{@}元"},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_content":"活动content","q_reward_sign":"奖励标识","q_sort":"序号顺位","q_num":"充值数量(钻石","q_reward":"奖励内容","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数","q_desc":"描述"},
+"____excelName":{"q_name":"雕文豪礼-t_glyph_gift.xlsx"}
+}

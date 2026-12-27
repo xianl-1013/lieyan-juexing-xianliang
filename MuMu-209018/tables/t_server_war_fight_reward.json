@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_type":1,"q_is_win":0,"q_min_season":1,"q_max_season":999,"q_reward":[[21930003,8],[20020035,800],[20020002,600000],[21010005,15]]},
+"2":{"q_id":2,"q_type":1,"q_is_win":1,"q_min_season":1,"q_max_season":999,"q_reward":[[21930003,10],[20020035,1000],[20020002,800000],[21010005,20]]},
+"3":{"q_id":3,"q_type":2,"q_is_win":0,"q_min_season":1,"q_max_season":999,"q_reward":[[21930003,8],[20020035,800],[20020002,600000],[21010005,15]]},
+"4":{"q_id":4,"q_type":2,"q_is_win":1,"q_min_season":1,"q_max_season":999,"q_reward":[[21930003,10],[20020035,1000],[20020002,800000],[21010005,20]]},
+"____filedDesc":{"q_id":"id","q_type":"类型(1小组赛 2淘汰赛)","q_is_win":"是否胜利（0否，1是）","q_min_season":"最小赛季","q_max_season":"最大赛季","q_reward":"奖励"},
+"____excelName":{"q_name":"B-百服大战t_server_war_base.json.xlsx"}
+}

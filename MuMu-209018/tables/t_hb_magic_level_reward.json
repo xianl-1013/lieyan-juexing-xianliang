@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_system_type":1,"q_min_level":20,"q_reward":[[20100002,1]]},
+"2":{"q_id":2,"q_system_type":2,"q_min_level":20,"q_reward":[[20100003,1]]},
+"3":{"q_id":3,"q_system_type":3,"q_min_level":20,"q_reward":[[20100004,1]]},
+"4":{"q_id":4,"q_system_type":4,"q_min_level":20,"q_reward":[[20100005,1]]},
+"____filedDesc":{"q_id":"ID","q_system_type":"系统类型 1是青龙，2是白虎，3是朱雀，4是玄武","q_min_level":"需要对应系统等级","q_reward":"奖励"},
+"____excelName":{"q_name":"S-圣兽.xlsx"}
+}

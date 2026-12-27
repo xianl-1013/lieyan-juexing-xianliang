@@ -1,0 +1,7 @@
+{
+"10010":{"q_id":10010,"q_record_id":1001,"q_task_type":1,"q_task_value":1,"q_reward":[[22790001,10]],"q_desc":"首次登录游戏"},
+"10020":{"q_id":10020,"q_record_id":2001,"q_task_type":2,"q_task_value":4,"q_reward":[[22790001,5]],"q_desc":"到达第4大陆 ({@})"},
+"10030":{"q_id":10030,"q_record_id":2002,"q_task_type":2,"q_task_value":7,"q_reward":[[22790001,5]],"q_desc":"到达第7大陆 ({@})"},
+"____filedDesc":{"q_id":"ID","q_record_id":"记录ID","q_task_type":"任务类型","q_task_value":"任务数值","q_reward":"奖励","q_desc":"描述"},
+"____excelName":{"q_name":"ZB-直播副本.xlsx"}
+}

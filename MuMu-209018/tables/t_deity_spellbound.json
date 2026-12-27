@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_operate_type":1,"q_deity_code":99999,"q_require_level":99999,"q_attr":[[22,1600],[2,400],[1,29800]],"q_skill":70901,"q_change_code":62001,"q_model_inside":62001},
+"2":{"q_id":2,"q_operate_type":2,"q_deity_code":99999,"q_require_level":99999,"q_attr":[[22,1600],[2,400],[1,29800]],"q_skill":71001,"q_change_code":62001,"q_model_inside":62001},
+"3":{"q_id":3,"q_operate_type":1,"q_deity_code":99999,"q_require_level":99999,"q_attr":[[22,1600],[2,400],[1,29800]],"q_skill":70902,"q_change_code":62001,"q_model_inside":62001},
+"4":{"q_id":4,"q_operate_type":2,"q_deity_code":99999,"q_require_level":99999,"q_attr":[[22,1600],[2,400],[1,29800]],"q_skill":71002,"q_change_code":62001,"q_model_inside":62001},
+"____filedDesc":{"q_id":"编号","q_operate_type":"配置类型 1为入魔，2为神魔","q_deity_code":"天神code","q_require_level":"要求阶数","q_attr":"属性加成","q_skill":"前端技能","q_change_code":"天神变身code","q_model_inside":"天神内观"},
+"____excelName":{"q_name":"TS-天神-t_deity.xlsx"}
+}

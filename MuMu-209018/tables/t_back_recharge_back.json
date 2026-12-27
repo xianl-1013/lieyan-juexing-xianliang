@@ -1,0 +1,5 @@
+{
+"1010001":{"q_id":1010001,"q_activity_sign":1,"q_get_sign":101011,"q_recharge":100000,"q_reward":[[20020002,1000000,0],[21090001,400,0],[21010019,1,0]],"q_min_open_day":1,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_activity_sign":"活动标识(1新服 2老服)","q_get_sign":"领取标识","q_recharge":"真充金额(钻石)","q_reward":"奖励内容","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"大陆版本--回归活动.xlsx"}
+}

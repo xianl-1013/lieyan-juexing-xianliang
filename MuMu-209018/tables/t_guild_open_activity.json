@@ -1,0 +1,10 @@
+{
+"1":{"id":1,"condition":1,"server_num":10,"reward":[[20680712,120,0]],"condition_desc":"创建一个仙盟"},
+"2":{"id":2,"condition":2,"server_num":10,"reward":[[20680712,50,0]],"condition_desc":"任命2名副盟主"},
+"3":{"id":3,"condition":3,"server_num":10,"reward":[[20680712,20,0]],"condition_desc":"成员达到20人"},
+"4":{"id":4,"condition":4,"server_num":10,"reward":[[20680712,4,0]],"condition_desc":"成员达到30人"},
+"5":{"id":5,"condition":5,"server_num":10,"reward":[[20680712,20,0]],"condition_desc":"仙盟等级2级"},
+"6":{"id":6,"condition":6,"server_num":10,"reward":[[20680712,20,0]],"condition_desc":"仙盟等级3级"},
+"____filedDesc":{"id":"QID--无用","condition":"任务类型","server_num":"服务器份数","reward":"奖励","condition_desc":"任务描述"},
+"____excelName":{"q_name":"HH-行会开服活动-t_guild_open_activity.xlsx"}
+}

@@ -1,0 +1,10 @@
+{
+"1":{"q_field_id":1,"q_pos":[121,84]},
+"2":{"q_field_id":2,"q_pos":[117,88]},
+"3":{"q_field_id":3,"q_is_vip":1,"q_pos":[110,94]},
+"4":{"q_field_id":4,"q_pos":[128,89]},
+"5":{"q_field_id":5,"q_pos":[124,93]},
+"6":{"q_field_id":6,"q_is_vip":1,"q_pos":[117,98]},
+"____filedDesc":{"q_field_id":"田地ID","q_is_vip":"是否特权田地","q_cost":"解锁消耗","q_pos":"刷怪坐标"},
+"____excelName":{"q_name":"JY-家园菜园-t_homeland_garden.xlsx"}
+}

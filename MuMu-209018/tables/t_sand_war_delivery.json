@@ -1,0 +1,15 @@
+{
+"1":{"q_id":1,"q_from_map":150201,"q_from_x":53,"q_from_y":57,"q_from_range":1,"q_to_map":150202,"q_to_x":24,"q_to_y":28,"q_delivery_name":"皇宫"},
+"2":{"q_id":2,"q_from_map":150201,"q_from_x":45,"q_from_y":58,"q_from_range":1,"q_to_map":150202,"q_to_x":10,"q_to_y":33,"q_delivery_name":"皇宫","q_res":1502010007,"q_monster":1502010002},
+"3":{"q_id":3,"q_from_map":150201,"q_from_x":50,"q_from_y":59,"q_from_range":1,"q_to_map":150202,"q_to_x":17,"q_to_y":33,"q_delivery_name":"皇宫","q_res":1502010006,"q_monster":1502010003},
+"4":{"q_id":4,"q_from_map":150201,"q_from_x":57,"q_from_y":53,"q_from_range":1,"q_to_map":150202,"q_to_x":29,"q_to_y":22,"q_delivery_name":"皇宫","q_res":1502010005,"q_monster":1502010004},
+"5":{"q_id":5,"q_from_map":150201,"q_from_x":56,"q_from_y":49,"q_from_range":1,"q_to_map":150202,"q_to_x":29,"q_to_y":17,"q_delivery_name":"皇宫","q_res":1502010008,"q_monster":1502010005},
+"6":{"q_id":6,"q_from_map":150202,"q_from_x":25,"q_from_y":30,"q_from_range":1,"q_to_map":150201,"q_to_x":55,"q_to_y":58,"q_delivery_name":"皇城","q_res":1},
+"7":{"q_id":7,"q_from_map":101006,"q_from_x":50,"q_from_y":60,"q_from_range":1,"q_to_map":101007,"q_to_x":21,"q_to_y":26,"q_delivery_name":"皇宫","q_res":1502010007,"q_monster":1502010002},
+"8":{"q_id":8,"q_from_map":150201,"q_from_x":45,"q_from_y":58,"q_from_range":1,"q_to_map":150202,"q_to_x":10,"q_to_y":33,"q_delivery_name":"皇宫","q_res":1502010002,"q_monster":1502010002,"q_death":1},
+"9":{"q_id":9,"q_from_map":150201,"q_from_x":50,"q_from_y":59,"q_from_range":1,"q_to_map":150202,"q_to_x":17,"q_to_y":33,"q_delivery_name":"皇宫","q_res":1502010003,"q_monster":1502010003,"q_death":1},
+"10":{"q_id":10,"q_from_map":150201,"q_from_x":57,"q_from_y":53,"q_from_range":1,"q_to_map":150202,"q_to_x":29,"q_to_y":22,"q_delivery_name":"皇宫","q_res":1502010004,"q_monster":1502010004,"q_death":1},
+"11":{"q_id":11,"q_from_map":150201,"q_from_x":56,"q_from_y":49,"q_from_range":1,"q_to_map":150202,"q_to_x":29,"q_to_y":17,"q_delivery_name":"皇宫","q_res":1502010002,"q_monster":1502010005,"q_death":1},
+"____filedDesc":{"q_id":"唯一索引","q_from_map":"出发点地图id","q_from_x":"出发点横坐标（像素）","q_from_y":"出发点纵坐标（像素）","q_from_range":"出发点的有效半径（像素）","q_to_map":"目的地地图id（像素）","q_to_x":"目的地横坐标（像素）","q_to_y":"目的地纵坐标（像素）","q_copy_id":"传入的副本","q_delivery_name":"第一命名:如果该名字不为空,则传送点显示为改名字,为空则读取q_to_map地图名字","q_res":"资源(传送阵的特效都是统一的特效，传送阵上方的称号标题用scenemapname文件夹中的素材，素材可通过q_to_map.png找到)","q_monster":"","q_death":"用于破损城门展示(配1是显示）"},
+"____excelName":{"q_name":"S-沙城争霸-t_sand_war.xlsx"}
+}

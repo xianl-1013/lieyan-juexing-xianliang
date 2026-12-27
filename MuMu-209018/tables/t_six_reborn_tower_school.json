@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"q_name":"超级火符","q_desc":"攻击时有概率触发超级火符，朝前方1个方向持续射出超级火符，对触碰的敌人造成320%伤害，持续4秒，冷却10秒","q_card_type":1,"q_name_image":"ntgm_text_hc_cjhf","q_skill_icon":"jn_liupai_cjhf","q_quality":7,"q_buff_code":393150010},
+"2":{"q_id":2,"q_name":"超级雷电","q_desc":"攻击时有概率触发超级雷电，对周围5个目标召唤超级雷电，造成1600%伤害，冷却3秒","q_card_type":2,"q_name_image":"ntgm_text_hc_cjld","q_skill_icon":"jn_liupai_cjld","q_quality":7,"q_buff_code":393150020},
+"3":{"q_id":3,"q_name":"超级神兽","q_desc":"攻击时有概率召唤3只神兽，神兽会主动攻击目标，每次造成320%伤害，神兽持续5秒，冷却10秒","q_card_type":3,"q_name_image":"ntgm_text_hc_cjss","q_skill_icon":"jn_liupai_cjss","q_quality":7,"q_buff_code":393150030},
+"4":{"q_id":4,"q_name":"超级地钉","q_desc":"攻击时有概率触发超级地钉，在自身周围持续生成地钉，每0.5秒对范围内的所有目标造成520%伤害，持续5秒，冷却10秒","q_card_type":4,"q_name_image":"ntgm_text_hc_cjdd","q_skill_icon":"jn_liupai_cjdc","q_quality":7,"q_buff_code":393150040},
+"5":{"q_id":5,"q_name":"超级半月","q_desc":"攻击时有概率出发超级半月，朝前方施展超级半月剑气，对路径上的目标造成340%伤害，冷却0.5秒","q_card_type":5,"q_name_image":"ntgm_text_hc_cjby","q_skill_icon":"jn_liupai_cjby","q_quality":7,"q_buff_code":393150050},
+"____filedDesc":{"q_id": "流派ID", "q_name": "名称", "q_desc": "描述", "q_card_type": "卡片type", "q_name_image": "标题素材", "q_skill_icon": "技能图标素材", "q_quality": "技能卡片的品质", "q_buff_code": "buff"},
+"____excelName":{"q_name":"LD-六道轮回塔-t_six_reborn_tower.xlsx"}
+}

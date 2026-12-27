@@ -1,0 +1,8 @@
+{
+"1010":{"q_id":1010,"q_map_code":0,"q_answer_reward":[[21890001,1,0],[21310001,1,0],[20620001,1300,0],[20010017,1,0]],"q_cost":[[21900002,1,0]]},
+"1020":{"q_id":1020,"q_map_code":1013010001,"q_cost":[[21890001,1]],"q_boss_reward_desc":"归属者独享第一大陆全套装装备等丰厚奖励"},
+"1030":{"q_id":1030,"q_map_code":1013010002,"q_boss_reward_desc":"归属者独享第二大陆全套装装备等丰厚奖励"},
+"1040":{"q_id":1040,"q_map_code":1013010003,"q_boss_reward_desc":"归属者独享限定精美时装武器等丰厚奖励"},
+"____filedDesc":{"q_id":"ID","q_map_code":"地图（怪物id）","q_cost":"答题消耗","q_answer_reward":"答题奖励","q_boss_reward_desc":"地图","q_delivery_id":"地图传送"},
+"____excelName":{"q_name":"ZB-直播副本.xlsx"}
+}

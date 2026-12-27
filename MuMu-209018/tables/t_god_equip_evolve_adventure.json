@@ -1,0 +1,23 @@
+{
+"1":{"q_id":1,"q_adventure_lib":1,"q_adventure_id":1,"q_rate":1500,"q_param_str":[[1,108888]],"q_img":"rx_hlw_text_dawa"},
+"2":{"q_id":2,"q_adventure_lib":1,"q_adventure_id":2,"q_rate":1500,"q_param_str":[[16,500]],"q_img":"rx_hlw_text_ergwa"},
+"3":{"q_id":3,"q_adventure_lib":1,"q_adventure_id":3,"q_rate":1500,"q_param_str":[[192,28888],[193,28888]],"q_img":"rx_hlw_text_sanwa"},
+"4":{"q_id":4,"q_adventure_lib":1,"q_adventure_id":4,"q_rate":1500,"q_param_str":[[26,700]],"q_img":"rx_hlw_text_siwa"},
+"5":{"q_id":5,"q_adventure_lib":1,"q_adventure_id":5,"q_rate":1500,"q_param_str":[[65,29999],[66,29999]],"q_img":"rx_hlw_text_wuwa"},
+"6":{"q_id":6,"q_adventure_lib":1,"q_adventure_id":6,"q_rate":1500,"q_param_str":[[24,500],[25,500]],"q_img":"rx_hlw_text_liuwa"},
+"7":{"q_id":7,"q_adventure_lib":1,"q_adventure_id":7,"q_rate":1000,"q_param":2,"q_param_str":[1,2,3,4,5,6],"q_img":"rx_hlw_text_hlxjg"},
+"8":{"q_id":8,"q_adventure_lib":2,"q_adventure_id":8,"q_rate":3000},
+"9":{"q_id":9,"q_adventure_lib":2,"q_adventure_id":9,"q_rate":3000,"q_img":"xzjm_bg_text_01","q_client":1039875},
+"10":{"q_id":10,"q_adventure_lib":2,"q_adventure_id":10,"q_rate":2900,"q_param_str":[[65,88888],[66,88888],[26,500],[16,500]],"q_img":"dyls_bg_text_01","q_client":1039873},
+"11":{"q_id":11,"q_adventure_lib":2,"q_adventure_id":11,"q_rate":550,"q_param":2,"q_img":"zysy_bg_text_01","q_client":1039876},
+"12":{"q_id":12,"q_adventure_lib":2,"q_adventure_id":12,"q_rate":550,"q_param":200000,"q_img":"cdjg_bg_text_01","q_client":1039872},
+"13":{"q_id":13,"q_adventure_lib":0,"q_adventure_id":13,"q_rate":0,"q_param":500000,"q_param2":1200000,"q_param_str":[[65,8888],[66,8888],[36,88888],[26,500]],"q_img":"xhtl_bg_text_01","q_client":1039874},
+"14":{"q_id":14,"q_adventure_lib":0,"q_adventure_id":8,"q_adventure_id2":1,"q_param":5000,"q_desc":"提高50%出双属性卡片概率"},
+"15":{"q_id":15,"q_adventure_lib":0,"q_adventure_id":8,"q_adventure_id2":2,"q_param":500000,"q_param_str":[[65,6888],[66,6888],[1,68888]],"q_desc":"攻魔道+6千 生命+6万 神器战力+50万"},
+"16":{"q_id":16,"q_adventure_lib":0,"q_adventure_id":8,"q_adventure_id2":3,"q_param":5000,"q_desc":"当前卡片词条属性加成50%"},
+"17":{"q_id":17,"q_adventure_lib":0,"q_adventure_id":9,"q_adventure_id2":1,"q_param_str":[2,3],"q_desc":"全部为金色及以上属性卡片"},
+"18":{"q_id":18,"q_adventure_lib":0,"q_adventure_id":9,"q_adventure_id2":2,"q_param":1,"q_desc":"获得1次刷新卡片的机会"},
+"19":{"q_id":19,"q_adventure_lib":0,"q_adventure_id":9,"q_adventure_id2":3,"q_param":4,"q_desc":"增加1个卡片的选择，由3选1变为4选1"},
+"____filedDesc":{"q_id":"序列ID","q_adventure_lib":"奇遇库类型","q_adventure_id":"奇遇ID","q_adventure_id2":"奇遇小ID","q_rate":"权重","q_param":"参数","q_param2":"参数","q_param_str":"参数","q_desc":"描述","q_img":"图片","q_client":"客户端使用（序列帧出现）"},
+"____excelName":{"q_name":"SQ-神器装备进化-t_god_equip_evolve.xlsx"}
+}

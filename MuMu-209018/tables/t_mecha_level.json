@@ -1,0 +1,14 @@
+{
+"1":{"q_id":1,"type":1,"skin_code":1,"star":1,"desc":"战傀套装1阶可解锁形态一","desc_art":"sjkl_jsxt_text_01","client_skill":[12101],"model_id_1":[7000010,23,-50,0.55],"model_id_2":[73001,0,0,1]},
+"2":{"q_id":2,"type":1,"skin_code":1,"star":2,"desc":"战傀套装2阶可解锁形态二","desc_art":"sjkl_jsxt_text_02","client_skill":[12101,12102],"model_id_1":[7000020,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"3":{"q_id":3,"type":1,"skin_code":1,"star":3,"desc":"战傀套装3阶可解锁终极形态","desc_art":"sjkl_jsxt_text_03","client_skill":[12101,12102,12103],"model_id_1":[7000030,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"4":{"q_id":4,"type":1,"skin_code":1,"star":4,"desc_art":"sjkl_jsxt_text_03","client_skill":[12101,12102,12103,12104],"model_id_1":[7000030,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"5":{"q_id":5,"type":1,"skin_code":1,"star":5,"desc_art":"sjkl_jsxt_text_03","client_skill":[12101,12102,12103,12104],"model_id_1":[7000030,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"6":{"q_id":6,"type":1,"skin_code":1,"star":6,"desc_art":"sjkl_jsxt_text_03","client_skill":[12101,12102,12103,12104],"model_id_1":[7000030,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"7":{"q_id":7,"type":1,"skin_code":1,"star":7,"desc_art":"sjkl_jsxt_text_03","client_skill":[12101,12102,12103,12104],"model_id_1":[7000030,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"8":{"q_id":8,"type":1,"skin_code":1,"star":8,"desc_art":"sjkl_jsxt_text_03","client_skill":[12101,12102,12103,12104],"model_id_1":[7000030,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"9":{"q_id":9,"type":1,"skin_code":1,"star":9,"desc_art":"sjkl_jsxt_text_03","client_skill":[12101,12102,12103,12104],"model_id_1":[7000030,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"10":{"q_id":10,"type":1,"skin_code":1,"star":10,"desc_art":"sjkl_jsxt_text_03","client_skill":[12101,12102,12103,12104],"model_id_1":[7000030,23,-40,0.55],"model_id_2":[73001,0,0,1]},
+"____filedDesc":{"q_id":"序号","type":"类型：1初始机，2皮肤机","skin_code":"皮肤code","star":"星级","desc":"描述","desc_art":"解锁描述美术字","client_skill":"客户端技能[技能code,技能code]","model_id_1":"形态1客户端内观[模型id,x,y,scale]","model_id_2":"形态2客户端内观[模型id,x,y,scale]"},
+"____excelName":{"q_name":"M-机甲傀儡Mecha.xlsx"}
+}

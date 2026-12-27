@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_copy_code":151601,"q_map_code":151601,"q_revive_point":[[1,27,66,3],[2,30,265,1],[3,228,265,7],[4,229,66,5]],"q_marrior_refresh":[[1,1516010006],[2,1516010007],[3,1516010008],[4,1516010009]],"q_warrior_distance":8,"q_warrior_roll_num":4,"q_shenlong_warrior_rewardshow":[[20780006,1],[21240007,1],[21550001,1],[21560001,1],[21510001,1],[20380002,1],[20020002,1]],"q_buff_effect":[900201,900202,900203],"q_buff_effect_ex":[900209,900202,900203]},
+"____filedDesc":{"q_id":"id","q_copy_code":"副本code","q_map_code":"地图code","q_revive_point":"玩家进入点&复活点[index,x,y]","q_marrior_refresh":"神龙战将刷新id[index,refreshId]","q_treat_npc_get":"治疗npc[index,npcId]","q_warrior_distance":"神龙战将的奖励范围","q_warrior_roll_num":"神龙战将roll点前X名参与奖励","q_shenlong_warrior_rewardshow":"神龙战将界面奖励展示（客户端用）","q_buff_effect":"帝国龙柱buff,占领buff,叠加buff（假BUFF）","q_buff_effect_ex":"帝国龙柱buff,占领buff,叠加buff（假BUFF，开卧龙后取这个）"},
+"____excelName":{"q_name":"S-神龙战场.xlsx"}
+}

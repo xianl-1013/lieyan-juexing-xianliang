@@ -1,0 +1,10 @@
+{
+"1":{"q_tower_id":1,"q_name":"地狱塔","q_desc":"六道之底，万物终途。此塔镇压着上古至今最极致的恶念、罪业与痛苦。这里的幻象，是无数堕落神魂在轮回中洗炼不去的罪孽所化，它们承受着永恒折磨，也试图将这份折磨加诸所有闯入者。","q_back_image":"ldlht_bg_text_dyd001","q_hyperlink":2247,"q_unlock":0,"q_back_effect":371,"q_back_title":"ldlht_bg_text_dyd002","q_back_uibg":"ldlht_bg_msd_dyd","q_title_effect":381},
+"2":{"q_tower_id":2,"q_name":"饿鬼塔","q_desc":"饿鬼道，永恒的饥渴与折磨。此塔幻象皆是贪婪的集合体，它们渴求一切——血肉、灵魂、乃至能量。塔内弥漫着“吞噬领域”，会缓慢吸收挑战者的力量。","q_back_image":"ldlht_bg_text_egd001","q_hyperlink":2248,"q_unlock":500,"q_back_effect":372,"q_back_title":"ldlht_bg_text_egd002","q_back_uibg":"ldlht_bg_msd_egd","q_title_effect":382},
+"3":{"q_tower_id":3,"q_name":"畜生塔","q_desc":"此塔演化的是最原始的丛林法则。幻象皆为上古凶兽、异虫妖灵的残暴执念，它们没有复杂的技巧，唯有尖牙利爪、剧毒厚甲，以及猎食者的本能。","q_back_image":"ldlht_bg_text_csd001","q_hyperlink":2249,"q_unlock":1000,"q_back_effect":373,"q_back_title":"ldlht_bg_text_csd002","q_back_uibg":"ldlht_bg_msd_csd","q_title_effect":383},
+"4":{"q_tower_id":4,"q_name":"人间塔","q_desc":"人间道，最繁复也最凶险。此塔汇聚了众生执念——帝王将相、侠客书生、商贾农夫、爱恨情仇、贪嗔痴惘。塔内幻象并非纯粹怪物，而是一个个浓缩的“人生片段”所化的心魔。","q_back_image":"ldlht_bg_text_rjd001","q_hyperlink":2250,"q_unlock":1500,"q_back_effect":374,"q_back_title":"ldlht_bg_text_rjd002","q_back_uibg":"ldlht_bg_msd_dyd","q_title_effect":384},
+"5":{"q_tower_id":5,"q_name":"修罗塔","q_desc":"上古阿修罗族，为战而生，为战而亡。此塔充斥着永不熄灭的战意与杀念。这里的幻象没有理智，只有最原始的杀戮本能与战斗技巧，是纯粹的战斗技艺试炼场。","q_back_image":"ldlht_bg_text_xld001","q_hyperlink":2251,"q_unlock":2000,"q_back_effect":375,"q_back_title":"ldlht_bg_text_xld002","q_back_uibg":"ldlht_bg_msd_csd","q_title_effect":385},
+"6":{"q_tower_id":6,"q_name":"天道塔","q_desc":"此塔封印着上古“天庭”破碎后残留的神道法则。塔内幻化出的，是当年天兵天将、仙禽瑞兽的执念投影。他们曾是秩序的维护者，如今却因轮回污染，变成了机械重复着生前职责的空洞幻影。","q_back_image":"ldlht_bg_text_tsd001","q_hyperlink":2252,"q_unlock":2500,"q_back_effect":376,"q_back_title":"ldlht_bg_text_tsd002","q_back_uibg":"ldlht_bg_msd_tsd","q_title_effect":386},
+"____filedDesc":{"q_tower_id": "塔ID", "q_name": "塔名称", "q_desc": "塔描述", "q_back_image": "塔背景素材", "q_hyperlink": "巡逻传送点链接", "q_unlock": "解锁所需轮回等级", "q_back_effect": "塔背景素材", "q_back_title": "塔标题", "q_back_uibg": "塔UI底", "q_title_effect": "塔标题特效素材"},
+"____excelName":{"q_name":"LD-六道轮回塔-t_six_reborn_tower.xlsx"}
+}

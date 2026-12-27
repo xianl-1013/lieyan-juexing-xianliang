@@ -1,0 +1,18 @@
+{
+"1":{"q_id":1,"q_type":1,"q_num":1,"q_value":1},
+"2":{"q_id":2,"q_type":1,"q_num":2,"q_value":2},
+"3":{"q_id":3,"q_type":1,"q_num":3,"q_value":3},
+"4":{"q_id":4,"q_type":2,"q_num":1,"q_value":999},
+"5":{"q_id":5,"q_type":2,"q_num":2,"q_value":999},
+"6":{"q_id":6,"q_type":2,"q_num":3,"q_value":999},
+"7":{"q_id":7,"q_type":3,"q_num":2,"q_value":1},
+"8":{"q_id":8,"q_type":3,"q_num":3,"q_value":1},
+"9":{"q_id":9,"q_type":3,"q_num":4,"q_value":2},
+"10":{"q_id":10,"q_type":3,"q_num":5,"q_value":3},
+"11":{"q_id":11,"q_type":4,"q_num":2,"q_value":1},
+"12":{"q_id":12,"q_type":4,"q_num":3,"q_value":1},
+"13":{"q_id":13,"q_type":4,"q_num":4,"q_value":2},
+"14":{"q_id":14,"q_type":4,"q_num":5,"q_value":3},
+"____filedDesc":{"q_id":"id","q_type":"1 段位匹配\n2 重复匹配\n3 连胜向上偏移\n4 连败向下偏移","q_num":"类型1、2：匹配轮次\n类型3、4：连胜/连败次数（正数）\n0、1场偏移0；5场及以上沿用第5档","q_value":"类型1：匹配半径\n类型2：允许重复匹配次数\n类型3、4：段位偏移幅度（正数）"},
+"____excelName":{"q_name":"Q-情义2V2t_couple_arena_2v2_base.xlsx"}
+}

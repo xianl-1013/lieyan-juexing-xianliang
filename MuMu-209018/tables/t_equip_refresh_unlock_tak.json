@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_task_id":1,"q_task_name":"辛德里的委托Ⅰ","q_unlock_equip_pos":[6,10],"q_possession_level":20,"q_task_des":"熔炉神殿二层","q_task_des2":"装备洗练：左戒指、右戒指部位","q_task_bg":"xdldwt_bg_beijing01","q_task_title":"xdldwt_text_xdldwt1","q_equip_name":["左戒指","右戒指"],"q_go_image":"xdldwt_text_rlsd_01","q_go_hyperlink":2385},
+"2":{"q_id":2,"q_task_id":2,"q_task_name":"辛德里的委托Ⅱ","q_unlock_equip_pos":[5,9],"q_possession_level":20,"q_task_des":"熔炉神殿三层","q_task_des2":"装备洗练：左手镯、右手镯部位","q_task_bg":"xdldwt_bg_beijing02","q_task_title":"xdldwt_text_xdldwt2","q_equip_name":["左手镯","右手镯"],"q_go_image":"xdldwt_text_rlsd_02","q_go_hyperlink":2386},
+"3":{"q_id":3,"q_task_id":3,"q_task_name":"辛德里的委托Ⅲ","q_unlock_equip_pos":[7,8],"q_possession_level":20,"q_task_des":"熔炉神殿四层","q_task_des2":"装备洗练：腰带、鞋子部位","q_task_bg":"xdldwt_bg_beijing01","q_task_title":"xdldwt_text_xdldwt3","q_equip_name":["腰带","鞋子"],"q_go_image":"xdldwt_text_rlsd_03","q_go_hyperlink":2387},
+"4":{"q_id":4,"q_task_id":4,"q_task_name":"辛德里的委托Ⅳ","q_unlock_equip_pos":[1,3],"q_possession_level":20,"q_task_des":"装备洗练：武器、衣服部位","q_task_bg":"xdldwt_bg_beijing02","q_task_title":"xdldwt_text_xdldwt4","q_equip_name":["武器","衣服"],"q_go_image":"xdldwt_text_rlsd_04","q_go_hyperlink":2388},
+"____filedDesc":{"q_id":"主键--无用","q_task_id":"任务ID","q_task_name":"任务标题","q_unlock_equip_pos":"解锁装备部位","q_possession_level":"需要附魔等级","q_task_des":"解锁内容描述","q_task_des2":"解锁内容描述2","q_task_bg":"委托任务底图","q_task_title":"委托任务标题","q_equip_name":"部位名字（客户端用）","q_go_image":"前往副本地图素材","q_go_hyperlink":"前往链接"},
+"____excelName":{"q_name":"Z-装备洗练.xlsx"}
+}

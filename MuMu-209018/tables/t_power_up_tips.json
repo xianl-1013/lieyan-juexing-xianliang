@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_type":10,"q_title":"每日必买","q_desc1":"十倍返利、开局宠物、自动巡航、范围伤害神技<br/>直升50转、还送职业群攻技能,爽到飞起来!","q_icon1":[["zjm_icon_text_xianshifuli",1362],["zjm_icon_text_xianshifuli",1207]],"q_min_open_day":2,"q_max_open_day":9999},
+"2":{"q_id":2,"q_type":20,"q_title":"起号必买","q_desc1":"落地直接特权拉满,海量好礼，直飞7大陆一键完成主线<br/>再送瞬间传送抢首杀拿充值卡快人一步!","q_icon1":[["zjm_icon_text_tqtg_02",1364],["zjm_icon_text_xianshifuli",1362],["zjm_icon_text_xianshifuli",1207]],"q_min_open_day":1,"q_max_open_day":9999},
+"3":{"q_id":3,"q_type":30,"q_title":"开服必备","q_desc1":"白瓢98直飞特权，赞助拉满|永久狂暴|群攻神技<br/>五行之力提升海量切割，还可额外复活一次,PK必备","q_icon1":[["zjm_icon_text_wuxingzhili1",1293],["zjm_icon_text_xianshifuli",1362],["zjm_icon_text_xianshifuli",1207]],"q_min_open_day":1,"q_max_open_day":9999},
+"4":{"q_id":4,"q_type":40,"q_title":"高手进阶","q_desc1":"白瓢98直飞特权，攻击概率触发全屏秒杀，光速秒<br/>怪挂钻必备，同时免费开通冠名特权触发双倍掉落","q_icon1":[["zjm_icon_text_wuxingzhili1",1293],["zjm_icon_text_xianshifuli",1362],["zjm_icon_text_xianshifuli",1207]],"q_min_open_day":1,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"id","q_type":"分类标识","q_title":"分类标题","q_desc1":"描述文本1","q_icon1":"展示图标以及对应超链接","q_min_open_day":"最小天数","q_max_open_day":"最大天数"},
+"____excelName":{"q_name":"Q-起号必读提战推荐t_new_player-guide.xlsx"}
+}

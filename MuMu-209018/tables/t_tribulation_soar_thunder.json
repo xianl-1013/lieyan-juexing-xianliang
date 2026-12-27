@@ -1,0 +1,14 @@
+{
+"1":{"q_thunder_id":1,"q_name":"甲戌破妄劫","q_fix_value":111100000000,"q_effect":1053500,"q_desc":"造成1111亿固定伤害","q_name_icon1":"djfs_ljmz_text_01","q_name_icon2":"djfs_zdpz_text_01"},
+"2":{"q_thunder_id":2,"q_name":"乙亥蚀灵劫","q_fix_value":222200000000,"q_effect":1053501,"q_desc":"造成2222亿固定伤害","q_name_icon1":"djfs_ljmz_text_02","q_name_icon2":"djfs_zdpz_text_02"},
+"3":{"q_thunder_id":3,"q_name":"丙子摧城劫","q_fix_value":333300000000,"q_effect":1053502,"q_desc":"造成3333亿固定伤害","q_name_icon1":"djfs_ljmz_text_03","q_name_icon2":"djfs_zdpz_text_03"},
+"4":{"q_thunder_id":4,"q_name":"丁丑焚海劫","q_fix_value":444400000000,"q_effect":1053503,"q_desc":"造成4444亿固定伤害","q_name_icon1":"djfs_ljmz_text_04","q_name_icon2":"djfs_zdpz_text_04"},
+"5":{"q_thunder_id":5,"q_name":"戊寅陨星劫","q_fix_value":555500000000,"q_effect":1053504,"q_desc":"造成5555亿固定伤害","q_name_icon1":"djfs_ljmz_text_05","q_name_icon2":"djfs_zdpz_text_05"},
+"6":{"q_thunder_id":6,"q_name":"离火十殒劫","q_percent_value":1000,"q_effect":1053505,"q_desc":"造成10%最大生命值伤害","q_name_icon1":"djfs_ljmz_text_06","q_name_icon2":"djfs_zdpz_text_06"},
+"7":{"q_thunder_id":7,"q_name":"坎水千朽劫","q_percent_value":2000,"q_effect":1053506,"q_desc":"造成20%最大生命值伤害","q_name_icon1":"djfs_ljmz_text_07","q_name_icon2":"djfs_zdpz_text_07"},
+"8":{"q_thunder_id":8,"q_name":"艮山万寂劫","q_percent_value":3000,"q_effect":1053507,"q_desc":"造成30%最大生命值伤害","q_name_icon1":"djfs_ljmz_text_08","q_name_icon2":"djfs_zdpz_text_08"},
+"9":{"q_thunder_id":9,"q_name":"兑泽半殒劫","q_percent_value":4000,"q_effect":1053508,"q_desc":"造成40%最大生命值伤害","q_name_icon1":"djfs_ljmz_text_09","q_name_icon2":"djfs_zdpz_text_09"},
+"10":{"q_thunder_id":10,"q_name":"乾天归墟劫","q_percent_value":5000,"q_effect":1053509,"q_desc":"造成50%最大生命值伤害","q_name_icon1":"djfs_ljmz_text_10","q_name_icon2":"djfs_zdpz_text_10"},
+"____filedDesc":{"q_thunder_id":"雷劫id","q_name":"名称","q_fix_value":"固定伤害","q_percent_value":"比例","q_effect":"特效","q_desc":"描述","q_name_icon1":"名称-场景左侧ui","q_name_icon2":"名称-场景右侧"},
+"____excelName":{"q_name":"DJ-渡劫飞升-t_tribulation_soar.xlsx"}
+}

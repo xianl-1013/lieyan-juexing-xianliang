@@ -1,0 +1,16 @@
+{
+"1101":{"q_id":1101,"q_client_model":[1018201,0,0,0.5]},
+"1102":{"q_id":1102,"q_client_model":[1018202,0,0,0.5]},
+"1103":{"q_id":1103,"q_task_id":1,"q_task_desc":"完成<color=#e5e61d>[猎神的考验I]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky1","q_client_model":[1018203,0,0,0.5]},
+"1104":{"q_id":1104,"q_task_id":1,"q_task_desc":"完成<color=#e5e61d>[猎神的考验I]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky1","q_client_model":[1018204,0,0,0.5]},
+"1105":{"q_id":1105,"q_task_id":2,"q_task_desc":"完成<color=#e5e61d>[猎神的考验II]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky2","q_client_model":[1018205,0,0,0.5]},
+"1106":{"q_id":1106,"q_task_id":2,"q_task_desc":"完成<color=#e5e61d>[猎神的考验II]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky2","q_client_model":[1018206,0,0,0.5]},
+"1107":{"q_id":1107,"q_task_id":3,"q_task_desc":"完成<color=#e5e61d>[猎神的考验III]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky3","q_client_model":[1018207,0,0,0.5]},
+"1108":{"q_id":1108,"q_task_id":3,"q_task_desc":"完成<color=#e5e61d>[猎神的考验III]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky3","q_client_model":[1018208,0,0,0.5]},
+"1109":{"q_id":1109,"q_task_id":4,"q_task_desc":"完成<color=#e5e61d>[猎神的考验IV]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky4","q_client_model":[1018209,0,0,0.5]},
+"1110":{"q_id":1110,"q_task_id":4,"q_task_desc":"完成<color=#e5e61d>[猎神的考验IV]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky4","q_client_model":[1018210,0,0,0.5]},
+"1111":{"q_id":1111,"q_task_id":5,"q_task_desc":"完成<color=#e5e61d>[猎神的考验V]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky5","q_client_model":[1018211,0,0,0.5]},
+"1112":{"q_id":1112,"q_task_id":5,"q_task_desc":"完成<color=#e5e61d>[猎神的考验V]</color>解锁","q_task_desc_art":"sxjx_text_sxjxky5","q_client_model":[1018212,0,0,0.5]},
+"____filedDesc":{"q_id":"装备部位","q_task_id":"任务ID","q_task_desc":"任务描述","q_task_desc_art":"任务描述","q_client_model":"序列帧展示(提交界面用)"},
+"____excelName":{"q_name":"AS-生肖拓展.xlsx"}
+}

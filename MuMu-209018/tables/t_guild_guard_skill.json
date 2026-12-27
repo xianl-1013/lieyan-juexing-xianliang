@@ -1,0 +1,16 @@
+{
+"1":{"q_id":1,"q_content":1001,"q_skill_code":471010010,"q_skill_type":31,"q_skill_param":908101,"q_skill_cd":60000,"q_skill_cost":300,"q_eff":1000001,"q_use_image":"effect/ui/skill_image_471010010"},
+"2":{"q_id":2,"q_content":1001,"q_skill_code":471020010,"q_skill_type":32,"q_skill_param":908102,"q_skill_cd":30000,"q_skill_cost":150,"q_eff":1000002,"q_use_image":"effect/ui/skill_image_471020010"},
+"3":{"q_id":3,"q_content":1001,"q_skill_code":471030010,"q_skill_type":33,"q_skill_param":908103,"q_skill_cd":60000,"q_skill_cost":200,"q_eff":1000003,"q_use_image":"effect/ui/skill_image_471030010"},
+"4":{"q_id":4,"q_content":1001,"q_skill_code":471040010,"q_skill_type":34,"q_skill_param":908104,"q_skill_cd":60000,"q_skill_cost":50,"q_eff":1000004,"q_use_image":"effect/ui/skill_image_471040010"},
+"5":{"q_id":5,"q_content":1002,"q_skill_code":472010010,"q_skill_type":31,"q_skill_param":908201,"q_skill_cd":60000,"q_skill_cost":300,"q_eff":1000001,"q_use_image":"effect/ui/skill_image_472040010"},
+"6":{"q_id":6,"q_content":1002,"q_skill_code":472020010,"q_skill_type":32,"q_skill_param":908202,"q_skill_cd":30000,"q_skill_cost":150,"q_eff":1000002,"q_use_image":"effect/ui/skill_image_472030010"},
+"7":{"q_id":7,"q_content":1002,"q_skill_code":472030010,"q_skill_type":33,"q_skill_param":908203,"q_skill_cd":60000,"q_skill_cost":200,"q_eff":1000003,"q_use_image":"effect/ui/skill_image_472010010"},
+"8":{"q_id":8,"q_content":1002,"q_skill_code":472040010,"q_skill_type":34,"q_skill_param":908204,"q_skill_cd":60000,"q_skill_cost":50,"q_eff":1000004,"q_use_image":"effect/ui/skill_image_472020010"},
+"9":{"q_id":9,"q_content":1003,"q_skill_code":471010010,"q_skill_type":31,"q_skill_param":908101,"q_skill_cd":60000,"q_skill_cost":300,"q_eff":1000001,"q_use_image":"effect/ui/skill_image_472010010"},
+"10":{"q_id":10,"q_content":1003,"q_skill_code":471020010,"q_skill_type":32,"q_skill_param":908102,"q_skill_cd":30000,"q_skill_cost":150,"q_eff":1000002,"q_use_image":"effect/ui/skill_image_472020010"},
+"11":{"q_id":11,"q_content":1003,"q_skill_code":471030010,"q_skill_type":33,"q_skill_param":908103,"q_skill_cd":60000,"q_skill_cost":200,"q_eff":1000003,"q_use_image":"effect/ui/skill_image_472030010"},
+"12":{"q_id":12,"q_content":1003,"q_skill_code":471040010,"q_skill_type":34,"q_skill_param":908104,"q_skill_cd":60000,"q_skill_cost":50,"q_eff":1000004,"q_use_image":"effect/ui/skill_image_472040010"},
+"____filedDesc":{"q_id":"id","q_content":"content","q_skill_code":"技能code","q_skill_type":"技能类型","q_skill_param":"参数","q_skill_cd":"技能冷却(毫秒)","q_skill_cost":"技能消耗","q_eff":"技能特效","q_use_image":"技能施放飘图"},
+"____excelName":{"q_name":"S-兽神来袭-t_guild_guard_base.xlsx"}
+}

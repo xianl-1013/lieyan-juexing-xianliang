@@ -1,0 +1,14 @@
+{
+"1":{"q_id":1,"source_ifn0":"<color=#ac9b83>来   源：</color><color=#ffeccf>装备拆解</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"2":{"q_id":2,"source_ifn0":"<color=#ac9b83>来   源：</color><color=#ffeccf>装备打造</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"3":{"q_id":3,"source_ifn0":"<color=#ac9b83>地   图：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>出   处：</color><color=#ffeccf>角色死亡掉落</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"4":{"q_id":4,"source_ifn0":"<color=#ac9b83>来   源：</color><color=#ffeccf>使用礼包</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"5":{"q_id":5,"source_ifn0":"<color=#ac9b83>地   图：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>怪   物：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"6":{"q_id":6,"source_ifn0":"<color=#ac9b83>来   源：</color><color=#ffeccf>本服拍卖</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"7":{"q_id":7,"source_ifn0":"<color=#ac9b83>来   源：</color><color=#ffeccf>行会拍卖</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"8":{"q_id":8,"source_ifn0":"<color=#ac9b83>来   源：</color><color=#ffeccf>使用礼包</color><br/><color=#ac9b83>出   处：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"9":{"q_id":9,"source_ifn0":"<color=#ac9b83>种植者：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>收获时间：</color><color=#ffeccf>{@}</color>"},
+"10":{"q_id":10,"source_ifn0":"<color=#ac9b83>来   源：</color><color=#ffeccf>离线托管</color><br/><color=#ac9b83>角   色：</color><color=#ffeccf>{@}</color><br/><color=#ac9b83>时   间：</color><color=#ffeccf>{@}</color>"},
+"____filedDesc":{"q_id":"主键","source_ifn0":"来源信息"},
+"____excelName":{"q_name":"物品来源.xlsx"}
+}

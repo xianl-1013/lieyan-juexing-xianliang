@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"q_recharge_num":2000000,"q_reward_num":100000000},
+"2":{"q_id":2,"q_recharge_num":598000,"q_reward_num":10000000},
+"3":{"q_id":3,"q_recharge_num":198000,"q_reward_num":1000000},
+"4":{"q_id":4,"q_recharge_num":20000,"q_reward_num":100000},
+"5":{"q_id":5,"q_recharge_num":0,"q_reward_num":10000},
+"____filedDesc":{"q_id":"唯一索引","q_recharge_num":"奖励档位(钻石)","q_reward_num":"奖励元宝基数"},
+"____excelName":{"q_name":"合服活动.xlsx"}
+}

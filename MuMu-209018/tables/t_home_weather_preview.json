@@ -1,0 +1,22 @@
+{
+"100100":{"q_id":100100,"q_type":1,"q_time":"00:00-12:30","q_weather_image":"tqyb_icon_text_qingtian","q_weather_id":1000,"q_weather_time":"2017/01/01 00:00:00"},
+"100110":{"q_id":100110,"q_type":1,"q_time":"[特殊]12:30-12:35","q_weather_image":"tqyb_icon_text_caihong","q_weather_desc_image":"tqyb_bg_caihong","q_weather_id":2110,"q_weather_time":"2017/01/01 12:30:00"},
+"100120":{"q_id":100120,"q_type":1,"q_time":"[特殊]12:35-12:40","q_weather_image":"tqyb_icon_text_caihong","q_weather_desc_image":"tqyb_bg_caihong","q_weather_id":2110,"q_weather_time":"2017/01/01 12:36:00"},
+"100130":{"q_id":100130,"q_type":1,"q_time":"[特殊]12:40-12:45","q_weather_image":"tqyb_icon_text_caihong","q_weather_desc_image":"tqyb_bg_caihong","q_weather_id":2110,"q_weather_time":"2017/01/01 12:41:00"},
+"100140":{"q_id":100140,"q_type":1,"q_time":"12:45-18:30","q_weather_image":"tqyb_bg_text_sjtq","q_weather_id":1000,"q_weather_time":"2017/01/01 12:46:00"},
+"100150":{"q_id":100150,"q_type":1,"q_time":"[特殊]18:30-18:35","q_weather_image":"tqyb_icon_text_liuxing","q_weather_desc_image":"tqyb_bg_liuxing","q_weather_id":2120,"q_weather_time":"2017/01/01 18:30:00"},
+"100160":{"q_id":100160,"q_type":1,"q_time":"[特殊]18:35-18:40","q_weather_image":"tqyb_icon_text_liuxing","q_weather_desc_image":"tqyb_bg_liuxing","q_weather_id":2120,"q_weather_time":"2017/01/01 18:36:00"},
+"100170":{"q_id":100170,"q_type":1,"q_time":"[特殊]18:40-18:45","q_weather_image":"tqyb_icon_text_liuxing","q_weather_desc_image":"tqyb_bg_liuxing","q_weather_id":2120,"q_weather_time":"2017/01/01 18:41:00"},
+"100180":{"q_id":100180,"q_type":1,"q_time":"18:45-00:00","q_weather_image":"tqyb_bg_text_sjtq","q_weather_id":1000,"q_weather_time":"2017/01/01 18:46:00"},
+"100190":{"q_id":100190,"q_type":2,"q_time":"00:00-12:30","q_weather_image":"tqyb_icon_text_qingtian","q_weather_id":1000,"q_weather_time":"2017/01/01 00:00:00"},
+"100200":{"q_id":100200,"q_type":2,"q_time":"[特殊]12:30-12:35","q_weather_image":"tqyb_icon_text_caihong","q_weather_desc_image":"tqyb_bg_caihong","q_weather_id":2110,"q_weather_time":"2017/01/01 12:30:00"},
+"100210":{"q_id":100210,"q_type":2,"q_time":"[特殊]12:35-12:40","q_weather_image":"tqyb_icon_text_caihong","q_weather_desc_image":"tqyb_bg_caihong","q_weather_id":2110,"q_weather_time":"2017/01/01 12:36:00"},
+"100220":{"q_id":100220,"q_type":2,"q_time":"[特殊]12:40-12:45","q_weather_image":"tqyb_icon_text_caihong","q_weather_desc_image":"tqyb_bg_caihong","q_weather_id":2110,"q_weather_time":"2017/01/01 12:41:00"},
+"100230":{"q_id":100230,"q_type":2,"q_time":"12:45-18:30","q_weather_image":"tqyb_bg_text_sjtq","q_weather_id":1000,"q_weather_time":"2017/01/01 12:46:00"},
+"100240":{"q_id":100240,"q_type":2,"q_time":"[特殊]18:30-18:35","q_weather_image":"tqyb_icon_text_liuxing","q_weather_desc_image":"tqyb_bg_liuxing","q_weather_id":2120,"q_weather_time":"2017/01/01 18:30:00"},
+"100250":{"q_id":100250,"q_type":2,"q_time":"[特殊]18:35-18:40","q_weather_image":"tqyb_icon_text_liuxing","q_weather_desc_image":"tqyb_bg_liuxing","q_weather_id":2120,"q_weather_time":"2017/01/01 18:36:00"},
+"100260":{"q_id":100260,"q_type":2,"q_time":"[特殊]18:40-18:45","q_weather_image":"tqyb_icon_text_liuxing","q_weather_desc_image":"tqyb_bg_liuxing","q_weather_id":2120,"q_weather_time":"2017/01/01 18:41:00"},
+"100270":{"q_id":100270,"q_type":2,"q_time":"18:45-00:00","q_weather_image":"tqyb_bg_text_sjtq","q_weather_id":1000,"q_weather_time":"2017/01/01 18:46:00"},
+"____filedDesc":{"q_id":"ID，不能随意改","q_type":"预告type，1=周一到周五，2=周六日","q_time":"时间段","q_weather_image":"天气素材","q_weather_desc_image":"天气描述底素材","q_weather_id":"天气id","q_weather_time":"天气时间"},
+"____excelName":{"q_name":"H-家园农场.xlsx"}
+}

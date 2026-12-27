@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_start_time":12,"q_end_time":14,"q_items":[[20020014,20]],"q_recharge":[20020002,100],"q_text":"+20","q_image":"mrbj_icon_01","q_name_text":"mrbj_text_tili"},
+"2":{"q_id":2,"q_start_time":18,"q_end_time":20,"q_items":[[20020020,20]],"q_recharge":[20020002,100],"q_text":"+20","q_image":"mrbj_icon_02","q_name_text":"mrbj_text_shenyujingli"},
+"3":{"q_id":3,"q_start_time":18,"q_end_time":20,"q_items":[[20020014,20]],"q_recharge":[20020002,100],"q_text":"+20","q_image":"mrbj_icon_01","q_name_text":"mrbj_text_tili"},
+"____filedDesc":{"q_id":"编号","q_start_time":"领取开始时间","q_end_time":"领取结束时间","q_items":"奖励","q_recharge":"补领花费","q_text":"文本描述","q_image":"图片","q_name_text":"道具名称描述"},
+"____excelName":{"q_name":"MRBJ-每日补给-t_supply_award.xlsx"}
+}

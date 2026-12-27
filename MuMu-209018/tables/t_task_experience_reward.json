@@ -1,0 +1,12 @@
+{
+"1":{"q_id":1,"q_experience":500,"q_reward":[[22760001,2,0]]},
+"2":{"q_id":2,"q_experience":1000,"q_reward":[[22760001,3,0]]},
+"3":{"q_id":3,"q_experience":1500,"q_reward":[[22760001,5,0]]},
+"4":{"q_id":4,"q_experience":2000,"q_reward":[[22760001,5,0]]},
+"5":{"q_id":5,"q_experience":2500,"q_reward":[[22770001,1,0],[22760001,10,0]]},
+"6":{"q_id":6,"q_experience":3000,"q_reward":[[22690002,1,0],[22760001,10,0]]},
+"7":{"q_id":7,"q_experience":3500,"q_reward":[[22730001,2,0],[22760001,10,0]]},
+"8":{"q_id":8,"q_experience":4000,"q_reward":[[22690002,1,0],[22760001,10,0]]},
+"____filedDesc":{"q_id":"id","q_experience":"阅历值","q_reward":"奖励"},
+"____excelName":{"q_name":"M-谋定天下.xlsx"}
+}

@@ -1,0 +1,11 @@
+{
+"1":{"q_id":1,"q_res": ["sc_title_text_1","sc_text_1","sc_text_qgsh","avatar/weapon/104001"],"q_show_pos":[-183,-65.7,1],"q_content":[[402201800,1,0],[20050004,1,0],[20150001,3,0],[20010021,5,0],[20010025,10,0]],"q_rele_item":40330002},
+"2":{"q_id":2,"q_res": ["sc_title_text_2","sc_text_5","sc_text_qgsh","effect/ui/20514"],"q_show_pos":[-300,-27,1],"q_content":[[418402500,1,0],[20050004,1,0],[20600001,5,0],[20010021,5,0],[20010025,10,0]],"q_rele_item":40330003},
+"3":{"q_id":3,"q_res": ["sc_title_text_3","sc_text_2","sc_text_qgsh","effect/ui/94"],"q_show_pos":[-337,-10,1],"q_content":[[20190001,1,0],[20050004,1,0],[20590002,3,0],[20010021,5,0],[20010025,10,0]],"q_rele_item":40330004},
+"4":{"q_id":4,"q_res": ["sc_title_text_4","sc_text_5","sc_text_qgsh","effect/ui/20513"],"q_show_pos":[-321.2,-10,1],"q_content":[[418302500,1,0],[20050004,1,0],[20590003,3,0],[20010021,5,0],[20010025,10,0]],"q_rele_item":40330005},
+"5":{"q_id":5,"q_res": ["sc_title_text_5","sc_text_3","sc_text_qgsh","effect/ui/95"],"q_show_pos":[-321.2,-10,1],"q_content":[[20180001,1,0],[20050004,1,0],[20590004,3,0],[20010021,5,0],[20010025,10,0]],"q_rele_item":40330006},
+"6":{"q_id":6,"q_res": ["sc_title_text_6","sc_text_4","sc_text_qgsh","effect/ui/20512"],"q_show_pos":[-201,-50,1.2],"q_content":[[20270006,1,0],[20050004,1,0],[20590005,3,0],[20010021,5,0],[20010025,10,0]],"q_rele_item":40330007},
+"7":{"q_id":7,"q_res": ["sc_title_text_7","sc_text_5","sc_text_qgsh","effect/ui/1038609"],"q_show_pos":[-319.5,-145,1],"q_content":[[418002500,1,0],[20050004,1,0],[20370001,3,0],[20010021,5,0],[20010025,10,0]],"q_rele_item":40330008},
+"____filedDesc":{"q_id":"序号","q_res":"名称资源","q_show_pos":"资源挂点","q_content":"礼包内容","q_rele_item":"序号"},
+"____excelName":{"q_name":"常驻首充_firstpay.xlsx"}
+}

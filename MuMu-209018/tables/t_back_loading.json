@@ -1,0 +1,11 @@
+{
+"1011":{"q_id":1011,"q_type":1,"q_sort":2,"q_image":"zjm_icon_text_hg03","q_name":"hghyy_text_hgdl","q_name_desc":"回归登录·每日有礼","q_desc":"每日签到领取专属奖励"},
+"1021":{"q_id":1021,"q_type":1,"q_sort":3,"q_image":"zjm_icon_text_hg02","q_name":"hghyy_text_ryzl","q_name_desc":"荣耀之路·战力飙升","q_desc":"完成目标领取限定时装"},
+"1031":{"q_id":1031,"q_type":1,"q_sort":4,"q_image":"zjm_icon_text_hg05","q_name":"hghyy_text_zcfl","q_name_desc":"真充返利·钻石回馈","q_desc":"真充尊享高额钻石返利"},
+"1041":{"q_id":1041,"q_type":2,"q_sort":1,"q_image":"zjm_icon_text_hg04","q_name":"hghyy_text_hgdli","q_name_desc":"回归大礼·福利放送","q_desc":"回归专属福利限时开启"},
+"1051":{"q_id":1051,"q_type":2,"q_sort":2,"q_image":"zjm_icon_text_hg03","q_name":"hghyy_text_hgdl","q_name_desc":"回归登录·每日有礼","q_desc":"每日登录领取成长资源"},
+"1061":{"q_id":1061,"q_type":2,"q_sort":3,"q_image":"zjm_icon_text_hg02","q_name":"hghyy_text_ryzl","q_name_desc":"荣耀之路·成长冲刺","q_desc":"完成任务解锁丰厚奖励"},
+"1071":{"q_id":1071,"q_type":2,"q_sort":5,"q_image":"zjm_icon_text_hg03","q_name":"hghyy_text_hgth","q_name_desc":"回归特惠·超值抢购","q_desc":"超值礼包限时特惠抢购"},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_type":"类型（1是新服，2是老服）","q_sort":"顺位","q_image":"图标","q_name":"名字","q_name_desc":"名字","q_desc":"描述"},
+"____excelName":{"q_name":"大陆版本--回归活动.xlsx"}
+}

@@ -1,0 +1,6 @@
+{
+"2":{"q_id":2,"q_content":103,"q_goal_id":1001,"q_exchange_require":[40000,50000,60000,70000,80000,90000,100000],"q_reward":[[21970142,1]],"q_min_open_day":0,"q_max_open_day":9999},
+"3":{"q_id":3,"q_content":104,"q_goal_id":1001,"q_exchange_require":[40000,50000,60000,70000,80000,90000,100000],"q_reward":[[21970150,1]],"q_min_open_day":0,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_content":"活动content","q_goal_id":"目标ID","q_exchange_require":"兑换要求(兑换标识)","q_reward":"奖励内容","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"联动集卡.xlsx"}
+}

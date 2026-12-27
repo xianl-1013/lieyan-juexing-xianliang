@@ -1,0 +1,6 @@
+{
+"1":{"q_id":1,"q_type":1,"q_num":7,"q_save_num":40},
+"2":{"q_id":2,"q_type":2,"q_num":7,"q_save_num":40},
+"____filedDesc":{"q_id":"ID，主键","q_type":"弹幕类型","q_num":"同屏数量","q_save_num":"保存上限"},
+"____excelName":{"q_name":"GB-广播和弹幕t_properties_message.xlsx"}
+}

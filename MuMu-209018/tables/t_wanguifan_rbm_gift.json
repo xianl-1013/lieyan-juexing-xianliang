@@ -1,0 +1,7 @@
+{
+"10001":{"q_id":10001,"q_wanguifan_level":1,"q_rmb_gift_id":10001,"q_client_big_reward":[[429000100,1]],"q_client_reward":[[21010032,1],[21390001,5],[21160001,1],[20640001,188]],"q_show_model":[1049901,-225,-35,1.25]},
+"10002":{"q_id":10002,"q_wanguifan_level":1,"q_rmb_gift_id":10002,"q_client_reward":[[429001500,1],[21010049,1],[21300001,1],[20640001,588]],"q_show_model":[1049905,-60,135,1.1]},
+"20001":{"q_id":20001,"q_wanguifan_level":2,"q_rmb_gift_id":20001,"q_client_reward":[[429004000,1],[21010049,1],[21090002,80],[22070001,20],[203400003,2]],"q_show_model":[1049906,-140,135,1.1]},
+"____filedDesc":{"q_id":"编号(无用)","q_wanguifan_level":"宝塔等级","q_rmb_gift_id":"直购礼包ID","q_client_big_reward":"客户端大奖","q_client_reward":"礼包奖励","q_show_model":"模型展示"},
+"____excelName":{"q_name":"万鬼幡升阶-t_wanguifan_upgrade.xlsx"}
+}

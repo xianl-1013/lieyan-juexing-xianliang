@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"q_task_id":1,"q_task_name":"猎神的考验I","q_unlock_equip_pos":[1103,1104],"q_need_stag":3,"q_need_level":9,"q_cost":[[22440001,12]],"q_task_bg":"sxtz_bg_text_01","q_task_title":"sxtz_bt_text_01","q_task_slogan":"sxtz_rwmb_text_01","q_goto_act":"lsky_text_qw01","q_hyperlink":2395},
+"2":{"q_id":2,"q_task_id":2,"q_task_name":"猎神的考验II","q_unlock_equip_pos":[1105,1106],"q_need_stag":3,"q_need_level":10,"q_cost":[[22440002,12]],"q_task_bg":"sxtz_bg_text_01","q_task_title":"sxtz_bt_text_02","q_task_slogan":"sxtz_rwmb_text_02","q_goto_act":"lsky_text_qw02","q_hyperlink":2396},
+"3":{"q_id":3,"q_task_id":3,"q_task_name":"猎神的考验III","q_unlock_equip_pos":[1107,1108],"q_need_stag":3,"q_need_level":10,"q_cost":[[22440003,12]],"q_task_bg":"sxtz_bg_text_01","q_task_title":"sxtz_bt_text_03","q_task_slogan":"sxtz_rwmb_text_03","q_goto_act":"lsky_text_qw03","q_hyperlink":2397},
+"4":{"q_id":4,"q_task_id":4,"q_task_name":"猎神的考验IV","q_unlock_equip_pos":[1109,1110],"q_need_stag":3,"q_need_level":10,"q_cost":[[22440004,12]],"q_task_bg":"sxtz_bg_text_01","q_task_title":"sxtz_bt_text_04","q_task_slogan":"sxtz_rwmb_text_04","q_goto_act":"lsky_text_qw04","q_hyperlink":2398},
+"5":{"q_id":5,"q_task_id":5,"q_task_name":"猎神的考验V","q_unlock_equip_pos":[1111,1112],"q_need_stag":3,"q_need_level":10,"q_cost":[[22440005,12]],"q_task_bg":"sxtz_bg_text_01","q_task_title":"sxtz_bt_text_05","q_task_slogan":"sxtz_rwmb_text_05","q_goto_act":"lsky_text_qw05","q_hyperlink":2399},
+"____filedDesc":{"q_id":"主键--无用","q_task_id":"任务ID","q_task_name":"任务名称","q_unlock_equip_pos":"解锁装备部位","q_need_stag":"需要装备阶数","q_need_level":"需要附灵等级","q_cost":"抽奖消耗","q_task_des":"解锁内容描述","q_task_bg":"委托任务底图","q_task_title":"委托任务标题","q_task_slogan":"任务界面目标slogan","q_goto_act":"前往地图跳转素材","q_hyperlink":"前往地图跳转"},
+"____excelName":{"q_name":"AS-生肖拓展.xlsx"}
+}

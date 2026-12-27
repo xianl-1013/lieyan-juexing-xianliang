@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_copy_code":151801,"q_wait_map_code":151901,"q_primary_map_code":151801,"q_final_map_code":152001,"q_challenge_times":8,"q_add_times_cd":60,"q_buy_times":2,"q_double_day":1000,"q_robot":[[0,25,3000,"初窥门径的新人"],[26,50,5000,"融会贯通的武者"]],"q_pk_point_1":[16,37],"q_pk_point_2":[28,26],"q_final_point_1":[16,37],"q_final_point_2":[28,26],"q_final_player_num":[[1,2,16],[3,4,32],[5,7,48],[8,16,64]],"q_group_name":["天榜","地榜","玄榜","黄榜"],"q_buy_times_cost":[20020002,50000],"q_title_item_code":[20120089,201200900,20120091]},
+"____filedDesc":{"q_id":"id","q_copy_code":"副本code","q_wait_map_code":"候场区地图code","q_primary_map_code":"初赛比武地图code","q_final_map_code":"决赛比武地图code","q_challenge_times":"初始挑战次数","q_add_times_cd":"增加次数cd(秒)","q_buy_times":"每日可购买挑战次数","q_double_day":"双倍天数","q_robot":"机器人配置[最小星数,最大星数,属性万分比,机器人名字]","q_pk_point_1":"初赛战斗出生点1[x,y]","q_pk_point_2":"初赛战斗出生点2[x,y]","q_final_point_1":"决赛战斗出生点1[x,y]","q_final_point_2":"决赛战斗出生点2[x,y]","q_final_player_num":"决赛人数[最小服数,最大服数,人数]","q_group_name":"各榜名字","q_buy_times_cost":"购买次数消耗","q_title_item_code":"[冠军,亚军,四强]称号code"},
+"____excelName":{"q_name":"B-比武大会t_biwu_arena_base.xlsx"}
+}

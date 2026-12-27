@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"q_count":98000,"q_bonus":50,"q_cointype":2,"q_title":[[20120037,1,0]]},
+"2":{"q_id":2,"q_count":98000,"q_bonus":30,"q_cointype":2,"q_title":[[20120038,1,0]]},
+"3":{"q_id":3,"q_count":98000,"q_bonus":20,"q_cointype":2,"q_title":[[20120039,1,0]]},
+"4":{"q_id":4,"q_count":98000,"q_title":[[20120039,1,0]]},
+"5":{"q_id":5,"q_count":98000,"q_title":[[20120039,1,0]]},
+"____filedDesc":{"q_id":"序号","q_count":"参与资格（累充金额）","q_bonus":"钻石分红百分比","q_cointype":"奖励货币类型","q_title":"奖励称号"},
+"____excelName":{"q_name":"土豪排行-t_tuhaorank.xlsx"}
+}

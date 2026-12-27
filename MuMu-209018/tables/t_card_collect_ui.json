@@ -1,0 +1,9 @@
+{
+"1000":{"q_id":1000,"q_content":100,"q_Image1":"ldflg_btn_guanbi","q_Image2":"gmkb_bg_02","q_Image3":"gmkb_text_fxblqyz","q_Image4":"gmkb_bg_01","q_Image5":"ldjk_bg_03"},
+"2000":{"q_id":2000,"q_content":101,"q_Image1":"gmkb_xh_btn_guanbi","q_Image2":"gmkb_xh_bg_02","q_Image3":"gmkb_xh_text_01","q_Image4":"gmkb_xh_bg_01","q_Image5":"ldjk_bg_03"},
+"3000":{"q_id":3000,"q_content":102,"q_Image1":"gmkb_dhxy_btn_guanbi","q_Image2":"gmkb_dhxy_bg_02","q_Image3":"gmkb_dhxy_text_cjyfzzlb","q_Image4":"gmkb_dhxy_bg_01","q_Image5":"ldjk_bg_04"},
+"4000":{"q_id":4000,"q_content":103,"q_Image1":"gmlb_hlw_btn_guanbi","q_Image2":"gmlb_hlw_bg_02","q_Image4":"gmlb_hlw_bg_text_01","q_Image5":"ldjk_bg_05"},
+"5000":{"q_id":5000,"q_content":104,"q_Image1":"gmlb_hlw_btn_guanbi","q_Image2":"gmlb_hlw_bg_02","q_Image4":"gmlb_hlw_bg_text_01","q_Image5":"ldjk_bg_05"},
+"____filedDesc":{"q_id":"唯一指定ID无用","q_content":"活动content","q_Image1":"关闭按钮","q_Image2":"购买界面商品底","q_Image3":"顶部美术字","q_Image4":"大背景底","q_Image5":"抽奖背景底"},
+"____excelName":{"q_name":"联动集卡.xlsx"}
+}

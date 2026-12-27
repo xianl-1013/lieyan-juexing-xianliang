@@ -1,0 +1,9 @@
+{
+"1":{"id":1,"type":1,"desc":"沙城大门","refreshId":1502010001},
+"2":{"id":2,"type":2,"desc":"皇宫左侧门","refreshId":1502010002,"pass_id":17,"pass_id2":20},
+"3":{"id":3,"type":2,"desc":"皇宫左门","refreshId":1502010003,"pass_id":18,"pass_id2":21},
+"4":{"id":4,"type":2,"desc":"皇宫右门","refreshId":1502010004,"pass_id":19,"pass_id2":22},
+"5":{"id":5,"type":2,"desc":"皇宫右侧门","refreshId":1502010005},
+"____filedDesc":{"id":"序号","type":"配置类型","desc":"描述","refreshId":"城门boss_refresh_id","tombstone_id":"墓碑id","pass_id":"传送阵id","pass_id2":"内部传送阵id"},
+"____excelName":{"q_name":"S-沙城争霸-t_sand_war.xlsx"}
+}

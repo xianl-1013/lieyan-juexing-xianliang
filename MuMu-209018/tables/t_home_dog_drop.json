@@ -1,0 +1,14 @@
+{
+"100":{"q_id":100,"q_min_day":1,"q_max_day":1,"q_drop_id":100004},
+"200":{"q_id":200,"q_min_day":2,"q_max_day":2,"q_drop_id":100005},
+"300":{"q_id":300,"q_min_day":3,"q_max_day":3,"q_drop_id":100006},
+"400":{"q_id":400,"q_min_day":4,"q_max_day":4,"q_drop_id":100007},
+"500":{"q_id":500,"q_min_day":5,"q_max_day":5,"q_drop_id":100008},
+"600":{"q_id":600,"q_min_day":6,"q_max_day":6,"q_drop_id":100009},
+"700":{"q_id":700,"q_min_day":7,"q_max_day":7,"q_drop_id":100010},
+"800":{"q_id":800,"q_min_day":8,"q_max_day":8,"q_drop_id":100011},
+"900":{"q_id":900,"q_min_day":9,"q_max_day":9,"q_drop_id":100010},
+"1000":{"q_id":1000,"q_min_day":10,"q_max_day":10,"q_drop_id":100011},
+"____filedDesc":{"q_id":"id","q_min_day":"最小天数","q_max_day":"最大天数","q_drop_id":"掉落id"},
+"____excelName":{"q_name":"H-家园农场.xlsx"}
+}

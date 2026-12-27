@@ -1,0 +1,11 @@
+{
+"1":{"q_task_type":1,"q_icon":"kjrwzs_bg_06","q_desc":"前往击杀地图小怪","q_link":-1},
+"2":{"q_task_type":2,"q_icon":"kjrwzs_bg_12","q_desc":"前往击杀境界BOSS","q_link":2591},
+"3":{"q_task_type":3,"q_icon":"kjrwzs_bg_07","q_desc":"前往击杀红包BOSS","q_link":2590},
+"4":{"q_task_type":4,"q_icon":"kjrwzs_bg_08","q_desc":"前往击杀斗气BOSS","q_link":1297},
+"5":{"q_task_type":5,"q_icon":"kjrwzs_bg_09","q_desc":"前往击杀福利BOSS","q_link":1155},
+"6":{"q_task_type":6,"q_icon":"kjrwzs_bg_11","q_desc":"前往击杀灵骑园BOSS","q_link":2592},
+"7":{"q_task_type":7,"q_icon":"kjrwzs_bg_10","q_desc":"前往击杀异兽BOSS","q_link":2598},
+"____filedDesc":{"q_task_type":"任务类型","q_icon":"图标","q_desc":"描述","q_link":"跳转链接"},
+"____excelName":{"q_name":"支付宝特殊活动.xlsx"}
+}

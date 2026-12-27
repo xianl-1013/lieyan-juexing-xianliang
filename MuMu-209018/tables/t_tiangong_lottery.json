@@ -1,0 +1,16 @@
+{
+"10001":{"q_id":10001,"q_type":1,"q_lib_id":1,"q_effect":2},
+"10002":{"q_id":10002,"q_type":1,"q_lib_id":2,"q_effect":1},
+"10003":{"q_id":10003,"q_type":1,"q_lib_id":3},
+"10004":{"q_id":10004,"q_type":1,"q_lib_id":4},
+"10005":{"q_id":10005,"q_type":2,"q_lib_id":1,"q_effect":2},
+"10006":{"q_id":10006,"q_type":2,"q_lib_id":2,"q_effect":1},
+"10007":{"q_id":10007,"q_type":2,"q_lib_id":3},
+"10008":{"q_id":10008,"q_type":2,"q_lib_id":4},
+"10009":{"q_id":10009,"q_type":3,"q_lib_id":1,"q_effect":2},
+"10010":{"q_id":10010,"q_type":3,"q_lib_id":2,"q_effect":1},
+"10011":{"q_id":10011,"q_type":3,"q_lib_id":3},
+"10012":{"q_id":10012,"q_type":3,"q_lib_id":4},
+"____filedDesc":{"q_id":"ID，不能随意改","q_type":"抽奖类型(1初级 2中级 3高级)","q_lib_id":"库Id","q_effect":"抽到这个库 或者 这个道具时要触发特效。1=effect/ui/51 1=effect/ui/52"},
+"____excelName":{"q_name":"TG-天工造物炉-t_tiangong_lottery.xlsx"}
+}

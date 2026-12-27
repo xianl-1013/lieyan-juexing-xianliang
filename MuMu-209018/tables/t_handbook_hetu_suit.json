@@ -1,0 +1,7 @@
+{
+"1000010":{"q_id":1000010,"q_suit_id":10101001,"q_tab":1,"q_tab_mini":1,"q_level":1,"q_need_num":2,"q_attr":[[61,10],[2,60]],"q_name":"美人西施"},
+"1000011":{"q_id":1000011,"q_suit_id":10101002,"q_tab":1,"q_tab_mini":1,"q_level":2,"q_need_num":4,"q_attr":[[61,15],[2,108]],"q_name":"美人貂蝉"},
+"1000012":{"q_id":1000012,"q_suit_id":10101003,"q_tab":1,"q_tab_mini":1,"q_level":3,"q_need_num":8,"q_attr":[[61,20],[2,156]],"q_name":"美人玉环"},
+"____filedDesc":{"q_id":"id","q_suit_id":"河图id","q_tab":"所属大类（用于一级标签页）定义为1，2是河图","q_tab_mini":"所属小类（用于二级标签页）","q_level":"套装阶数","q_need_num":"需要激活河图数量","q_attr":"属性","q_name":"名字"},
+"____excelName":{"q_name":"TZ-图鉴-t_handbook.xlsx"}
+}

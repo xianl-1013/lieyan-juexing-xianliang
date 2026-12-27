@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_popularity":0,"q_times":1,"q_add_popularity":1,"q_sub_popularity":1,"q_worship_reward":[[20020002,88888,0]],"q_trample_reward":[[20020002,88888,0]],"q_pk_max":200,"q_add_pk":100,"q_cohabit_value":100,"q_main_home":102000,"q_main_home_res":[[102000,154001],[102001,154003],[102002,154002],[102502,154002],[102003,154004]]},
+"____filedDesc":{"q_id":"序列ID","q_popularity":"初始人气值","q_times":"膜拜踩次数","q_add_popularity":"增加人气值","q_sub_popularity":"减少人气值","q_worship_reward":"膜拜奖励","q_trample_reward":"踩奖励","q_pk_max":"天罚上限","q_add_pk":"击杀增加的天罚值","q_cohabit_value":"同居所需情义值","q_main_home":"默认的主屋code","q_main_home_res":"主屋对应的地图资源code"},
+"____excelName":{"q_name":"JY-家园-t_homeland.xlsx"}
+}

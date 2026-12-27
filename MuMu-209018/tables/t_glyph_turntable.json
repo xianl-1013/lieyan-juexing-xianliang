@@ -1,0 +1,13 @@
+{
+"10110":{"q_id":10110,"q_content":101,"q_type":1,"q_reward_sign":10110,"q_rate":100,"q_reward":[[22930004,1,0]],"q_sort":10,"q_min_times":75,"q_max_times":100,"q_min_open_day":1,"q_max_open_day":9999,"q_icon":"lphl_text_huang"},
+"10120":{"q_id":10120,"q_content":101,"q_type":1,"q_reward_sign":10120,"q_rate":400,"q_reward":[[22930002,2,0]],"q_sort":20,"q_min_open_day":1,"q_max_open_day":9999},
+"10130":{"q_id":10130,"q_content":101,"q_type":1,"q_reward_sign":10130,"q_rate":200,"q_reward":[[22930003,1,0]],"q_sort":30,"q_min_open_day":1,"q_max_open_day":9999,"q_icon":"lphl_text_wang"},
+"10140":{"q_id":10140,"q_content":101,"q_type":1,"q_reward_sign":10140,"q_rate":800,"q_reward":[[22930001,3,0]],"q_sort":40,"q_min_open_day":1,"q_max_open_day":9999},
+"10150":{"q_id":10150,"q_content":101,"q_type":1,"q_reward_sign":10150,"q_rate":800,"q_reward":[[22930002,1,0]],"q_sort":50,"q_min_open_day":1,"q_max_open_day":9999},
+"10160":{"q_id":10160,"q_content":101,"q_type":1,"q_reward_sign":10160,"q_rate":1600,"q_reward":[[22930001,2,0]],"q_sort":60,"q_min_open_day":1,"q_max_open_day":9999},
+"10170":{"q_id":10170,"q_content":101,"q_type":1,"q_reward_sign":10170,"q_rate":100,"q_reward":[[22930003,2,0]],"q_sort":70,"q_min_open_day":1,"q_max_open_day":9999,"q_icon":"lphl_text_wang"},
+"10180":{"q_id":10180,"q_content":101,"q_type":1,"q_reward_sign":10180,"q_rate":6000,"q_reward":[[22930001,1,0]],"q_sort":80,"q_min_open_day":1,"q_max_open_day":9999},
+"10190":{"q_id":10190,"q_content":101,"q_type":2,"q_min_open_day":1,"q_max_open_day":9999,"q_goal_times":100,"q_goal_item":[22930004],"q_cost":[[22940001,1]]},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_content":"活动content","q_type":"类型 1抽奖 2目标奖励和消耗","q_reward_sign":"奖励标识","q_rate":"概率","q_reward":"奖励内容","q_sort":"序号顺位","q_min_times":"最小次数","q_max_times":"最大次数","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数","q_goal_times":"目标奖励次数","q_goal_item":"目标奖励物品code","q_cost":"单次消耗","q_icon":"转盘美术字"},
+"____excelName":{"q_name":"雕文豪礼-t_glyph_gift.xlsx"}
+}

@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_times":1,"q_max_times":3,"q_choose_sec":10,"q_revive_sec":[[1,10],[2,15],[3,20],[4,25],[5,30],[6,35],[7,40],[8,45],[9,50],[10,55],[11,60]],"q_revive_rate":[[1,5000]],"q_choose_ids":[1,2,4,6,9]},
+"____filedDesc":{"q_id":"序列ID","q_times":"每日恢复次数","q_max_times":"最大存储次数","q_choose_sec":"信物选择时间(秒)","q_revive_sec":"boss复活时间","q_revive_rate":"boss复活血量万分比","q_choose_ids":"信物"},
+"____excelName":{"q_name":"QY-情义boss(情侣副本)-t_couple_copy.xlsx"}
+}

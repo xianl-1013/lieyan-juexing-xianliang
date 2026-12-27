@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_item_code":23040001,"q_brick_rate_min":900,"q_brick_rate_max":1850,"q_diamond_min":120,"q_diamond_max":200,"q_jackpot_rate":150,"q_jackpot_brick":188,"q_jackpot_max_num":3,"q_jackpot_rate_2":150,"q_jackpot_brick_2":288,"q_jackpot_max_num_2":1,"q_jackpot_recharge":40000},
+"2":{"q_id":2,"q_item_code":23040002,"q_brick_rate_min":900,"q_brick_rate_max":1550,"q_diamond_min":100,"q_diamond_max":150,"q_jackpot_rate":80,"q_jackpot_brick":128,"q_jackpot_max_num":3},
+"3":{"q_id":3,"q_item_code":23040003,"q_brick_rate_min":800,"q_brick_rate_max":1220,"q_diamond_min":90,"q_diamond_max":120},
+"____filedDesc":{"q_id":"id","q_item_code":"道具code","q_brick_rate_min":"普通金砖最小比例，百万分比","q_brick_rate_max":"普通金砖最大比例","q_diamond_min":"绑定钻石随机下限，实际奖励乘10000","q_diamond_max":"绑定钻石随机上限，实际奖励乘10000","q_jackpot_rate":"大奖概率，万分比","q_jackpot_brick":"大奖金砖数量","q_jackpot_max_num":"16服特殊大奖最多人数（每种道具单独配对应最大人数）","q_jackpot_rate_2":"288金砖大奖概率，万分比","q_jackpot_brick_2":"288大奖金砖数量","q_jackpot_max_num_2":"16服特殊288大奖最多人数（每种道具单独配对应最大人数）","q_jackpot_recharge":"配充值钻石数量"},
+"____excelName":{"q_name":"M-moba配置t_hextech_base.xlsx"}
+}

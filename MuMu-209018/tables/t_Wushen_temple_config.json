@@ -1,0 +1,10 @@
+{
+"52301":{"q_map_code":52301,"q_refresh_ids":[523010001,523010002,523010003,523010004],"q_position":[-30,-66,1.5],"q_Nrefresh_id":523010005,"q_name":"xxdl_btn_wushen_01","q_monster_desc":["重剑兵  巡游骑"],"q_boss_name":"猛将·都尉","q_boss_image":[1049806,0,0,1]},
+"52302":{"q_map_code":52302,"q_refresh_ids":[523020001,523020002,523020003,523020004],"q_position":[-30,-66,1.5],"q_Nrefresh_id":523020005,"q_name":"xxdl_btn_wushen_02","q_monster_desc":["重剑兵  巡游骑"],"q_boss_name":"御塞·蒙恬","q_boss_image":[1049804,90,-10,0.85]},
+"52303":{"q_map_code":52303,"q_refresh_ids":[523030001,523030002,523030003,523030004],"q_position":[-30,-100,1.5],"q_Nrefresh_id":523030005,"q_name":"xxdl_btn_wushen_03","q_monster_desc":["长枪兵  弯刀卒"],"q_boss_name":"柱国·廉颇","q_boss_image":[1049802,90,-10,0.8]},
+"52304":{"q_map_code":52304,"q_refresh_ids":[523040001,523040002,523040003,523040004],"q_position":[-30,-140,0.9],"q_Nrefresh_id":523040005,"q_name":"xxdl_btn_wushen_04","q_monster_desc":["金戈卫  刀盾卫"],"q_boss_name":"平疆·王翦","q_boss_image":[1049803,90,0,0.85]},
+"52305":{"q_map_code":52305,"q_refresh_ids":[523050001,523050002,523050003,523050004],"q_position":[-28,-135,0.8],"q_Nrefresh_id":523050005,"q_name":"xxdl_btn_wushen_05","q_monster_desc":["弓弩手  带刀侍"],"q_boss_name":"奇戍·李牧","q_boss_image":[1049801,90,20,0.9]},
+"52306":{"q_map_code":52306,"q_refresh_ids":[523060001,523060002,523060003,523060004],"q_position":[-28,-100,1.1],"q_Nrefresh_id":523060005,"q_name":"xxdl_btn_wushen_06","q_monster_desc":["弓弩手  带刀侍"],"q_boss_name":"杀神·白起『高爆』","q_boss_image":[1049805,90,-10,0.9]},
+"____filedDesc":{"q_map_code":"地图Code","q_refresh_ids":"bossId集合(界面显示的取最后一个)","q_rate_show":"爆率展示","q_show_condition":"显示条件(配置所需层数)","q_position":"怪物位置偏移[x,y,缩放],..]","q_Nrefresh_id":"小怪刷新ID","q_name":"页签","q_monster_desc":"小怪描述\n[\"a小怪-b小怪\",\"c小怪-d小怪\"]","q_boss_name":"boss名称","q_boss_image":"boss立绘"},
+"____excelName":{"q_name":"武神殿-t_Wushen_temple_config.xlsx"}
+}

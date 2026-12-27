@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_attr":[[1,2080000],[2,41600],[3,41600],[4,41600],[5,41600],[6,41600],[7,41600]],"q_dress_num":2,"q_dress_rank":8,"q_condition_desc":"穿戴2件<color=#ff4ab9>7星</color>武神专属装备"},
+"2":{"q_id":2,"q_attr":[[1,4160000],[2,83200],[3,83200],[4,83200],[5,83200],[6,83200],[7,83200]],"q_dress_num":4,"q_dress_rank":8,"q_condition_desc":"穿戴4件<color=#ff4ab9>7星</color>武神专属装备"},
+"3":{"q_id":3,"q_attr":[[1,8320000],[2,166400],[3,166400],[4,166400],[5,166400],[6,166400],[7,166400]],"q_dress_num":6,"q_dress_rank":7,"q_condition_desc":"穿戴6件<color=#e5e61d>6星</color>武神专属装备"},
+"____filedDesc":{"q_id":"q_id（不能变，用来记录次数)--阶段","q_attr":"激活属性","q_dress_num":"穿戴数量","q_dress_rank":"需要阶数","q_condition_desc":"点亮条件描述"},
+"____excelName":{"q_name":"武道传承配置.xlsx"}
+}

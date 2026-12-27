@@ -1,0 +1,12 @@
+{
+"1":{"q_id":1,"q_territory_type":1,"q_min_rank":81,"q_max_rank":100,"q_hp":7000000000000},
+"2":{"q_id":2,"q_territory_type":2,"q_min_rank":61,"q_max_rank":80,"q_hp":8000000000000},
+"3":{"q_id":3,"q_territory_type":3,"q_min_rank":49,"q_max_rank":60,"q_hp":9000000000000},
+"4":{"q_id":4,"q_territory_type":4,"q_min_rank":33,"q_max_rank":48,"q_hp":10000000000000},
+"5":{"q_id":5,"q_territory_type":5,"q_min_rank":25,"q_max_rank":32,"q_hp":11000000000000},
+"6":{"q_id":6,"q_territory_type":6,"q_min_rank":17,"q_max_rank":24,"q_hp":13000000000000},
+"7":{"q_id":7,"q_territory_type":7,"q_min_rank":9,"q_max_rank":16,"q_hp":15000000000000},
+"8":{"q_id":8,"q_territory_type":8,"q_min_rank":1,"q_max_rank":8,"q_hp":20000000000000},
+"____filedDesc":{"q_id":"id","q_territory_type":"领地type","q_min_rank":"最少前X名玩家平均血量","q_max_rank":"最多前X名玩家平均血量","q_hp":"排名不够，取的默认血量值"},
+"____excelName":{"q_name":"M-谋定天下.xlsx"}
+}

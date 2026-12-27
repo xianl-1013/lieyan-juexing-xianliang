@@ -1,0 +1,7 @@
+{
+"1":{"q_id":1,"q_content":101,"q_reward_sign":101001,"q_task_type":1,"q_task_value":7,"q_reward":[[20790118,1,0],[21050002,30,0],[21050001,30,0],[20020002,88888,0]],"q_min_day":1,"q_max_day":9999,"q_desc":"解锁第7大陆<br/>({@}/{@})","q_big_show":[[235,128220,-211,-168,0.85]]},
+"2":{"q_id":2,"q_content":101,"q_reward_sign":101002,"q_task_type":1,"q_task_value":10,"q_reward":[[20790030,1,0],[21050002,60,0],[21050001,60,0],[20020002,23888,0]],"q_min_day":1,"q_max_day":9999,"q_desc":"解锁第10大陆<br/>({@}/{@})","q_big_show":[[235,128220,-211,-168,0.85]]},
+"3":{"q_id":3,"q_content":101,"q_reward_sign":101003,"q_task_type":1,"q_task_value":13,"q_reward":[[20130022,1,0],[21050002,100,0],[21050001,100,0],[20020002,38888,0]],"q_min_day":1,"q_max_day":9999,"q_desc":"解锁第13大陆<br/>({@}/{@})","q_big_show":[[235,128220,-211,-168,0.85]]},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_content":"活动content","q_reward_sign":"奖励标识","q_task_type":"任务类型","q_task_value":"任务数值","q_reward":"奖励内容","q_min_day":"最小天数","q_max_day":"最大天数","q_desc":"描述","q_big_show":"大奖展示[[类型,128220,x,y,缩放]]","q_goal_desc":"界面底部美术字展示"},
+"____excelName":{"q_name":"大陆版本--回归之夜活动.xlsx"}
+}

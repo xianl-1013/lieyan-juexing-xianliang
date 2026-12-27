@@ -1,0 +1,9 @@
+{
+"1":{"q_id":1,"q_type":1,"q_value":12,"q_reward":[[21250001,1,0]],"q_desc":"领取<color=#3ce50e>等级奖励</color><br/><size=16>（%s/12）</size>"},
+"2":{"q_id":2,"q_type":2,"q_value":10,"q_reward":[[21250001,1,0]],"q_desc":"领取<color=#3ce50e>转生奖励</color><br/><size=16>（%s/10）</size>"},
+"3":{"q_id":3,"q_type":4,"q_value":10,"q_reward":[[21250001,1,0]],"q_desc":"领取<color=#3ce50e>杀怪奖励</color><br/><size=16>（%s/10）</size>"},
+"4":{"q_id":4,"q_type":6,"q_value":2,"q_reward":[[21250001,1,0]],"q_desc":"领取<color=#3ce50e>登陆2天奖励</color><br/><size=16>（%s/2）</size>"},
+"5":{"q_id":5,"q_type":6,"q_value":3,"q_reward":[[21250001,1,0]],"q_desc":"领取<color=#3ce50e>登陆3天奖励</color><br/><size=16>（%s/3）</size>"},
+"____filedDesc":{"q_id":"id","q_type":"类型","q_value":"任务值1","q_reward":"奖励","q_desc":"描述"},
+"____excelName":{"q_name":"QT-七天狂欢-t_seven_day_carnival.xlsx"}
+}

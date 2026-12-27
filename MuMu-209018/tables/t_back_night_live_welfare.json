@@ -1,0 +1,5 @@
+{
+"1010000":{"q_id":1010000,"q_content":101,"q_reward_show":[[20770081,1,0],[20130021,1,0],[20410002,1,0],[20790068,1,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_content":"活动标识","q_reward_show":"奖励展示","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"大陆版本--回归之夜活动.xlsx"}
+}

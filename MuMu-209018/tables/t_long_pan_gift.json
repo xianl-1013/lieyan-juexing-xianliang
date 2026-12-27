@@ -1,0 +1,7 @@
+{
+"10001":{"q_id":10001,"q_long_pan_core_upgrade_level":55,"q_long_pan_core_break_level":1,"q_reward":[[448500004,1,0],[22210002,15,0],[22210001,200,0],[22070001,15,0],[21010048,1,0],[21090001,1288,0]],"q_name":"zphl_by_text_01","q_bqy":"zphl_btn_text_th1"},
+"10002":{"q_id":10002,"q_long_pan_core_upgrade_level":95,"q_long_pan_core_break_level":2,"q_reward":[[22200002,1,0],[20770123,2,0],[22210002,30,0],[22210001,450,0],[22070001,20,0],[21010049,1,0]],"q_name":"zphl_by_text_02","q_bqy":"zphl_btn_text_th2"},
+"10003":{"q_id":10003,"q_long_pan_core_upgrade_level":130,"q_long_pan_core_break_level":3,"q_reward":[[22200005,1,0],[448500004,2,0],[22210002,60,0],[22210001,1000,0],[22070001,30,0],[21010050,1,0]],"q_name":"zphl_by_text_03","q_bqy":"zphl_btn_text_th3"},
+"____filedDesc":{"q_id":"礼包id","q_long_pan_core_upgrade_level":"龙盘阵眼升级等级","q_long_pan_core_break_level":"龙盘阵眼突破等级","q_reward":"礼包奖励","q_name":"slogan","q_bqy":"标签页素材"},
+"____excelName":{"q_name":"龙盘礼包-t_long_pan_gift.xlsx"}
+}

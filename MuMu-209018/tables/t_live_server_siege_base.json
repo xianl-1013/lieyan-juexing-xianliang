@@ -1,0 +1,6 @@
+{
+"100110":{"q_id":100110,"q_round":1,"q_map_code":100010,"q_open_offset":600,"q_duration":600,"q_birth_points":[[66,58] ,[51,58]],"q_target_point":[72,79],"q_wave_interval":60,"q_final_boss_refresh":100010013,"q_final_drop_id":100103},
+"100120":{"q_id":100120,"q_round":2,"q_map_code":100010,"q_open_offset":1800,"q_duration":600,"q_birth_points":[[66,58] ,[51,58]],"q_target_point":[72,79],"q_wave_interval":60,"q_final_boss_refresh":100010014,"q_final_drop_id":100103},
+"____filedDesc":{"q_id":"id","q_round":"场次：1第一场，2第二场","q_map_code":"活动地图","q_open_offset":"开服后多少秒正式开启","q_duration":"单场持续秒数","q_birth_points":"怪物出生点[[x1,y1],[x2,y2],[x3,y3],[x4,y4]]","q_target_point":"怪物行进目标点[x,y]","q_wave_interval":"波次切换间隔，单位秒","q_final_boss_refresh":"最终BOSS的refreshId","q_final_drop_id":"最终BOSS参与者dropId"},
+"____excelName":{"q_name":"ZB-直播副本-怪物攻城.xlsx"}
+}

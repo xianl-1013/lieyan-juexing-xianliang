@@ -1,0 +1,9 @@
+{
+"1130001001":{"q_id":1130001001,"q_fixed_cost":[[23320001,40]],"q_choose_cost":[[474000500,1],[474100500,1],[474200500,1]],"q_need_weight":8000,"q_product":[[474000600,1]],"q_sort_id":1,"q_sup_type_name":"匠神矿藏","q_sub_type_name":"青铜神器","q_function":4,"q_show_item":[[[11,0,19],[40,0,508],[-9,0,5201,6,6]]]},
+"1130001002":{"q_id":1130001002,"q_fixed_cost":[[23320001,60]],"q_choose_cost":[[474300500,1],[474400500,1],[474500500,1]],"q_need_weight":8000,"q_product":[[474500600,1]],"q_sort_id":2,"q_sup_type_name":"匠神矿藏","q_sub_type_name":"青铜神器","q_function":4,"q_show_item":[[[11,0,19],[40,0,508],[-9,0,5202,6,6]]]},
+"1130001003":{"q_id":1130001003,"q_fixed_cost":[[23320001,100]],"q_choose_cost":[[474600500,1],[474700500,1],[474800500,1],[474900500,1]],"q_need_weight":8000,"q_product":[[474900600,1]],"q_sort_id":3,"q_sup_type_name":"匠神矿藏","q_sub_type_name":"青铜神器","q_function":4,"q_show_item":[[[11,0,19],[40,0,508],[-9,0,5203,6,6]]]},
+"1130002001":{"q_id":1130002001,"q_fixed_cost":[[23320101,5],[20020002,250000]],"q_product":[[23320001,1]],"q_sort_id":4,"q_sup_type_name":"匠神矿藏","q_sub_type_name":"神铸铜核","q_function":4,"q_show_item":[[[11,0,19],[40,0,508]]]},
+"1130002002":{"q_id":1130002002,"q_fixed_cost":[[21050006,15],[20020002,250000]],"q_product":[[23320001,1]],"q_sort_id":5,"q_sup_type_name":"匠神矿藏","q_sub_type_name":"神铸铜核","q_function":4,"q_show_item":[[[11,0,19],[40,0,508]]]},
+"____filedDesc":{"q_id":"合成ID","q_fixed_cost":"固定消耗的材料","q_choose_cost":"选择消耗的材料--矿石","q_need_weight":"矿石重量需求","q_product":"合成drop","q_sort_id":"排序","q_sup_type_name":"合成大类名称","q_sub_type_name":"合成子类名称","q_function":"显示在哪个界面(CompoundViewType展示界面类型：1公共合成界面)","q_show_item":"显示条件"},
+"____excelName":{"q_name":"神匠矿藏.xlsx"}
+}

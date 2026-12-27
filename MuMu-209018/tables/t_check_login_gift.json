@@ -1,0 +1,11 @@
+{
+"1":{"q_id":1,"q_item_code":21630001,"q_login_day":1,"q_reward":[[20100015,1]],"q_reward_client_desc":"累计登录1天：诛邪·屠龙刀*1"},
+"2":{"q_id":2,"q_item_code":21630001,"q_login_day":2,"q_reward":[[20020002,880000]],"q_reward_client_desc":"累计登录2天：钻石*880000"},
+"3":{"q_id":3,"q_item_code":21630001,"q_login_day":3,"q_reward":[[20020004,2000000]],"q_reward_client_desc":"累计登录3天：元宝*2000000"},
+"4":{"q_id":4,"q_item_code":21630001,"q_login_day":4,"q_reward":[[20020004,3000000]],"q_reward_client_desc":"累计登录4天：元宝*3000000"},
+"5":{"q_id":5,"q_item_code":21630001,"q_login_day":5,"q_reward":[[20020004,5000000]],"q_reward_client_desc":"累计登录5天：元宝*5000000"},
+"6":{"q_id":6,"q_item_code":21630001,"q_login_day":6,"q_reward":[[20020004,10000000]],"q_reward_client_desc":"累计登录6天：元宝*10000000"},
+"7":{"q_id":7,"q_item_code":21630001,"q_login_day":7,"q_reward":[[20020002,2880000]],"q_reward_client_desc":"累计登录7天：钻石*2880000"},
+"____filedDesc":{"q_id":"主键（无用）","q_item_code":"道具Code","q_login_day":"天数","q_reward":"奖励","q_reward_client_desc":"奖励描述"},
+"____excelName":{"q_name":"登录礼包-t_check_login_gift.xlsx"}
+}

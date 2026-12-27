@@ -1,0 +1,20 @@
+{
+"1":{"q_id":1,"q_system_type":1,"q_level":200,"q_attr":[[47,5000],[42,5000],[46,5000]],"q_skill_code":121010010,"q_icon":"jn_jueduifangyu_01","q_name":"绝境神御★"},
+"2":{"q_id":2,"q_system_type":1,"q_level":400,"q_attr":[[47,10000],[42,10000],[46,10000]],"q_skill_code":121010020,"q_icon":"jn_jueduifangyu_02","q_name":"绝境神御★★"},
+"3":{"q_id":3,"q_system_type":1,"q_level":800,"q_attr":[[47,20000],[42,20000],[46,20000]],"q_skill_code":121010030,"q_icon":"jn_jueduifangyu_03","q_name":"绝境神御★★★"},
+"4":{"q_id":4,"q_system_type":1,"q_level":1000,"q_attr":[[47,20000],[42,20000],[46,20000]],"q_skill_code":121010040,"q_icon":"jn_jueduifangyu_04","q_name":"绝境神御★★★★"},
+"5":{"q_id":5,"q_system_type":2,"q_level":200,"q_attr":[[42,5000],[43,5000],[44,5000],[45,5000]],"q_skill_code":123010010,"q_icon":"jn_jueduigongji_01","q_name":"弑仙无赦★"},
+"6":{"q_id":6,"q_system_type":2,"q_level":400,"q_attr":[[42,10000],[43,10000],[44,10000],[45,10000]],"q_skill_code":123010020,"q_icon":"jn_jueduigongji_02","q_name":"弑仙无赦★★"},
+"7":{"q_id":7,"q_system_type":2,"q_level":800,"q_attr":[[42,20000],[43,20000],[44,20000],[45,20000]],"q_skill_code":123010030,"q_icon":"jn_jueduigongji_03","q_name":"弑仙无赦★★★"},
+"8":{"q_id":8,"q_system_type":2,"q_level":1000,"q_attr":[[42,20000],[43,20000],[44,20000],[45,20000]],"q_skill_code":123010040,"q_icon":"jn_jueduigongji_04","q_name":"弑仙无赦★★★★"},
+"9":{"q_id":9,"q_system_type":3,"q_level":200,"q_attr":[[42,5000],[43,5000],[44,5000],[45,5000]],"q_skill_code":129010010,"q_icon":"jn_jueduifengli_01","q_name":"万刃归墟★"},
+"10":{"q_id":10,"q_system_type":3,"q_level":400,"q_attr":[[42,10000],[43,10000],[44,10000],[45,10000]],"q_skill_code":129010020,"q_icon":"jn_jueduifengli_02","q_name":"万刃归墟★★"},
+"11":{"q_id":11,"q_system_type":3,"q_level":800,"q_attr":[[42,20000],[43,20000],[44,20000],[45,20000]],"q_skill_code":129010030,"q_icon":"jn_jueduifengli_03","q_name":"万刃归墟★★★"},
+"12":{"q_id":12,"q_system_type":3,"q_level":1000,"q_attr":[[42,20000],[43,20000],[44,20000],[45,20000]],"q_skill_code":129010040,"q_icon":"jn_jueduifengli_04","q_name":"万刃归墟★★★★"},
+"13":{"q_id":13,"q_system_type":4,"q_level":200,"q_attr":[[25,2000]],"q_skill_code":0,"q_icon":"huoyantejie","q_name":"无量御劫★"},
+"14":{"q_id":14,"q_system_type":4,"q_level":400,"q_attr":[[25,3000]],"q_skill_code":0,"q_icon":"huoyantejie","q_name":"无量御劫★★"},
+"15":{"q_id":15,"q_system_type":4,"q_level":800,"q_attr":[[25,4000]],"q_skill_code":0,"q_icon":"huoyantejie","q_name":"无量御劫★★★"},
+"16":{"q_id":16,"q_system_type":4,"q_level":1000,"q_attr":[[25,5000],[40,10000]],"q_skill_code":0,"q_icon":"huoyantejie","q_name":"无量御劫★★★★"},
+"____filedDesc":{"q_id":"ID","q_system_type":"系统类型 1是绝对@坚，2是绝对@利，3是绝对@锋，4是绝对@固","q_level":"等级限制","q_attr":"属性","q_skill_code":"技能Code","q_icon":"界面图标","q_name":"名字"},
+"____excelName":{"q_name":"A-绝对加成.xlsx"}
+}

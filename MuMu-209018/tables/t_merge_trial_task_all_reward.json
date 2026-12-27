@@ -1,0 +1,15 @@
+{
+"1":{"q_id":1,"q_content":100,"q_reward":[[21220001,1888,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"2":{"q_id":2,"q_content":101,"q_reward":[[21220001,1888,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"3":{"q_id":3,"q_content":102,"q_reward":[[21220001,1888,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"4":{"q_id":4,"q_content":103,"q_reward":[[21220001,1888,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"5":{"q_id":5,"q_content":104,"q_reward":[[21220001,1888,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"6":{"q_id":6,"q_content":105,"q_reward":[[21220001,1888,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"7":{"q_id":7,"q_content":201,"q_reward":[[21220001,1288,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"8":{"q_id":8,"q_content":202,"q_reward":[[21220001,1288,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"9":{"q_id":9,"q_content":203,"q_reward":[[21220001,1288,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"10":{"q_id":10,"q_content":204,"q_reward":[[21220001,1288,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"11":{"q_id":11,"q_content":304,"q_reward":[[21220001,1288,0]],"q_min_open_day":0,"q_max_open_day":9999},
+"____filedDesc":{"q_id":"唯一索引","q_content":"活动content","q_reward":"奖励内容","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"大陆版本-合服活动-上古宝库.xlsx"}
+}

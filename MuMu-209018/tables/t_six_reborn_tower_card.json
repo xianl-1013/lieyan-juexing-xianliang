@@ -1,0 +1,11 @@
+{
+"1":{"q_id":1,"q_quality":1,"q_effect1":221,"q_effect2":222},
+"2":{"q_id":2,"q_quality":2,"q_effect1":223,"q_effect2":224},
+"3":{"q_id":3,"q_quality":3,"q_effect1":225,"q_effect2":226},
+"4":{"q_id":4,"q_quality":4,"q_effect1":227,"q_effect2":228},
+"5":{"q_id":5,"q_quality":5,"q_effect1":232,"q_effect2":233},
+"6":{"q_id":6,"q_quality":6,"q_effect1":229,"q_effect2":230},
+"7":{"q_id":7,"q_quality":7,"q_effect1":233,"q_effect2":234},
+"____filedDesc":{"q_id": "流派ID", "q_quality": "卡片品质", "q_effect1": "卡片入场特效", "q_effect2": "卡片待机特效"},
+"____excelName":{"q_name":"LD-六道轮回塔-t_six_reborn_tower.xlsx"}
+}

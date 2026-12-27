@@ -1,0 +1,14 @@
+{
+"11":{"q_id":11,"q_content":101,"q_rank":1,"q_reward":[[21260033,1,0],[20020002,20000000,0],[20380003,2000,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":15000000},
+"12":{"q_id":12,"q_content":101,"q_rank":2,"q_reward":[[20020002,20000000,0],[20380003,1500,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":12000000},
+"13":{"q_id":13,"q_content":101,"q_rank":3,"q_reward":[[20020002,15000000,0],[20380003,1200,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":10000000},
+"14":{"q_id":14,"q_content":101,"q_rank":4,"q_reward":[[20020002,10000000,0],[20380003,1000,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":7000000},
+"15":{"q_id":15,"q_content":101,"q_rank":5,"q_reward":[[20020002,5000000,0],[20380003,800,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":5000000},
+"16":{"q_id":16,"q_content":101,"q_rank":6,"q_reward":[[20020002,5000000,0],[20380003,600,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":1000000},
+"17":{"q_id":17,"q_content":101,"q_rank":7,"q_reward":[[20020002,5000000,0],[20380003,400,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":1000000},
+"18":{"q_id":18,"q_content":101,"q_rank":8,"q_reward":[[20020002,2000000,0],[20380003,300,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":1000000},
+"19":{"q_id":19,"q_content":101,"q_rank":9,"q_reward":[[20020002,2000000,0],[20380003,200,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":1000000},
+"20":{"q_id":20,"q_content":101,"q_rank":10,"q_reward":[[20020002,2000000,0],[20380003,200,0]],"q_min_open_day":0,"q_max_open_day":9999,"q_rank_condition_recharge_num":1000000},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_content":"活动content","q_rank":"排名","q_reward":"奖励内容","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数","q_rank_condition_recharge_num":"上榜条件充值金额"},
+"____excelName":{"q_name":"大陆版本--魂环活动.xlsx"}
+}

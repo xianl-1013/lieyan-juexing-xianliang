@@ -1,0 +1,6 @@
+{
+"1":{"q_id":1,"q_type":1,"q_day_open":1,"q_day_end":3,"q_task":[7,6,2,3],"q_task_desc":[["虎卫达标","sbzn_icon_btn_06"],["羽翼达标","sbzn_icon_btn_08"],["青龙达标","sbzn_icon_btn_01"],["白虎达标","sbzn_icon_btn_02"]],"q_reward":[[402205800,1,0]],"q_model":[114,97,0.9],"q_type_icon":["神兵达标","zjm_icon_sanrdb"],"q_type_title":[1039106,1039107]},
+"2":{"q_id":2,"q_type":2,"q_day_open":4,"q_day_end":7,"q_task":[4,5,8,9],"q_task_desc":[["朱雀达标","sbzn_icon_btn_03"],["玄武达标","sbzn_icon_btn_04"],["鹰卫达标","sbzn_icon_btn_05"],["鹿卫达标","sbzn_icon_btn_07"]],"q_reward":[[402105800,1,0]],"q_model":[0,280,1.2],"q_type_icon":["神甲达标","zjm_icon_sjdb"],"q_type_title":[1039111,1039112]},
+"____filedDesc":{"q_id":"唯一索引","q_type":"活动类型","q_day_open":"开服几天开启","q_day_end":"开服几天关闭","q_task":"任务(对应达标豪礼的q_type)\n=达标豪礼主题","q_task_desc":"目标描述+目标icon","q_reward":"奖励","q_model":"展示序列帧X轴+Y轴+缩放大小","q_type_icon":"[主题名字,主界面icon]","q_type_title":"[标题美术字出现动态，标题美术字待机动态]"},
+"____excelName":{"q_name":"开服活动.xlsx"}
+}

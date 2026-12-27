@@ -1,0 +1,21 @@
+{
+"1":{"q_id":1,"q_buy_type":1,"q_guard_type":1,"q_buy_time":1,"q_priority":7,"q_reward":[[20160001,1,0]],"q_cost":[[20020001,3888,0]],"q_res":84,"q_text":["hwjngm_text_hw_sd01","hwjngm_text_hw_sd01a"]},
+"2":{"q_id":2,"q_buy_type":1,"q_guard_type":1,"q_buy_time":2,"q_priority":8,"q_reward":[[20160002,1,0]],"q_cost":[[20020001,5888,0]],"q_res":85,"q_text":["hwjngm_text_hw_sd02","hwjngm_text_hw_sd02a"]},
+"3":{"q_id":3,"q_buy_type":1,"q_guard_type":1,"q_buy_time":3,"q_priority":14,"q_reward":[[20160003,1,0]],"q_cost":[[20020001,8888,0]],"q_res":86,"q_text":["hwjngm_text_hw_sd03","hwjngm_text_hw_sd03a"]},
+"16":{"q_id":16,"q_buy_type":1,"q_guard_type":1,"q_buy_time":4,"q_priority":17,"q_reward":[[20160004,1,0]],"q_cost":[[20020001,18888,0]],"q_res":86,"q_text":["hwjngm_text_hw_sd04","hwjngm_text_hw_sd04a"]},
+"4":{"q_id":4,"q_buy_type":2,"q_guard_type":2,"q_buy_time":1,"q_priority":1,"q_reward":[[20160021,1,0]],"q_cost":[[20020001,3888,0]],"q_res":87,"q_text":["hwjngm_text_yw_qg01","hwjngm_text_yw_qg01a"]},
+"5":{"q_id":5,"q_buy_type":2,"q_guard_type":2,"q_buy_time":2,"q_priority":2,"q_reward":[[20160022,1,0]],"q_cost":[[20020001,8888,0]],"q_res":74,"q_text":["hwjngm_text_yw_qg02","hwjngm_text_yw_qg02a"]},
+"6":{"q_id":6,"q_buy_type":2,"q_guard_type":2,"q_buy_time":3,"q_priority":11,"q_reward":[[20160023,1,0]],"q_cost":[[20020001,16888,0]],"q_res":88,"q_text":["hwjngm_text_yw_qg03","hwjngm_text_yw_qg03a"]},
+"7":{"q_id":7,"q_buy_type":3,"q_guard_type":2,"q_buy_time":1,"q_priority":3,"q_reward":[[20160026,1,0]],"q_cost":[[20020001,3888,0]],"q_res":89,"q_text":["hwjngm_text_yw_gs01","hwjngm_text_yw_gs01a"]},
+"8":{"q_id":8,"q_buy_type":3,"q_guard_type":2,"q_buy_time":2,"q_priority":4,"q_reward":[[20160027,1,0]],"q_cost":[[20020001,8888,0]],"q_res":90,"q_text":["hwjngm_text_yw_gs02","hwjngm_text_yw_gs02a"]},
+"9":{"q_id":9,"q_buy_type":3,"q_guard_type":2,"q_buy_time":3,"q_priority":12,"q_reward":[[20160028,1,0]],"q_cost":[[20020001,16888,0]],"q_res":76,"q_text":["hwjngm_text_yw_gs03","hwjngm_text_yw_gs03a"]},
+"10":{"q_id":10,"q_buy_type":4,"q_guard_type":3,"q_buy_time":1,"q_priority":9,"q_reward":[[20160041,1,0]],"q_cost":[[20020001,3888,0]],"q_res":82,"q_text":["hwjngm_text_huwei_zl01","hwjngm_text_huwei_zl01a"]},
+"11":{"q_id":11,"q_buy_type":4,"q_guard_type":3,"q_buy_time":2,"q_priority":10,"q_reward":[[20160042,1,0]],"q_cost":[[20020001,8888,0]],"q_res":83,"q_text":["hwjngm_text_huwei_zl02","hwjngm_text_huwei_zl02a"]},
+"12":{"q_id":12,"q_buy_type":4,"q_guard_type":3,"q_buy_time":3,"q_priority":15,"q_reward":[[20160043,1,0]],"q_cost":[[20020001,16888,0]],"q_res":75,"q_text":["hwjngm_text_huwei_zl03","hwjngm_text_huwei_zl03a"]},
+"13":{"q_id":13,"q_buy_type":5,"q_guard_type":3,"q_buy_time":1,"q_priority":5,"q_reward":[[20160046,1,0]],"q_cost":[[20020001,3888,0]],"q_res":91,"q_text":["hwjngm_text_huwei_zf01","hwjngm_text_huwei_zf01a"]},
+"14":{"q_id":14,"q_buy_type":5,"q_guard_type":3,"q_buy_time":2,"q_priority":6,"q_reward":[[20160047,1,0]],"q_cost":[[20020001,8888,0]],"q_res":92,"q_text":["hwjngm_text_huwei_zf02","hwjngm_text_huwei_zf02a"]},
+"15":{"q_id":15,"q_buy_type":5,"q_guard_type":3,"q_buy_time":3,"q_priority":13,"q_reward":[[20160048,1,0]],"q_cost":[[20020001,16888,0]],"q_res":93,"q_text":["hwjngm_text_huwei_zf03","hwjngm_text_huwei_zf03a"]},
+"17":{"q_id":17,"q_buy_type":5,"q_guard_type":3,"q_buy_time":4,"q_priority":16,"q_reward":[[20160049,1,0]],"q_cost":[[20020001,28888,0]],"q_res":93,"q_text":["hwjngm_text_huwei_zf04","hwjngm_text_huwei_zf04a"]},
+"____filedDesc":{"q_id":"唯一索引","q_buy_type":"购买类型（1 虎卫，2鹰卫技能书1，3鹰卫技能书2，4鹿卫技能书1，5鹿卫技能书2）","q_guard_type":"护卫类型1 \n(虎卫，2鹰卫，3鹿卫）","q_buy_time":"购买次数","q_priority":"推送优先级","q_reward":"奖励","q_cost":"消耗","q_res":"显示内观","q_text":"显示标语"},
+"____excelName":{"q_name":"霸服大礼.xlsx"}
+}

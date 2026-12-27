@@ -1,0 +1,12 @@
+{
+"1":{"q_id":1,"q_min_rank":1,"q_max_rank":1,"q_min_season":1,"q_max_season":999,"q_reward":[[20790124,12],[21930002,80],[21940001,80],[20790116,9],[20020035,5000],[21010020,5]],"q_title":"xzsjl_text_dyim","q_auction_drop_id":0},
+"2":{"q_id":2,"q_min_rank":2,"q_max_rank":2,"q_min_season":1,"q_max_season":999,"q_reward":[[20790124,10],[21930002,70],[21940001,70],[20790116,8],[20020035,4500],[21010020,4]],"q_title":"xzsjl_text_derm","q_auction_drop_id":0},
+"3":{"q_id":3,"q_min_rank":3,"q_max_rank":3,"q_min_season":1,"q_max_season":999,"q_reward":[[20790124,10],[21930002,70],[21940001,70],[20790116,8],[20020035,4500],[21010020,4]],"q_title":"xzsjl_text_dsanm","q_auction_drop_id":0},
+"4":{"q_id":4,"q_min_rank":4,"q_max_rank":4,"q_min_season":1,"q_max_season":999,"q_reward":[[20790124,9],[21930002,60],[21940001,60],[20790116,7],[20020035,4000],[21010020,3]],"q_title":"xzsjl_text_dsim","q_auction_drop_id":0},
+"5":{"q_id":5,"q_min_rank":5,"q_max_rank":5,"q_min_season":1,"q_max_season":999,"q_reward":[[20790124,9],[21930002,60],[21940001,60],[20790116,7],[20020035,4000],[21010020,3]],"q_title":"xzsjl_text_dwum","q_auction_drop_id":0},
+"6":{"q_id":6,"q_min_rank":6,"q_max_rank":6,"q_min_season":1,"q_max_season":999,"q_reward":[[20790124,8],[21930002,50],[21940001,50],[20790116,6],[20020035,3600],[21010020,3]],"q_title":"xzsjl_text_dlium","q_auction_drop_id":0},
+"7":{"q_id":7,"q_min_rank":7,"q_max_rank":7,"q_min_season":1,"q_max_season":999,"q_reward":[[20790124,8],[21930002,50],[21940001,50],[20790116,6],[20020035,3600],[21010020,3]],"q_title":"xzsjl_text_dqim","q_auction_drop_id":0},
+"8":{"q_id":8,"q_min_rank":8,"q_max_rank":8,"q_min_season":1,"q_max_season":999,"q_reward":[[20790124,8],[21930002,50],[21940001,50],[20790116,6],[20020035,3600],[21010020,3]],"q_title":"xzsjl_text_dbam","q_auction_drop_id":0},
+"____filedDesc":{"q_id":"id","q_min_rank":"最小排名","q_max_rank":"最大排名","q_min_season":"最小赛季","q_max_season":"最大赛季","q_reward":"奖励","q_title":"奖励抬头文字素材","q_auction_drop_id":"拍卖掉落id","q_auction_show":"拍卖j奖励展示"},
+"____excelName":{"q_name":"B-百服大战t_server_war_base.json.xlsx"}
+}

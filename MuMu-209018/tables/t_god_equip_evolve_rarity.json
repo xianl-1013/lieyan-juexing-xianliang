@@ -1,0 +1,9 @@
+{
+"1010":{"q_id":1010,"q_equip_fight_score_min":850000,"q_equip_fight_score_max":999999,"q_fight_score_icon":"sjdz_text_c"},
+"1020":{"q_id":1020,"q_equip_fight_score_min":1000000,"q_equip_fight_score_max":1499999,"q_fight_score_icon":"sjdz_text_b"},
+"1030":{"q_id":1030,"q_equip_fight_score_min":1500000,"q_equip_fight_score_max":1999999,"q_fight_score_icon":"sjdz_text_a"},
+"1040":{"q_id":1040,"q_equip_fight_score_min":2000000,"q_equip_fight_score_max":2999999,"q_fight_score_icon":"sjdz_text_s"},
+"1050":{"q_id":1050,"q_equip_fight_score_min":3000000,"q_equip_fight_score_max":9999999999,"q_fight_score_icon":"sjdz_text_ss"},
+"____filedDesc":{"q_id":"ID，不能随意改","q_equip_fight_score_min":"神器战力最低","q_equip_fight_score_max":"神器战力最高","q_fight_score_icon":"稀有度配素材名字"},
+"____excelName":{"q_name":"SQ-神器装备进化-t_god_equip_evolve.xlsx"}
+}

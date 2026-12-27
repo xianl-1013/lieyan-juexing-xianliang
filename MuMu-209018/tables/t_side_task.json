@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_type":2,"q_name":"加入行会","q_desc":"<size=17><color=#FFE4B5>加入任意行会</color></size>","q_chapter_task":1230,"q_targets":[[21,1]],"q_prize":[[20010025,1]],"q_showitem":[[20010025,1]]},
+"____filedDesc":{"q_id":"任务唯一id","q_type":"任务类型","q_pre_task":"前置任务","q_name":"任务名称","q_desc":"任务描述","q_chapter_task":"需要完成主线","q_side_task":"需要完成支线","q_role_level":"需要人物等级","q_open_days_after":"开服生效N天后开始","q_targets":"任务目标(咨询程序)","q_prize":"任务奖励，格式[[道具ID,道具数量,是否绑定,过期时间,职业]]","q_gid":"引导id","q_recom":"前端推荐","q_showitem":"任务奖励显示格式[[道具ID,道具数量,是否绑定,过期时间,职业]]","q_location_to":"任务接取后传送的地图 [[地图ID|X坐标|Y坐标]|[地图ID|X坐标|Y坐标]|[地图ID|X坐标|Y坐标]]","q_hyperlink":"点击这个任务执行的超链接"},
+"____excelName":{"q_name":"R-任务-支线.xlsx"}
+}

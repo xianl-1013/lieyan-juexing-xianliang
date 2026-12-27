@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_type":1,"q_page_name":"东斗·窥智之瞳​","q_recharge":10001,"q_max_level":100,"q_submit_code":[21820104,21820103,21820102,21820101],"q_rate":5000,"q_cost":[[20020001,100000]],"q_attr":[[42,66600]],"q_point":360},
+"2":{"q_id":2,"q_type":2,"q_page_name":"南斗·渊劫巨螯","q_recharge":10002,"q_max_level":100,"q_submit_code":[21820204,21820203,21820202,21820201],"q_rate":5000,"q_cost":[[20020001,300000]],"q_attr":[[155,8800]],"q_point":360},
+"3":{"q_id":3,"q_type":3,"q_page_name":"西斗·吞星骸魔","q_recharge":10003,"q_max_level":100,"q_submit_code":[21820304,21820303,21820302,21820301],"q_rate":5000,"q_cost":[[20020001,600000]],"q_attr":[[43,88800],[44,88800],[45,88800]],"q_point":360},
+"4":{"q_id":4,"q_type":4,"q_page_name":"北斗·次元主宰","q_recharge":10004,"q_max_level":100,"q_submit_code":[21820404,21820403,21820402,21820401],"q_rate":5000,"q_cost":[[20020001,1200000]],"q_attr":[[31,100]],"q_point":360},
+"____filedDesc":{"q_id":"ID，不能随意改","q_type":"类型(重置0 东1 南2 西3 北4)","q_page_name":"二级分页名称","q_recharge":"重置次数付费ID","q_max_level":"最大等级","q_submit_code":"可提交的Code","q_rate":"显示概率","q_cost":"消耗","q_attr":"额外属性","q_point":"属性达成需求点数"},
+"____excelName":{"q_name":"XC-星辰阁-t_star_pavilion_up.xlsx"}
+}

@@ -1,0 +1,6 @@
+{
+"1":{"q_id":1,"min_merge_times":0,"max_merge_times":999,"min_merge_open_day":1,"max_merge_open_day":1,"refresh_id":1506010001},
+"2":{"q_id":2,"min_merge_times":0,"max_merge_times":999,"min_merge_open_day":2,"max_merge_open_day":9999,"refresh_id":1506010001},
+"____filedDesc":{"q_id":"id","min_merge_times":"合服最小次数","max_merge_times":"合服最大次数","min_merge_open_day":"开服最小天数","max_merge_open_day":"开服最大天数","refresh_id":"怪物refreshId"},
+"____excelName":{"q_name":"Q-全民BOSSt_global_boss.xlsx"}
+}

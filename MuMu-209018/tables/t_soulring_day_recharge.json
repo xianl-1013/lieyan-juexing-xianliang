@@ -1,0 +1,12 @@
+{
+"100100":{"q_id":100100,"q_content":101,"q_type":1,"q_recharge":30000,"q_reward":[20640001,588,0],"q_desc_word":"{@}连充3天大奖","q_title_art":["zclc_text_rcwy","zclc_text_rcwy"],"q_desc_art":"zclc_text_bt_03","q_min_open_day":0,"q_max_open_day":999},
+"100110":{"q_id":100110,"q_content":101,"q_type":2,"q_recharge":30000,"q_day":1,"q_reward":[[21170001,1,0],[21160001,1,0],[20020002,1880000,0]],"q_desc_word":"累计{@}/1天真充","q_min_open_day":0,"q_max_open_day":999},
+"100120":{"q_id":100120,"q_content":101,"q_type":2,"q_recharge":30000,"q_day":2,"q_reward":[[21170001,1,0],[21160001,1,0],[20020002,1880000,0]],"q_desc_word":"累计{@}/2天真充","q_min_open_day":0,"q_max_open_day":999},
+"100130":{"q_id":100130,"q_content":101,"q_type":2,"q_recharge":30000,"q_day":3,"q_reward":[[20640001,588,0],[21170001,1,0],[21160001,1,0],[20020002,1880000,0]],"q_desc_word":"累计{@}/3天真充","q_min_open_day":0,"q_max_open_day":999},
+"100140":{"q_id":100140,"q_content":101,"q_type":1,"q_recharge":98000,"q_reward":[20770025,1,0],"q_desc_word":"{@}连充3天大奖","q_title_art":["zclc_text_wsjs","zclc_text_wsjs"],"q_desc_art":"zclc_text_bt_02","q_min_open_day":0,"q_max_open_day":999},
+"100150":{"q_id":100150,"q_content":101,"q_type":2,"q_recharge":98000,"q_day":1,"q_reward":[[21420001,450,0],[21370001,5,0],[21370002,20,0]],"q_desc_word":"累计{@}/1天真充","q_min_open_day":0,"q_max_open_day":999},
+"100160":{"q_id":100160,"q_content":101,"q_type":2,"q_recharge":98000,"q_day":2,"q_reward":[[21420001,450,0],[21370001,5,0],[21370002,20,0]],"q_desc_word":"累计{@}/2天真充","q_min_open_day":0,"q_max_open_day":999},
+"100170":{"q_id":100170,"q_content":101,"q_type":2,"q_recharge":98000,"q_day":3,"q_reward":[[20770025,1,0],[21420001,450,0],[21370001,5,0],[21370002,20,0]],"q_desc_word":"累计{@}/3天真充","q_min_open_day":0,"q_max_open_day":999},
+"____filedDesc":{"q_id":"ID，不能随意改","q_content":"活动content","q_type":"类型 1通用配置描述美术素材 \n2奖励配置","q_recharge":"档位(钻石)","q_day":"累充天数","q_reward":"奖励","q_desc_word":"档位描述\ntype2描述尾部还要拼接数值美术素材\n{@}为程序读取，x元","q_title_art":"标签页美术字素材\n[未选中素材，选中素材]","q_desc_art":"标语美术字素材","q_min_open_day":"最小开服天数","q_max_open_day":"最大开服天数"},
+"____excelName":{"q_name":"大陆版本--魂环活动.xlsx"}
+}

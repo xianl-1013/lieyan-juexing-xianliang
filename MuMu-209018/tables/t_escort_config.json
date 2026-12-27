@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"one_active_mill":600000,"collect_num":3,"base_score":"[1,10000][2,10000][3,10000][4,10000][5,10000][6,10000][7,10000]","kill_score":40,"help_kill_score_atk":10,"help_kill_score_def":10,"kill_robber_score":15,"goods_num1":15,"goods_score1":40,"goods_title1":1000,"goods_num2":90,"goods_score2":20,"goods_title2":1001,"birth_point_def":"12,112","birth_point_atk":"12,112","def_taotal_score":500,"atk_taotal_score":500,"high_goods_total_count":3},
+"____filedDesc":{"q_id":"ID","one_active_mill":"每场活动时间","collect_num":"每场活动可采集次数","base_score":"基础积分[星期x,分数]","kill_score":"击杀积分","help_kill_score_atk":"攻方击杀助攻分","help_kill_score_def":"守方击杀助攻分","kill_robber_score":"守方击杀山贼分数","goods_num1":"高级货物数量","goods_score1":"高级货物积分","goods_title1":"高级货物采集物id","goods_num2":"低级货物数量","goods_score2":"低级货物积分","goods_title2":"低级货物采集物id","birth_point_def":"镖师出生点","birth_point_atk":"响马出生点","def_taotal_score":"防守个人总积分（展示）","atk_taotal_score":"攻击个人总积分（展示）","high_goods_total_count":"高级货物总次数（展示）"},
+"____excelName":{"q_name":"E-跨服运镖-t_escort_config.xlsx"}
+}

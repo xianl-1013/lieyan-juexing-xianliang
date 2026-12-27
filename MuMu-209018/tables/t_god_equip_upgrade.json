@@ -1,0 +1,5 @@
+{
+"1":{"q_id":1,"q_equip_id":1,"q_upgrade_equip_id":2,"q_cost_item":[[20110197,1]],"q_currency_cost":1,"q_limit_rein":1},
+"____filedDesc":{"q_id":"配置唯一id","q_equip_id":"升阶装备","q_upgrade_equip_id":"升阶后装备","q_cost_item":"消耗道具","q_currency_cost":"消耗元宝","q_limit_rein":"转生限制"},
+"____excelName":{"q_name":"G-神装.xlsx"}
+}

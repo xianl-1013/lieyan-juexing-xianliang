@@ -1,0 +1,20 @@
+{
+"100":{"q_id":100,"q_time":9999,"q_min_day":1,"q_max_day":9999},
+"110":{"q_id":110,"q_time":9999,"q_min_day":1,"q_max_day":9999},
+"120":{"q_id":120,"q_time":9999,"q_min_day":1,"q_max_day":9999},
+"130":{"q_id":130,"q_time":9999,"q_min_day":1,"q_max_day":9999},
+"140":{"q_id":140,"q_time":9999,"q_min_day":1,"q_max_day":9999},
+"150":{"q_id":150,"q_time":9999,"q_min_day":1,"q_max_day":9999},
+"160":{"q_id":160,"q_reward_sign":1010,"q_points_goal":100,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999,"q_desc":"     <outline color=#000000 width=1>击杀指定BOSS可获得积分，每日重置积分和领取次数<br/>等级BOSS得<color=#3ce50e>10</color>分  红包BOSS得<color=#3ce50e>20</color>分  境界BOSS得<color=#3ce50e>30</color>分  <br/>异兽BOSS得<color=#3ce50e>30</color>分  体力BOSS得<color=#3ce50e>50</color>分  斗气BOSS得<color=#3ce50e>100</color>分</outline>","q_desc_ex":"     <outline color=#000000 width=1>击杀指定BOSS可获得积分，每日重置积分和领取次数<br/>等级BOSS得<color=#3ce50e>10</color>分  红包BOSS得<color=#3ce50e>20</color>分  神魔/境界BOSS得<color=#3ce50e>30</color>分  <br/>异兽BOSS得<color=#3ce50e>30</color>分  体力BOSS得<color=#3ce50e>50</color>分  斗气BOSS得<color=#3ce50e>100</color>分</outline>"},
+"170":{"q_id":170,"q_reward_sign":1020,"q_points_goal":200,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"180":{"q_id":180,"q_reward_sign":1030,"q_points_goal":300,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"190":{"q_id":190,"q_reward_sign":1040,"q_points_goal":400,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"200":{"q_id":200,"q_reward_sign":1050,"q_points_goal":500,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"210":{"q_id":210,"q_reward_sign":1060,"q_points_goal":600,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"220":{"q_id":220,"q_reward_sign":1070,"q_points_goal":700,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"230":{"q_id":230,"q_reward_sign":1080,"q_points_goal":800,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"240":{"q_id":240,"q_reward_sign":1090,"q_points_goal":900,"q_reward":[[23050001,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"250":{"q_id":250,"q_reward_sign":1100,"q_points_goal":1000,"q_reward":[[23050002,1,0],[20010015,1,0]],"q_min_day":1,"q_max_day":9999},
+"____filedDesc":{"q_id":"唯一索引（无用）","q_time":"击杀指定BOSS每日次数上限","q_reward_sign":"奖励标识--用来记录","q_points_goal":"积分目标","q_reward":"奖励内容","q_min_day":"最小天数","q_max_day":"最大天数","q_desc":"规则描述","q_desc_ex":"规则描述2（带神魔）"},
+"____excelName":{"q_name":"百亿补贴.xlsx"}
+}

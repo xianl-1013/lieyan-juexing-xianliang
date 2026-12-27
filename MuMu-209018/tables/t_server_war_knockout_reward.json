@@ -1,0 +1,14 @@
+{
+"1":{"q_id":1,"q_type":1,"q_rank_name":"冠军","q_min_rank":1,"q_max_rank":1,"q_min_season":1,"q_max_season":999,"q_rate":1200,"q_item":20211001,"q_title":"sssjl_text_tbguanjun"},
+"2":{"q_id":2,"q_type":1,"q_rank_name":"亚军","q_min_rank":2,"q_max_rank":2,"q_min_season":1,"q_max_season":999,"q_rate":900,"q_item":20211001,"q_title":"sssjl_text_tbyajun"},
+"3":{"q_id":3,"q_type":1,"q_rank_name":"四强","q_min_rank":3,"q_max_rank":4,"q_min_season":1,"q_max_season":999,"q_rate":600,"q_item":20211001,"q_title":"sssjl_text_tbsiqiang"},
+"4":{"q_id":4,"q_type":1,"q_rank_name":"八强","q_min_rank":5,"q_max_rank":8,"q_min_season":1,"q_max_season":999,"q_rate":400,"q_item":20211001,"q_title":"sssjl_textt_dbaq"},
+"5":{"q_id":5,"q_type":1,"q_rank_name":"十六强","q_min_rank":9,"q_max_rank":16,"q_min_season":1,"q_max_season":999,"q_rate":300,"q_item":20211001,"q_title":"sssjl_text_tbshiliuqiang"},
+"6":{"q_id":6,"q_type":2,"q_rank_name":"冠军","q_min_rank":1,"q_max_rank":1,"q_min_season":1,"q_max_season":999,"q_rate":350,"q_item":20211001,"q_title":"sssjl_text_dbguanjun"},
+"7":{"q_id":7,"q_type":2,"q_rank_name":"亚军","q_min_rank":2,"q_max_rank":2,"q_min_season":1,"q_max_season":999,"q_rate":290,"q_item":20211001,"q_title":"sssjl_text_dbyajun"},
+"8":{"q_id":8,"q_type":2,"q_rank_name":"四强","q_min_rank":3,"q_max_rank":4,"q_min_season":1,"q_max_season":999,"q_rate":230,"q_item":20211001,"q_title":"sssjl_text_dbsiq"},
+"9":{"q_id":9,"q_type":2,"q_rank_name":"八强","q_min_rank":5,"q_max_rank":8,"q_min_season":1,"q_max_season":999,"q_rate":160,"q_item":20211001,"q_title":"sssjl_text_dbbaq"},
+"10":{"q_id":10,"q_type":2,"q_rank_name":"十六强","q_min_rank":9,"q_max_rank":16,"q_min_season":1,"q_max_season":999,"q_rate":120,"q_item":20211001,"q_title":"sssjl_text_dbshiliuq"},
+"____filedDesc":{"q_id":"id","q_type":"类型(1天榜 2地榜)","q_rank_name":"排名代入名字（邮件用到）","q_min_rank":"最小排名","q_max_rank":"最大排名","q_min_season":"最小赛季","q_max_season":"最大赛季","q_rate":"瓜分比例万分比","q_item":"奖池展示道具","q_title":"奖励抬头文字素材"},
+"____excelName":{"q_name":"B-百服大战t_server_war_base.json.xlsx"}
+}

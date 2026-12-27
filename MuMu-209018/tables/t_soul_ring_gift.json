@@ -1,0 +1,10 @@
+{
+"1001":{"q_id":1001,"q_order":1001,"q_order_time":1,"q_item":[[21050001,10,0],[21050002,10,0],[21050003,10,0]],"q_currency_type":1,"q_current_price":0,"q_original_price":388,"q_sort":100,"q_page_res":[[1,"czlb_text_mflb"],[2,"czlb_text_mflb"],[3,"czlb_text_mflb"]]},
+"1002":{"q_id":1002,"q_order":1002,"q_order_time":3,"q_item":[[21120015,1,0],[20020002,1000,0],[21050001,50,0],[21050002,50,0]],"q_currency_type":1,"q_current_price":1888,"q_original_price":2888,"q_sort":110,"q_page_res":[[1,"czlb_text_mjlb"],[2,"czlb_text_mjlb"],[3,"czlb_text_mjlb"]]},
+"1003":{"q_id":1003,"q_order":1003,"q_order_time":3,"q_item":[[21120016,1,0],[20020002,1000,0],[21050001,100,0],[21050003,100,0]],"q_currency_type":1,"q_current_price":3888,"q_original_price":5888,"q_sort":120,"q_page_res":[[1,"czlb_text_mjdl"],[2,"czlb_text_mjdl"],[3,"czlb_text_mjdl"]]},
+"1004":{"q_id":1004,"q_order":1004,"q_order_time":2,"q_item":[[21120017,1,0],[20020002,1000,0],[21050002,100,0],[21050003,100,0]],"q_currency_type":1,"q_current_price":6888,"q_original_price":8888,"q_sort":130,"q_page_res":[[1,"czlb_text_mjhl"],[2,"czlb_text_mjhl"],[3,"czlb_text_mjhl"]]},
+"1005":{"q_id":1005,"q_order":1005,"q_order_time":1,"q_item":[[21120018,1,0],[20020002,1000,0],[21050002,100,0],[21050003,100,0]],"q_currency_type":1,"q_current_price":8888,"q_original_price":10888,"q_sort":140,"q_page_res":[[1,"czlb_text_yshl"],[2,"kflb_text_fhhg"],[3,"czlb_text_xwhg"]]},
+"1006":{"q_id":1006,"q_order":1006,"q_order_time":1,"q_item":[[21120019,1,0],[20020002,1000,0],[21050002,100,0],[21050003,100,0]],"q_currency_type":1,"q_current_price":18888,"q_original_price":28888,"q_sort":150,"q_page_res":[[1,"kflb_text_ylhg"],[2,"kflb_text_ylhg"],[3,"kflb_text_ylhg"]]},
+"____filedDesc":{"q_id":"唯一索引","q_order":"商品ID\n（用来记录的ID）","q_order_time":"可限购次数","q_item":"商品","q_currency_type":"货币类型","q_current_price":"现价","q_original_price":"原阶","q_sort":"排序 ID越少越靠前","q_page_res":"名称资源分职业显示\n[[1,\"aaa\"],[2,\"bbb\"],[[1,\"aaa\"]]"},
+"____excelName":{"q_name":"魂环活动.xlsx"}
+}

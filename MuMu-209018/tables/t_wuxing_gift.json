@@ -1,0 +1,15 @@
+{
+"1":{"q_id":1,"q_type":1,"q_product_id":1,"q_cost":[[20020002,20000]],"q_content":[[21010010,1,0],[21050001,20,0],[21050002,20,0],[21050003,20,0]],"q_title":"消耗<color=#3CE50E>20000钻石</color>，赠送<color=#3CE50E>1</color>次抽奖次数"},
+"2":{"q_id":2,"q_type":2,"q_product_id":10001,"q_content":[[21010020,1,0],[21050001,60,0],[21050002,60,0],[21050003,60,0]],"q_title":"充值<color=#3CE50E>{@}</color>，赠送<color=#3CE50E>1</color>次抽奖次数"},
+"3":{"q_id":3,"q_type":2,"q_product_id":10002,"q_content":[[21010022,1,0],[21050001,100,0],[21050002,100,0],[21050003,100,0]],"q_title":"充值<color=#3CE50E>{@}</color>，赠送<color=#3CE50E>1</color>次抽奖次数"},
+"4":{"q_id":4,"q_type":2,"q_product_id":10003,"q_content":[[21010023,1,0],[21050001,200,0],[21050002,200,0],[21050003,200,0]],"q_title":"充值<color=#3CE50E>{@}</color>，赠送<color=#3CE50E>1</color>次抽奖次数"},
+"5":{"q_id":5,"q_type":2,"q_product_id":10004,"q_content":[[21010025,1,0],[21050001,500,0],[21050002,500,0],[21050003,500,0]],"q_title":"充值<color=#3CE50E>{@}</color>，赠送<color=#3CE50E>1</color>次抽奖次数"},
+"6":{"q_id":6,"q_type":3,"q_product_id":20001},
+"7":{"q_id":7,"q_type":4,"q_lottery_sign":101,"q_lottery_pos":1,"q_lottery_item":[[416500100,1,0]]},
+"8":{"q_id":8,"q_type":4,"q_lottery_sign":201,"q_lottery_pos":2,"q_lottery_item":[[416100100,1,0]]},
+"9":{"q_id":9,"q_type":4,"q_lottery_sign":301,"q_lottery_pos":3,"q_lottery_item":[[416200100,1,0]]},
+"10":{"q_id":10,"q_type":4,"q_lottery_sign":401,"q_lottery_pos":4,"q_lottery_item":[[416300100,1,0]]},
+"11":{"q_id":11,"q_type":4,"q_lottery_sign":501,"q_lottery_pos":5,"q_lottery_item":[[416400100,1,0]]},
+"____filedDesc":{"q_id":"序号（无用）","q_type":"类型（1是游戏内购买，2是RMB直购，3是一键打包购买，4抽奖配置）","q_product_id":"礼包ID","q_cost":"消耗","q_content":"礼包内容","q_title":"礼包标题（{@}为程序读取，x元）","q_lottery_sign":"抽奖标识","q_lottery_pos":"位置","q_lottery_item":"奖励"},
+"____excelName":{"q_name":"五行之力-t_wuxing_gift.xlsx"}
+}

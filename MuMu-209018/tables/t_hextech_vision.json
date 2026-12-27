@@ -1,0 +1,11 @@
+{
+"1":{"q_id":1,"q_augment_id":1,"q_x_vision":1700,"q_y_vision":750,"q_blue_skin":1067212,"q_red_skin":1067213,"q_blue_icon":"tx_boss_1067212","q_red_icon":"tx_boss_1067213"},
+"2":{"q_id":2,"q_augment_id":2,"q_x_vision":1000,"q_y_vision":650,"q_blue_skin":1116101,"q_red_skin":1116102,"q_blue_icon":"tx_boss_1116101","q_red_icon":"tx_boss_1116102"},
+"3":{"q_id":3,"q_augment_id":3,"q_x_vision":1000,"q_y_vision":650,"q_blue_skin":1116201,"q_red_skin":1116202,"q_blue_icon":"tx_boss_1116201","q_red_icon":"tx_boss_1116202"},
+"4":{"q_id":4,"q_augment_id":4,"q_x_vision":1700,"q_y_vision":750,"q_blue_skin":1067216,"q_red_skin":1067217,"q_blue_icon":"tx_boss_1067216","q_red_icon":"tx_boss_1067217"},
+"5":{"q_id":5,"q_augment_id":5,"q_x_vision":1700,"q_y_vision":750,"q_blue_skin":1067214,"q_red_skin":1067215,"q_blue_icon":"tx_boss_1067214","q_red_icon":"tx_boss_1067215"},
+"6":{"q_id":6,"q_augment_id":6,"q_x_vision":1700,"q_y_vision":750,"q_blue_icon":"tx_boss_2010068","q_red_icon":"tx_boss_2010068"},
+"8":{"q_id":8,"q_augment_id":10,"q_x_vision":1600,"q_y_vision":650},
+"____filedDesc":{"q_id":"id","q_augment_id":"单位类型 (1水晶2炮车3超级炮车4防御塔5兵营6泉水7回血符文 10英雄)","q_x_vision":"横向视野直径（像素）","q_y_vision":"纵向视野直径（像素）","q_blue_skin":"蓝色方模型素材","q_red_skin":"红色方模型素材","q_blue_icon":"蓝色方头像素材","q_red_icon":"红色方头像素材"},
+"____excelName":{"q_name":"M-moba配置t_hextech_base.xlsx"}
+}

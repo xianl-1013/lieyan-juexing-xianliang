@@ -1,0 +1,16 @@
+{
+  "description": "公开索引，保留原始证据编号与采集方法。",
+  "records": [
+    {
+      "evidence_id": "ev_223902a549f32d4a03abd41d730bce4c281bbd7e68af20f9c46d064c4cca8dfe",
+      "operation": "inspect_adb_package",
+      "provider": {
+        "id": "adb",
+        "name": "Android Debug Bridge",
+        "version": "36.0.0-13206524"
+      },
+      "predicate_type": "rea.analysis",
+      "confidence": "observed"
+    }
+  ]
+}

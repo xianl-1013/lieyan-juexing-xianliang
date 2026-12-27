@@ -1,0 +1,8 @@
+{
+"1":{"q_id":1,"q_min_rank":1,"q_max_rank":1,"q_rank_desc":"<color=#e5e61d>(需出战战宠总攻击4千万)</color>","q_reward":[[475000801,1,0],[20120469,1,0],[23380001,3,0],[23370001,20,0]],"q_rank_condition_num":40000000},
+"2":{"q_id":2,"q_min_rank":2,"q_max_rank":3,"q_rank_desc":"<color=#e5e61d>(需出战战宠总攻击2.5千万)</color>","q_reward":[[475000601,1,0],[20120470,1,0],[23380001,2,0],[23370001,15,0]],"q_rank_condition_num":25000000},
+"3":{"q_id":3,"q_min_rank":4,"q_max_rank":8,"q_rank_desc":"<color=#e5e61d>(需出战战宠总攻击1.2千万)</color>","q_reward":[[23380001,1,0],[23370001,10,0],[23360001,3000,0]],"q_rank_condition_num":12000000},
+"4":{"q_id":4,"q_min_rank":9,"q_max_rank":30,"q_rank_desc":"<color=#e5e61d>(需出战战宠总攻击600万)</color>","q_reward":[[23370001,6,0],[23360001,2000,0]],"q_rank_condition_num":6000000},
+"____filedDesc":{"q_id":"id","q_min_rank":"最小排名（含）","q_max_rank":"最大排名（含）","q_rank_desc":"客户端显示的排行门槛说明","q_reward":"该区间奖励，格式[[物品code,数量,绑定类型]]","q_rank_condition_num":"该区间所需出战战宠总攻击；不足则名次空缺，玩家进入满足门槛的后续名次"},
+"____excelName":{"q_name":"战宠排行-t_pet_rank.xlsx"}
+}

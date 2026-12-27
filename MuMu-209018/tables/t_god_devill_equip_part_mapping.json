@@ -1,0 +1,16 @@
+{
+"580":{"q_equip_type":580,"q_mapping":[22550721]},
+"581":{"q_equip_type":581,"q_mapping":[22550722]},
+"582":{"q_equip_type":582,"q_mapping":[22550723]},
+"583":{"q_equip_type":583,"q_mapping":[22550724]},
+"584":{"q_equip_type":584,"q_mapping":[22550725]},
+"585":{"q_equip_type":585,"q_mapping":[22550726,22550526]},
+"590":{"q_equip_type":590,"q_mapping":[22550711]},
+"591":{"q_equip_type":591,"q_mapping":[22550712]},
+"592":{"q_equip_type":592,"q_mapping":[22550713]},
+"593":{"q_equip_type":593,"q_mapping":[22550714]},
+"594":{"q_equip_type":594,"q_mapping":[22550715]},
+"595":{"q_equip_type":595,"q_mapping":[22550716,22550516]},
+"____filedDesc":{"q_equip_type":"装备类型","q_mapping":"对应图纸"},
+"____excelName":{"q_name":"S-神魔装备.xlsx"}
+}

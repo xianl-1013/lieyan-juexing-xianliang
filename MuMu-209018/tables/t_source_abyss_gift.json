@@ -1,0 +1,8 @@
+{
+"10001":{"q_id":10001,"q_reward_show":[[20840025,1,0],[22130001,4,0],[21010020,1,0],[20020002,880000]],"q_reward_ex":[[20840029,1,0],[21130013,1,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th1","q_show_model":[[118013]]},
+"10002":{"q_id":10002,"q_reward_show":[[20840026,1,0],[20770118,2,0],[21010023,1,0],[21090001,388,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th1","q_show_model":[[118013]]},
+"10003":{"q_id":10003,"q_reward_show":[[20840027,1,0],[20770118,5,0],[21010025,1,0],[21090001,688,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th1","q_show_model":[[118013]]},
+"10004":{"q_id":10004,"q_reward_show":[[20840028,1,0],[20750101,1,0],[21010055,1,0],[21090001,1288,0]],"q_name":"mjhl_text_02","q_bqy":"mjhl_btn_text_th1","q_show_model":[[118013]]},
+"____filedDesc":{"q_id":"礼包id","q_reward_show":"礼包奖励（前端展示）","q_reward_ex":"额外奖励(全部购买完的奖励，配在第一个)","q_name":"slogan","q_bqy":"标签页素材","q_show_model":"右侧展示模型"},
+"____excelName":{"q_name":"源力魔渊特权礼包-t_source_abyss_gift.xlsx"}
+}

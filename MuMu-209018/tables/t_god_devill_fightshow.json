@@ -1,0 +1,20 @@
+{
+"1":{"q_id":1,"q_god_devill_type":1,"q_model":[191001,240,0,55,0.8],"q_skill":481010010,"q_skill_cg":[["CG_shenmo_jcs1"],["CG_shenmo_jcs1"]]},
+"2":{"q_id":2,"q_god_devill_type":1,"q_model":[191001,240,0,55,0.8],"q_skill":481020010,"q_skill_cg":[["CG_shenmo_jcs2"],["CG_shenmo_jcs2"]]},
+"3":{"q_id":3,"q_god_devill_type":1,"q_model":[191001,240,0,55,0.8],"q_skill":481030010,"q_skill_cg":[["CG_shenmo_jcs3"],["CG_shenmo_jcs3"]]},
+"4":{"q_id":4,"q_god_devill_type":1,"q_model":[191001,240,0,55,0.8],"q_skill":481040010,"q_skill_cg":[["CG_shenmo_jcs4"],["CG_shenmo_jcs4"]]},
+"5":{"q_id":5,"q_god_devill_type":1,"q_model":[191001,240,0,55,0.8],"q_skill":481050010,"q_skill_cg":[["CG_shenmo_jcs5"],["CG_shenmo_jcs5"]]},
+"6":{"q_id":6,"q_god_devill_type":2,"q_model":[191011,240,0,55,0.8],"q_skill":482010010,"q_skill_cg":[["CG_shenmo_jcm1"],["CG_shenmo_jcm1"]]},
+"7":{"q_id":7,"q_god_devill_type":2,"q_model":[191011,240,0,55,0.8],"q_skill":482020010,"q_skill_cg":[["CG_shenmo_jcm2"],["CG_shenmo_jcm2"]]},
+"8":{"q_id":8,"q_god_devill_type":2,"q_model":[191011,240,0,55,0.8],"q_skill":482030010,"q_skill_cg":[["CG_shenmo_jcm3"],["CG_shenmo_jcm3"]]},
+"9":{"q_id":9,"q_god_devill_type":2,"q_model":[191011,240,0,55,0.8],"q_skill":482040010,"q_skill_cg":[["CG_shenmo_jcm4"],["CG_shenmo_jcm4"]]},
+"10":{"q_id":10,"q_god_devill_type":2,"q_model":[191011,240,0,55,0.8],"q_skill":482050010,"q_skill_cg":[["CG_shenmo_jcm5"],["CG_shenmo_jcm5"]]},
+"11":{"q_id":11,"q_god_devill_type":3,"q_model":[191021,240,0,55,0.8],"q_skill":483010010,"q_skill_cg":[["CG_shenmo_jcsm1"],["CG_shenmo_jcsm1"]]},
+"12":{"q_id":12,"q_god_devill_type":3,"q_model":[191021,240,0,55,0.8],"q_skill":483020010,"q_skill_cg":[["CG_shenmo_jcsm2"],["CG_shenmo_jcsm2"]]},
+"13":{"q_id":13,"q_god_devill_type":3,"q_model":[191021,240,0,55,0.8],"q_skill":483030010,"q_skill_cg":[["CG_shenmo_jcsm4"],["CG_shenmo_jcsm4"]]},
+"14":{"q_id":14,"q_god_devill_type":3,"q_model":[191021,240,0,55,0.8],"q_skill":483040010,"q_skill_cg":[["CG_shenmo_jcsm3"],["CG_shenmo_jcsm3"]]},
+"15":{"q_id":15,"q_god_devill_type":3,"q_model":[191021,240,0,55,0.8],"q_skill":483050010,"q_skill_cg":[["CG_shenmo_jcsm5"],["CG_shenmo_jcsm5"]]},
+"16":{"q_id":16,"q_god_devill_type":3,"q_model":[191021,240,0,55,0.8],"q_skill":483060010,"q_skill_cg":[["CG_shenmo_jcsm6"],["CG_shenmo_jcsm6"]]},
+"____filedDesc":{"q_id":"ID","q_god_devill_type":"神魔类型（1神 2魔 3神魔）","q_model":"灵体模型","q_skill":"灵体技能Code","q_skill_cg":"灵体技能cg"},
+"____excelName":{"q_name":"S_神魔系统.xlsx"}
+}

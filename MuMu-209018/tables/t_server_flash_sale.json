@@ -1,0 +1,6 @@
+{
+"1":{"q_id":1,"q_item":[[20100027,1,0]],"q_currency_type":1,"q_price":18888},
+"2":{"q_id":2,"q_item":[[20110027,1,0]],"q_currency_type":1,"q_price":18888},
+"____filedDesc":{"q_id":"唯一索引","q_item":"商品","q_currency_type":"货币类型","q_price":"价格"},
+"____excelName":{"q_name":"开服活动.xlsx"}
+}
