@@ -1,0 +1,15 @@
+{
+  "name": "lieyan-rea",
+  "version": "1.0.0",
+  "description": "用本机 REA 解析烈焰觉醒客户端、资源包并核对 MuMu 中的游戏交互。",
+  "skills": "./skills/",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "烈焰觉醒 REA",
+    "shortDescription": "解析游戏资源并核对旧客户端交互",
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "使用 REA 核对当前游戏版本、列出指定资源包中的成员，并给出证据编号。"
+    ]
+  }
+}

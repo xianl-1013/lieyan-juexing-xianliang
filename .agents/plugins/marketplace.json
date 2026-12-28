@@ -1,0 +1,12 @@
+{
+  "name": "lieyan-juexing",
+  "interface": { "displayName": "烈焰觉醒" },
+  "plugins": [
+    {
+      "name": "lieyan-rea",
+      "source": { "source": "local", "path": "./plugins/lieyan-rea" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

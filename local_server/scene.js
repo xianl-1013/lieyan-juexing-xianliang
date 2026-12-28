@@ -17,9 +17,9 @@ window.GameScene = class GameScene {
       const rect = canvas.getBoundingClientRect();
       const x = (event.clientX - rect.left) / this.camera.scale + this.camera.x;
       const y = (event.clientY - rect.top) / this.camera.scale + this.camera.y;
-      const hit = this.npcBounds;
-      if (hit && x >= hit.left && x <= hit.right && y >= hit.top && y <= hit.bottom) {
-        onNpc();
+      const hit = this.npcBounds.find(hit => x >= hit.left && x <= hit.right && y >= hit.top && y <= hit.bottom);
+      if (hit) {
+        onNpc(hit.id);
       } else {
         onMove(Math.floor(x / this.map.tileWidth), Math.floor(y / this.map.tileHeight));
       }
@@ -69,18 +69,20 @@ window.GameScene = class GameScene {
     }
   }
 
-  async walk(path) {
+  async walk(path, start = performance.now()) {
     if (!this.state || !path.length) return;
     if (this.motion) throw new Error("角色正在移动");
     return new Promise((resolve, reject) => {
-      this.motion = {points: [[this.x, this.y], ...path], start: performance.now(), resolve, reject};
+      this.motion = {points: [[this.x, this.y], ...path], start, resolve, reject};
     });
   }
 
   advance(time) {
     if (!this.motion) return;
     const {points, start, resolve} = this.motion;
-    const progress = Math.max(0, (time - start) / 170);
+    // EntityData.moveSpeed is the duration of a grid step, including diagonals.
+    const stepMs = 233000 / this.state.speed;
+    const progress = Math.max(0, (time - start) / stepMs);
     const step = Math.min(points.length - 2, Math.floor(progress));
     const [x, y] = points[step];
     const [endX, endY] = points[step + 1];
@@ -135,10 +137,23 @@ window.GameScene = class GameScene {
       }
     }
     const npc = this.state.npc;
+    this.npcBounds = [];
+    for (const other of this.state.npcs) {
+      if (other.id === npc.id) continue;
+      const x = (other.x+0.5)*map.tileWidth, y = (other.y+0.5)*map.tileHeight;
+      if (x < left-60 || x > left+viewW+60 || y < top-18 || y > top+viewH+18) continue;
+      ctx.font = "bold 17px sans-serif";
+      ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      const half = ctx.measureText(other.name).width/2+9;
+      ctx.fillStyle = "#251e15dd"; ctx.fillRect(x-half,y-24,2*half,25);
+      ctx.fillStyle = "#ead8a7"; ctx.fillText(other.name,x,y-11);
+      this.npcBounds.push({id:other.id,left:x-half,right:x+half,top:y-24,bottom:y+1});
+    }
     const npcX = (npc.x + 0.5) * map.tileWidth, npcY = (npc.y + 0.5) * map.tileHeight;
     const drawNpc = () => {
-      this.npcBounds = this.actor(this.actors.guide["04"], npcX, npcY, false, time, npc.name,
+      const bounds = this.actor(this.actors.guide["04"], npcX, npcY, false, time, npc.name,
         "#ffe49a", !this.state.task.done);
+      this.npcBounds.unshift({id:npc.id,...bounds});
     };
     if (npcY <= py) drawNpc();
     const actor = this.state.sex === 2 ? this.actors.female : this.actors.male;

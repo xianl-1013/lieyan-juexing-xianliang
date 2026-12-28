@@ -59,6 +59,7 @@ def build(source, output, *, original_ui=False):
         extra = login_assets(main)
     else:
         script = Path(__file__).with_name("native-game.js").read_text("utf8")
+        icons = Path(__file__).resolve().parents[1] / "local_server/art/ui"
     if source.resolve() == output.resolve():
         raise ValueError("Choose a separate output APK")
     entry = "assets/application.cea81.js"
@@ -109,6 +110,9 @@ def build(source, output, *, original_ui=False):
                 if key in original.namelist():
                     raise ValueError(f"Asset already present in source APK: {key}")
                 archive.writestr(key, data)
+        else:
+            for name in ("huichengshi", "suijishi", "20500001", "20500006", "20500011", "szch_1005010"):
+                archive.write(icons / (name + ".png"), "assets/local-icons/" + name + ".png")
     subprocess.run([tools / "zipalign.exe", "-p", "4", work / "unsigned.apk", work / "aligned.apk"], check=True)
     signer = [shutil.which("java"), "-jar", tools / "lib/apksigner.jar"]
     key = Path.home() / ".android/lyjx-local-debug.p12"
