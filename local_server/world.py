@@ -15,6 +15,8 @@ from play import find_path, load_grid
 
 VERSION = "2.0.3.8"
 SERVER_NAME = "本地测试服"
+RETURN_STONE = 20350001
+RANDOM_STONE = 20360001
 
 
 class World:
@@ -23,7 +25,12 @@ class World:
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         self.address = address
         tables = Path(root) / "tables"
-        task = json.loads((tables / "t_task.json").read_bytes())["1000"]
+        constants = json.loads((tables / "t_const.json").read_bytes())
+        self.player_speed = constants["13"]["const_value"]
+        self.default_models = {201: constants["41"]["const_value"], 202: constants["42"]["const_value"]}
+        tasks = json.loads((tables / "t_task.json").read_bytes())
+        task = tasks["1000"]
+        training = tasks["1001"]
         npc_id, map_id, x, y = task["q_location_to"][0]
         npc = json.loads((tables / "t_npc.json").read_bytes())[str(npc_id)]
         if (npc["q_map"], npc["q_pos_x"], npc["q_pos_y"]) != (map_id, x, y):
@@ -34,14 +41,30 @@ class World:
         self.npc = dict(id=npc_id, name=npc["q_name"], x=x, y=y)
         self.task = dict(id=task["q_id"], name=task["q_name"], description=task["q_desc"],
                          dialog=task["q_start_dialog"])
-        self.rewards = [(item, amount) for item, amount, _ in task["q_prize"]]
+        if training["q_sumbit_task"] != npc_id:
+            raise ValueError("职业任务提交 NPC 与迎新使者不一致")
+        self.training = dict(id=training["q_id"], name=training["q_name"],
+                             description=training["q_desc"], dialog="领取本职业的四本技能书。")
+        self.rewards = {task["q_id"]: task["q_prize"], training["q_id"]: training["q_prize"]}
         items = json.loads((tables / "t_item.json").read_bytes())
         self.items = {}
-        for item, _ in self.rewards:
+        for item in {reward[0] for prizes in self.rewards.values() for reward in prizes}:
             row = items[str(item)]
             self.items[item] = dict(id=item, name=row["q_name"], icon=row["q_icon"],
                                     description=re.sub(r"</?color(?:=\#[0-9a-fA-F]+)?>", "", row["q_desc"]))
         self.grid = load_grid(Path(root), map_id)
+        # Keep random arrivals in the same eight-neighbor component as the town.
+        reachable = {(spawn_x, spawn_y)}
+        pending = list(reachable)
+        while pending:
+            x, y = pending.pop()
+            for nx in range(x - 1, x + 2):
+                for ny in range(y - 1, y + 2):
+                    if (0 <= nx < len(self.grid) and 0 <= ny < len(self.grid[nx])
+                            and self.grid[nx][ny] & 1 and (nx, ny) not in reachable):
+                        reachable.add((nx, ny))
+                        pending.append((nx, ny))
+        self.arrivals = tuple(sorted(reachable))
 
         with (Path(root) / "消息结构.csv").open(encoding="utf-8-sig", newline="") as f:
             money_layout = next(row[3] for row in csv.reader(f) if row[1] == "Message_Game_SMoney")
@@ -104,15 +127,20 @@ class World:
             raise ValueError("请先使用当前账号进入该角色")
         return role
 
+    def _active_task(self, db, player):
+        completed = {row["task"] for row in db.execute(
+            "SELECT task FROM completed_tasks WHERE player=?", (player,))}
+        task = self.training if self.task["id"] in completed else self.task
+        return dict(task, done=task["id"] in completed)
+
     def _play_state(self, db, role):
         player = role["id"]
         x, y = self._position(db, player)
-        done = db.execute("SELECT 1 FROM completed_tasks WHERE player=? AND task=?",
-                          (player, self.task["id"])).fetchone() is not None
         rows = db.execute("SELECT item,amount FROM inventory WHERE player=? ORDER BY item", (player,))
-        bag = [dict(self.items[row["item"]], amount=row["amount"]) for row in rows]
+        bag = [dict(self.items[row["item"]], amount=row["amount"],
+                    usable=row["item"] in (RETURN_STONE, RANDOM_STONE)) for row in rows]
         return dict(x=x, y=y, mapId=self.scene["id"], mapName=self.scene["name"],
-                    npc=self.npc.copy(), task=dict(self.task, done=done), bag=bag,
+                    npc=self.npc.copy(), task=self._active_task(db, player), bag=bag,
                     name=role["name"], career=role["career"], sex=role["sex"], level=1)
 
     def play_state(self, account, player_id):
@@ -132,7 +160,7 @@ class World:
                        (player_id, x, y))
             return dict(x=x, y=y, path=path)
 
-    def talk(self, account, player_id, claim=False):
+    def talk(self, account, player_id, claim=False, task_id=1000):
         if type(claim) is not bool:
             raise ValueError("领奖参数无效")
         with closing(self._connect()) as db, db:
@@ -143,15 +171,48 @@ class World:
                 raise ValueError("请走到迎新使者身边再对话")
             claimed = False
             if claim:
+                if type(task_id) is not int or task_id not in self.rewards:
+                    raise ValueError("未知任务")
+                active = self._active_task(db, player_id)
+                if task_id != active["id"] and task_id != self.task["id"]:
+                    raise ValueError("请先完成初临玛法")
                 inserted = db.execute("""INSERT INTO completed_tasks(player,task) VALUES(?,?)
                                          ON CONFLICT(player,task) DO NOTHING""",
-                                      (player_id, self.task["id"]))
+                                      (player_id, task_id))
                 claimed = bool(inserted.rowcount)
                 if claimed:
                     db.executemany("""INSERT INTO inventory(player,item,amount) VALUES(?,?,?)
                                       ON CONFLICT(player,item) DO UPDATE SET amount=amount+excluded.amount""",
-                                   [(player_id, item, amount) for item, amount in self.rewards])
+                                   [(player_id, prize[0], prize[1]) for prize in self.rewards[task_id]
+                                    if len(prize) == 3 or prize[3] == role["career"]])
             return dict(self._play_state(db, role), claimed=claimed)
+
+    def use_item(self, account, player_id, item, expected_amount):
+        if type(item) is not int or item not in (RETURN_STONE, RANDOM_STONE):
+            raise ValueError("无法使用该物品")
+        if type(expected_amount) is not int or expected_amount < 1:
+            raise ValueError("物品数量无效")
+        with closing(self._connect()) as db, db:
+            db.execute("BEGIN IMMEDIATE")
+            role = self._entered_role(db, account, player_id)
+            row = db.execute("SELECT amount FROM inventory WHERE player=? AND item=?",
+                             (player_id, item)).fetchone()
+            if row is None or row["amount"] != expected_amount:
+                raise ValueError("行囊数量已变化，请重新打开行囊")
+            position = (self.scene["x"], self.scene["y"])
+            if item == RANDOM_STONE:
+                current = self._position(db, player_id)
+                position = secrets.choice(self.arrivals)
+                while position == current and len(self.arrivals) > 1:
+                    position = secrets.choice(self.arrivals)
+            if expected_amount == 1:
+                db.execute("DELETE FROM inventory WHERE player=? AND item=?", (player_id, item))
+            else:
+                db.execute("UPDATE inventory SET amount=amount-1 WHERE player=? AND item=?", (player_id, item))
+            db.execute("""INSERT INTO positions(player,x,y) VALUES(?,?,?)
+                          ON CONFLICT(player) DO UPDATE SET x=excluded.x,y=excluded.y""",
+                       (player_id, *position))
+            return self._play_state(db, role)
 
     @staticmethod
     def _roles(db, account):
@@ -171,7 +232,8 @@ class World:
                 (account,),
             ).fetchone()
             return dict(roles=self._roles(db, account), playerId=current["id"] if current else 0,
-                        map=self.scene.copy(), npc=self.npc.copy(), task=self.task.copy())
+                        map=self.scene.copy(), npc=self.npc.copy(),
+                        task=self._active_task(db, current["id"]) if current else self.task.copy())
 
     def _selected(self, db, account, player_id):
         if type(player_id) is not int or not 0 <= player_id <= 2147483647:
@@ -233,7 +295,7 @@ class World:
         db.execute("DELETE FROM tickets WHERE id=?", (ticket_id,))
         db.execute("UPDATE roles SET entered=? WHERE id=?", (time.time_ns(), player))
         profile = dict(playerId=player, username=account, name=name, serverName=SERVER_NAME,
-                       sex=role["sex"], speed=4, createDt=role["created"], mode=0, status=0,
+                       sex=role["sex"], speed=self.player_speed, createDt=role["created"], mode=0, status=0,
                        issm=0, platform="local", lastLoginDt=now, onlineDays=1, onlineTime=0,
                        career=role["career"], mainLandLevel=1)
         x, y = self._position(db, player)

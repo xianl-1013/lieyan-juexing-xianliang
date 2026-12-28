@@ -8,6 +8,10 @@ local_server/data/
 *.p12
 .env
 .publish/
+# Downloadable builds and the unpacked APK assets are distributed on GitHub Releases.
+/*.apk
+/*.apk.idsig
+/原烈焰觉醒/
 .omc/
 MuMu-209018/gamecaches/
 MuMu-209018/gamecaches-209018.zip

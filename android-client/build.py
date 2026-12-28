@@ -1,10 +1,38 @@
 """Build and sign the local Android client with JDK 17+ and Android SDK 35."""
 from pathlib import Path
 import os
+import json
 import shutil
 import subprocess
 import tempfile
 from zipfile import ZIP_DEFLATED, ZipFile
+
+
+def package_visuals(apk, root):
+    client = root / "local_server"
+    for name in ("index.html", "client.js", "modules.js", "scene.js"):
+        apk.write(client / name, "assets/web/" + name)
+    for file in sorted((client / "art").rglob("*")):
+        if file.is_file():
+            apk.write(file, "assets/web/" + file.relative_to(client).as_posix())
+    login = root / "MuMu-209018/remote/login"
+    for file in sorted(login.rglob("*")):
+        if file.is_file() and file.suffix in (".jpg", ".png", ".astc", ".json"):
+            apk.write(file, "assets/web/remote/login/" + file.relative_to(login).as_posix())
+
+    original = root / "原烈焰觉醒/assets"
+    if not original.is_dir():
+        raise FileNotFoundError("完整构建需要原烈焰觉醒/assets 下的原版美术和布局")
+    builtin = original / "builtin"
+    files = json.loads((builtin / "builtinlist.json").read_bytes())["files"]
+    for path, entry in sorted(files.items()):
+        if path.startswith(("remote/guiimages/", "remote/prefabs/", "remote/map/", "remote/anims/")) and not path.endswith(".js"):
+            apk.write(builtin / entry["url"], "assets/cocos/base/" + path)
+    for directory, prefix in ((original / "assets", "base/assets"), (original / "splash", "base/splash"),
+                              (root / "MuMu-209018/hotupdate-asset/assets", "209018/assets")):
+        for file in sorted(directory.rglob("*")):
+            if file.is_file() and file.suffix.lower() in (".json", ".png", ".jpg", ".astc"):
+                apk.write(file, "assets/cocos/" + prefix + "/" + file.relative_to(directory).as_posix())
 
 
 def build():
@@ -43,6 +71,7 @@ def build():
             "--lib", platform, "--min-api", "24", "--output", ".", "classes.jar")
         with ZipFile(work / "app.apk", "a", ZIP_DEFLATED) as apk:
             apk.write(work / "classes.dex", "classes.dex")
+            package_visuals(apk, project.parent)
         run(tools / "zipalign.exe", "-f", "4", "app.apk", "aligned.apk")
         if not signing_key.exists():
             signing_key.parent.mkdir(exist_ok=True, parents=True)

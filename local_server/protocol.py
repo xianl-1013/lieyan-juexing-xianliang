@@ -8,11 +8,14 @@ import struct
 NUMBERS = {
     "Message_Int": "<i", "Message_CDateTime": "<i", "Message_Long64": "<q",
     "Message_Byte": "<B", "Message_Bool": "<?", "Message_Short": "<h",
+    "Message_Public_EEntityAttribute": "<h",
 }
 SEQUENCES = {
     "Message_Login_SeqMyRole": "Message_Login_SMyRole",
     "Message_Public_SeqUrl": "Message_Public_SUrl",
     "Message_Game_SeqSPlayerExtendInfo": "Message_Game_SPlayerExtendInfo",
+    "Message_Public_SeqAttributeUpdate": "Message_Public_SAttributeUpdate",
+    "Message_Game_SeqSPlayerTaskInfo": "Message_Game_SPlayerTaskInfo",
 }
 METHODS = {
     "ILogin.login", "ILogin.enterCreateRoleScene", "ILogin.createFirstRole",
@@ -51,6 +54,30 @@ class Reader(io.BytesIO):
         return self.take(self.size()).decode("utf-8")
 
 
+def original_request(packet):
+    frame = Reader(packet)
+    if frame.number("<B") != 18 or frame.number("<i") != len(packet) - 5:
+        raise ValueError("游戏包头无效")
+    mask = frame.take(3)
+    body = Reader(bytes(value ^ mask[i % 3] for i, value in enumerate(frame.read())))
+    length = body.size()
+    if length != len(body.getbuffer()) - body.tell() or body.number("<B") != 0:
+        raise ValueError("游戏请求长度或类型无效")
+    request_id = body.number("<i")
+    if body.number("<B") != 1:
+        raise ValueError("游戏请求标记无效")
+    method = body.string() + "." + body.string()
+    if body.take(5) != bytes(5):
+        raise ValueError("游戏请求保留字段无效")
+    return request_id, method, body
+
+
+def invocation_reply(request_id, status, payload):
+    message = struct.pack("<BiB5x", 1, request_id, status) + payload
+    body = size(len(message)) + message
+    return struct.pack("<Bi", 0, len(body)) + body
+
+
 class Protocol:
     def __init__(self, root):
         with (root / "消息结构.csv").open(encoding="utf-8-sig", newline="") as f:
@@ -84,9 +111,38 @@ class Protocol:
             return string(value)
         if kind == "Message_Public_DictIntInt":
             return size(len(value)) + b"".join(struct.pack("<ii", k, v) for k, v in value.items())
+        if kind == "Message_Public_DictIntLong":
+            return size(len(value)) + b"".join(struct.pack("<iq", k, v) for k, v in value.items())
+        if kind == "Message_Public_MapSRoleSkill" and not value:
+            return size(0)
         if kind in SEQUENCES:
             return size(len(value)) + b"".join(self.write_field(SEQUENCES[kind], v) for v in value)
         return b"".join(self.write_field(ty, value[k]) for k, ty in self.fields[kind])
+
+    def scene_messages(self, state, models, task):
+        def push(command, type_id, kind, value):
+            message = b"\x04" + size(command) + b"\0\0" + size(type_id) + self.write_field(kind, value)
+            body = size(len(message)) + message
+            return struct.pack("<Bi", 0, len(body)) + body
+
+        player, pos = state["player"], state["pos"]
+        base = {name: "" if ty == "Message_String" else 0
+                for name, ty in self.fields["Message_Public_SFightRoleBaseInfo"]}
+        base.update(serverId=1, playerId=player["playerId"], name=player["name"],
+                    roleUid=str(player["playerId"]), sex=player["sex"], career=player["career"],
+                    level=1, maxLife=100, currentLife=100, currentMag=20)
+        fight = dict(fightRoleBaseInfo=base, fightAttribute=dict(isLogin=True, buffType=0, attrMap={}),
+                     roleSkillMap={}, skillPos={})
+        position = dict(updateCode=2, mapCode=pos["map"], point=pos)
+        appearance = dict(code=0, updates=[dict(attribute=key, value=value, valueStr="")
+                                           for key, value in models.items()])
+        tasks = [] if task["done"] else [dict(code=task["id"], status=1, isNew=False, conditions={})]
+        return (push(12011, 20203, "Message_Public_SClientFightRole", fight),
+                push(12010, 20102, "Message_Public_SSeqAttributeUpdate", appearance),
+                # ESystemSetClickMove enables pathfinding when the player taps the ground.
+                push(20514, 20402, "Message_Public_SDictIntInt", {"ii": {602: 1}}),
+                push(12005, 21031, "Message_Public_SMapUpdate", position),
+                push(12091, 12062, "Message_Game_SPlayerTaskList", dict(list=tasks)))
 
     def invoke(self, world, account, packet, entered=None):
         # The development client adds its own request ID and method before the
@@ -112,6 +168,4 @@ class Protocol:
 
         # NetMessageReader reads a five-byte packet header, a variable-size
         # message length and an invoke result with five reserved bytes.
-        message = struct.pack("<BiB5x", 1, request_id, status) + payload
-        body = size(len(message)) + message
-        return struct.pack("<Bi", 0, len(body)) + body
+        return invocation_reply(request_id, status, payload)

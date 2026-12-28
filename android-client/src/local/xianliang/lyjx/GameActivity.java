@@ -15,6 +15,9 @@ import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import android.webkit.MimeTypeMap;
 import java.util.Collections;
 
 public final class GameActivity extends Activity {
@@ -39,11 +42,32 @@ public final class GameActivity extends Activity {
         game.getSettings().setAllowContentAccess(false);
         game.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                if (request.isForMainFrame() && "lyjx-local://exit".equals(request.getUrl().toString())) {
+                    finish();
+                    return true;
+                }
                 return !isLocal(request.getUrl());
             }
 
             @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
-                if (isLocal(request.getUrl())) return null;
+                if (isLocal(request.getUrl())) {
+                    String path = request.getUrl().getEncodedPath();
+                    if ("/".equals(path)) path = "/index.html";
+                    if ("GET".equals(request.getMethod()) && path != null && !path.contains("..")
+                            && path.matches("/[a-zA-Z0-9_./-]+")) {
+                        try {
+                            InputStream data = getAssets().open("web" + path);
+                            String ext = MimeTypeMap.getFileExtensionFromUrl(path);
+                            String mime = "js".equals(ext) ? "text/javascript" :
+                                    MimeTypeMap.getSingleton().getMimeTypeFromExtension(ext);
+                            return new WebResourceResponse(mime == null ? "application/octet-stream" : mime,
+                                    null, data);
+                        } catch (IOException missing) {
+                            // Game data and session requests continue to the loopback server.
+                        }
+                    }
+                    return null;
+                }
                 return new WebResourceResponse("text/plain", "UTF-8", 403, "Forbidden",
                         Collections.emptyMap(), new ByteArrayInputStream(new byte[0]));
             }

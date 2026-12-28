@@ -1,0 +1,10 @@
+MuMu 实例 2，原客户端 com.lyjx.qihang，登录页冷启动复测。
+以下为实例渲染设置与两次启动的 Cocos 日志节选。
+{
+  "renderer_mode": "dx"
+}
+12-28 16:00:40.615  2068  2188 I Cocos   : 16:00:40 [INFO]: GLES3 device initialized.
+12-28 16:06:45.143  3054  3176 I Cocos   : 16:06:45 [INFO]: GLES3 device initialized.
+12-28 16:06:53.350  3054  3176 D Cocos   : 16:06:53 [DEBUG]: JS: [NativeHotUpdate]  包内版本：1.0.100588   缓存版本：1.0.209018.1022
+12-28 16:06:53.534  3054  3176 D Cocos   : 16:06:53 [DEBUG]: JS: [NativeHotUpdate]  需要下载总大小. ( 0 kb)  文件数.(0)
+12-28 16:06:55.388  3054  3176 D Cocos   : 16:06:55 [DEBUG]: JS: 界面打开完成  LoginView   110
