@@ -16,3 +16,11 @@ local_server/data/
 MuMu-209018/gamecaches/
 MuMu-209018/gamecaches-209018.zip
 MuMu-209018/hotupdate-asset/assets/main/index.*.js
+209018-art-files.csv
+restore-209018-art.py
+# Restored offline art is distributed as versioned Release archives.
+/MuMu-209018/remote/
+/.downloads/
+/MuMu-209018/offline-restored/assets.csv
+/MuMu-209018/offline-restored/missing.csv
+/MuMu-209018/offline-restored/unresolved.csv

@@ -1,0 +1,101 @@
+{
+  "fixed_sources": [
+    {
+      "path": ".publish/growth-capture-20261229/server1972-150036/continue-turns-155603.pcap",
+      "sha256": "42a321eef361485aeb5f5a99780ccbda14e99446ba94b9266b1785553f20a33a"
+    },
+    {
+      "path": "MuMu-209018/hotupdate-asset/assets/main/index.f2812.js",
+      "sha256": "28cad71cdbab77804f36c31888158be1a59fabac92786e8e487942debe9ab14f"
+    },
+    {
+      "path": "MuMu-209018/RPC方法.csv",
+      "sha256": "10e89fb3f459bcb010cf688005526af61ede11d8c713b61475deca45e9389dba"
+    },
+    {
+      "path": "MuMu-209018/消息结构.csv",
+      "sha256": "2967eb114c9b0d774f4cda042bd595014e73604f0718cbb88d19c82bd435bd4d"
+    },
+    {
+      "path": "MuMu-209018/消息枚举.csv",
+      "sha256": "074d1af6bd506cce759c872cbdb51db5700b43ae4f17897f51fd14cf94db458a"
+    }
+  ],
+  "observed": {
+    "method": "GET",
+    "path": "/game.php/api/client/activation",
+    "requests": [
+      {
+        "loopback_time": "2026-12-29T15:31:38+08:00",
+        "loopback_destination": "127.0.0.1:8390",
+        "remote_time": "2026-12-29T15:31:39+08:00",
+        "remote_destination": "111.170.147.5:7000",
+        "response_time": "2026-12-29T15:31:39+08:00",
+        "http_status": 200
+      },
+      {
+        "loopback_time": "2026-12-29T15:31:59+08:00",
+        "loopback_destination": "127.0.0.1:8390",
+        "remote_time": "2026-12-29T15:31:59+08:00",
+        "remote_destination": "111.170.147.5:7000",
+        "response_time": "2026-12-29T15:32:00+08:00",
+        "http_status": 200
+      },
+      {
+        "loopback_time": "2026-12-29T15:32:40+08:00",
+        "loopback_destination": "127.0.0.1:8390",
+        "remote_time": "2026-12-29T15:32:40+08:00",
+        "remote_destination": "111.170.147.5:7000",
+        "response_time": "2026-12-29T15:32:41+08:00",
+        "http_status": 200
+      },
+      {
+        "loopback_time": "2026-12-29T15:33:16+08:00",
+        "loopback_destination": "127.0.0.1:8390",
+        "remote_time": "2026-12-29T15:33:16+08:00",
+        "remote_destination": "47.76.248.220:7000",
+        "response_time": "2026-12-29T15:33:16+08:00",
+        "http_status": 200
+      },
+      {
+        "loopback_time": "2026-12-29T15:33:19+08:00",
+        "loopback_destination": "127.0.0.1:8390",
+        "remote_time": "2026-12-29T15:33:19+08:00",
+        "remote_destination": "47.76.248.220:7000",
+        "response_time": "2026-12-29T15:33:19+08:00",
+        "http_status": 200
+      }
+    ],
+    "websocket_peer": "47.243.117.231:11300",
+    "websocket_path": "/154.36.161.171:1972"
+  },
+  "static": {
+    "symbols": [
+      "SetExchangePanel.ts",
+      "getActivetion",
+      "IMail.getMailAttachment",
+      "Message_Game_SMail"
+    ],
+    "rpc_csv_lines": [
+      742,
+      743,
+      744
+    ],
+    "mail_notice_ids": [
+      12035,
+      12036
+    ],
+    "rea_evidence": "ev_2511f4359b4a6a4baae93f3b7c5fac52704f2500ee1ab038116a766bf0b55427"
+  },
+  "user_observation": {
+    "path": ".publish/growth-capture-20261229/server1972-150036/manual-events.jsonl",
+    "time": "2026-12-29T15:56:03+08:00"
+  },
+  "unverified": [
+    "individual business status codes",
+    "mail RPC frame correlation",
+    "per-mail item or currency delta",
+    "remote database or source",
+    "live hot-update hash"
+  ]
+}

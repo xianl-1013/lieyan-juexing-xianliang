@@ -1,0 +1,335 @@
+{
+  "version": "1.0.209018.1022",
+  "local_source_keys": 221334,
+  "sha256_read": 0,
+  "android_astc_keys": 241751,
+  "android_astc_available": 220058,
+  "android_astc_missing": 21693,
+  "unique_physical_keys": 407020,
+  "available": 220058,
+  "missing": 186962,
+  "notes": {
+    "redirect_refs": 4049,
+    "pack_members": 93550,
+    "missing_ccon_headers_chunk_list_unknown": 35,
+    "custom_records_without_runtime_format": 819,
+    "overridden_base_records": 7953
+  },
+  "unresolved": {
+    "custom-no-runtime-format": 819
+  },
+  "groups": [
+    {
+      "layer": "Android",
+      "bundle": "anims",
+      "kind": "custom-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "anims",
+      "kind": "custom-native",
+      "available": 26907,
+      "missing": 1617
+    },
+    {
+      "layer": "Android",
+      "bundle": "audio",
+      "kind": "cc.config",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "audio",
+      "kind": "import-pack",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "audio",
+      "kind": "native",
+      "available": 157,
+      "missing": 822
+    },
+    {
+      "layer": "Android",
+      "bundle": "audio",
+      "kind": "script",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "cfg",
+      "kind": "cc.config",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "cfg",
+      "kind": "import",
+      "available": 8
+    },
+    {
+      "layer": "Android",
+      "bundle": "cfg",
+      "kind": "native",
+      "available": 3
+    },
+    {
+      "layer": "Android",
+      "bundle": "cfg",
+      "kind": "script",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "effects",
+      "kind": "cc.config",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "effects",
+      "kind": "import-pack",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "effects",
+      "kind": "script",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "guiimages",
+      "kind": "cc.config",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "guiimages",
+      "kind": "import",
+      "available": 5
+    },
+    {
+      "layer": "Android",
+      "bundle": "guiimages",
+      "kind": "import-pack",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "guiimages",
+      "kind": "native",
+      "available": 21311,
+      "missing": 1988
+    },
+    {
+      "layer": "Android",
+      "bundle": "guiimages",
+      "kind": "script",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "hotupdate",
+      "kind": "manifest-entry",
+      "available": 84
+    },
+    {
+      "layer": "Android",
+      "bundle": "hotupdate",
+      "kind": "project-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "hotupdate",
+      "kind": "version-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "login",
+      "kind": "cc.config",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "login",
+      "kind": "import-pack",
+      "available": 2
+    },
+    {
+      "layer": "Android",
+      "bundle": "login",
+      "kind": "native",
+      "available": 53
+    },
+    {
+      "layer": "Android",
+      "bundle": "login",
+      "kind": "script",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "map",
+      "kind": "custom-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "map",
+      "kind": "custom-native",
+      "available": 7
+    },
+    {
+      "layer": "Android",
+      "bundle": "map2",
+      "kind": "custom-import",
+      "missing": 6,
+      "available": 36
+    },
+    {
+      "layer": "Android",
+      "bundle": "map2",
+      "kind": "custom-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "map2",
+      "kind": "custom-native",
+      "missing": 918,
+      "available": 6656
+    },
+    {
+      "layer": "Android",
+      "bundle": "prefabs",
+      "kind": "cc.config",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "prefabs",
+      "kind": "ccon-chunk",
+      "available": 168
+    },
+    {
+      "layer": "Android",
+      "bundle": "prefabs",
+      "kind": "ccon-json",
+      "available": 179,
+      "missing": 35
+    },
+    {
+      "layer": "Android",
+      "bundle": "prefabs",
+      "kind": "import-pack",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "prefabs",
+      "kind": "native",
+      "available": 53,
+      "missing": 15
+    },
+    {
+      "layer": "Android",
+      "bundle": "prefabs",
+      "kind": "script",
+      "available": 1
+    },
+    {
+      "layer": "Android",
+      "bundle": "remote",
+      "kind": "bundle-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "anims",
+      "kind": "custom-device-fallback",
+      "missing": 78706
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "anims",
+      "kind": "custom-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "anims",
+      "kind": "custom-native",
+      "missing": 6364,
+      "available": 87427
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "map",
+      "kind": "custom-device-fallback",
+      "missing": 45304
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "map",
+      "kind": "custom-import",
+      "missing": 29,
+      "available": 133
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "map",
+      "kind": "custom-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "map",
+      "kind": "custom-native",
+      "available": 39912,
+      "missing": 5392
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "map2",
+      "kind": "custom-device-fallback",
+      "missing": 41257
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "map2",
+      "kind": "custom-import",
+      "available": 163,
+      "missing": 22
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "map2",
+      "kind": "custom-manifest",
+      "available": 1
+    },
+    {
+      "layer": "Android-base",
+      "bundle": "map2",
+      "kind": "custom-native",
+      "available": 36772,
+      "missing": 4485
+    },
+    {
+      "layer": "iOS",
+      "bundle": "iosmj",
+      "kind": "cc.config",
+      "missing": 1
+    },
+    {
+      "layer": "iOS",
+      "bundle": "iosmj",
+      "kind": "script",
+      "missing": 1
+    }
+  ]
+}

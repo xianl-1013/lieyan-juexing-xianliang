@@ -1,2 +1,2 @@
 # Cocos checks the exact packaged bytes against project.manifest.
-MuMu-209018/hotupdate-asset/** -text
+MuMu-209018/hotupdate-asset/** -text -whitespace

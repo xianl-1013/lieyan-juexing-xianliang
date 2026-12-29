@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>贤良 · 项目管理后台</title>
+    <link rel="stylesheet" href="/admin.css" />
+    <script src="/admin.js" defer></script>
+  </head>
+  <body>
+    <section id="auth" class="auth-shell" hidden>
+      <div class="auth-intro">
+        <div class="brand-mark">贤</div>
+        <p class="eyebrow">XIANLIANG · CONTROL</p>
+        <h1>让每个区服<br />都有据可查。</h1>
+        <p>烈焰觉醒贤良版项目管理后台</p>
+        <div class="auth-line"></div>
+        <span>服务运行 · 角色存档 · 版本发布</span>
+      </div>
+      <form id="auth-form" class="auth-form">
+        <span class="small-label">管理员入口</span>
+        <h2 id="auth-title">登录工作台</h2>
+        <p id="auth-description">使用独立的管理员账号登录。</p>
+        <label id="setup-label" hidden
+          >首次设置密钥<input id="setup-key" type="password" autocomplete="off"
+        /></label>
+        <label
+          >管理员账号<input
+            id="username"
+            autocomplete="username"
+            required
+            minlength="3"
+            maxlength="32"
+            placeholder="输入管理员账号"
+        /></label>
+        <label
+          >密码<input
+            id="password"
+            type="password"
+            autocomplete="current-password"
+            required
+            maxlength="128"
+            placeholder="输入管理员密码"
+        /></label>
+        <p id="auth-error" class="error" role="alert"></p>
+        <button class="primary full" type="submit" id="auth-submit">
+          登录后台
+        </button>
+        <p class="auth-foot">管理入口仅监听本机，玩家账号在游戏内使用。</p>
+      </form>
+    </section>
+    <div id="workspace" class="workspace" hidden>
+      <aside class="sidebar">
+        <a class="brand" href="#overview"
+          ><span class="brand-mark small">贤</span
+          ><span>贤良工作台<small>烈焰觉醒 · 项目管理</small></span></a
+        >
+        <span class="nav-label">项目管理</span>
+        <nav aria-label="主导航">
+          <button data-page="overview" class="nav-item active">
+            <span class="nav-glyph">◫</span>运行概览
+          </button>
+          <button data-page="services" class="nav-item">
+            <span class="nav-glyph">≡</span>服务实例<span
+              id="nav-count"
+              class="nav-count"
+            ></span>
+          </button>
+          <button data-page="players" class="nav-item">
+            <span class="nav-glyph">◉</span>账号与角色
+          </button>
+          <button data-page="realms" class="nav-item">
+            <span class="nav-glyph">⊞</span>区服规划
+          </button>
+          <button data-page="backups" class="nav-item">
+            <span class="nav-glyph">▤</span>存档备份
+          </button>
+          <button data-page="logs" class="nav-item">
+            <span class="nav-glyph">›_</span>日志与操作
+          </button>
+        </nav>
+        <span class="nav-label second">配置与记录</span>
+        <nav aria-label="配置导航">
+          <button data-page="deployment" class="nav-item">
+            <span class="nav-glyph">⇄</span>部署连接
+          </button>
+          <button data-page="notes" class="nav-item">
+            <span class="nav-glyph">▧</span>开发笔记
+          </button>
+        </nav>
+        <div class="sidebar-foot">
+          <div><i class="dot"></i>本机开发环境</div>
+          <span id="sidebar-revision"></span>
+          <button id="logout" class="logout">退出登录 <span>↗</span></button>
+        </div>
+      </aside>
+      <main>
+        <header class="topbar">
+          <span id="breadcrumb">项目管理 / 运行概览</span>
+          <div>
+            <span id="refresh-time"></span
+            ><button id="refresh" class="text-button">刷新数据 ↻</button
+            ><span class="avatar" id="avatar">A</span
+            ><span id="admin-name"></span>
+          </div>
+        </header>
+        <div class="main-content">
+          <div class="page-heading">
+            <div>
+              <p id="page-kicker" class="eyebrow">运行概览</p>
+              <h1 id="page-title">工作台</h1>
+              <p id="page-description">核对当前服务、客户端与存档。</p>
+            </div>
+            <div id="page-actions"></div>
+          </div>
+          <div id="notice" class="notice" role="status" hidden></div>
+          <section id="page-content" aria-live="polite">
+            <div class="loading">正在读取本机状态…</div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <dialog id="confirm-dialog">
+      <form method="dialog">
+        <p class="eyebrow">操作确认</p>
+        <h2 id="confirm-title"></h2>
+        <p id="confirm-description"></p>
+        <div class="dialog-actions">
+          <button value="cancel">取消</button
+          ><button value="confirm" class="danger">确认停止</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

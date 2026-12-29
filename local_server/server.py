@@ -19,6 +19,7 @@ import storage
 import chat
 import npc
 import onboarding
+from service_lock import database_service_lock
 from native_sources import extra_cache_sources
 from protocol import GAME_METHODS, Protocol, original_request, invocation_reply, string
 from resources import Resources
@@ -28,6 +29,7 @@ from world import RANDOM_STONE, RETURN_STONE, SERVER_NAME, VERSION, World
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent / "MuMu-209018"
 ACCOUNT = "local_test"
+PUBLIC_TEST_ACCOUNT = "xianl_520"
 API = "/game.php/api"
 ORIGINAL_VERSION = "2.0.1.2"
 
@@ -219,8 +221,9 @@ def application(port, db, *, cocos=False, cache_directory=None, movement_profile
     def check_password(name, password, register):
         if not re.fullmatch(r"[a-z0-9_]{3,24}", name) or name == ACCOUNT:
             raise ValueError("新版账号限 3 到 24 位字母、数字或下划线")
-        if not 8 <= len(password) <= 128:
-            raise ValueError("新版密码限 8 到 128 个字符")
+        minimum = 6 if name == PUBLIC_TEST_ACCOUNT else 8
+        if not minimum <= len(password) <= 128:
+            raise ValueError(f"新版密码限 {minimum} 到 128 个字符")
         with closing(sqlite3.connect(db)) as conn, conn:
             row = conn.execute("SELECT salt,verifier FROM accounts WHERE name=?", (name,)).fetchone()
             salt = secrets.token_bytes(16) if register or not row else row[0]
@@ -687,7 +690,13 @@ if __name__ == "__main__":
         parser.error("--native-assets requires --cocos and is independent of --cocos-cache")
     if args.extra_cache and not args.native_assets:
         parser.error("--extra-cache requires --native-assets")
-    web.run_app(application(args.client_port or args.port, args.db, cocos=args.cocos,
-                            cache_directory=args.cocos_cache, movement_profile=args.movement_profile,
-                            native_assets=args.native_assets, extra_caches=args.extra_cache),
-                host="127.0.0.1", port=args.port, access_log=None)
+    notes = (HERE.parent / "开发笔记.md").read_text("utf8")
+    print(f"已读取开发笔记，共 {len(notes.splitlines())} 行", flush=True)
+    try:
+        with database_service_lock(args.db):
+            web.run_app(application(args.client_port or args.port, args.db, cocos=args.cocos,
+                                    cache_directory=args.cocos_cache, movement_profile=args.movement_profile,
+                                    native_assets=args.native_assets, extra_caches=args.extra_cache),
+                        host="127.0.0.1", port=args.port, access_log=None)
+    except RuntimeError as error:
+        parser.exit(1, str(error) + "\n")

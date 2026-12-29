@@ -1,7 +1,6 @@
 """Start the local Cocos client on the imported MuMu instance."""
 
 import argparse
-import base64
 import json
 import os
 import shutil
@@ -15,8 +14,11 @@ from urllib.request import Request, urlopen
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "local_server"))
+from test_environment import CLIENT_PORT, DEVICE_NAME, GAME_PORT, PACKAGE, test_device
+
 CLIENT = "127.0.0.1:18401"
-SERVER = ("127.0.0.1", 18411)
+SERVER = ("127.0.0.1", GAME_PORT)
 
 
 def installed_native_assets():
@@ -89,31 +91,37 @@ def ensure_service(server=SERVER, native_assets=None):
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="先打开 MuMu 实例 2，再运行此脚本")
-    parser.add_argument("--device", default="127.0.0.1:16448", help="MuMu 副本的 ADB 地址")
+    parser = argparse.ArgumentParser(description=f"启动指定测试设备「{DEVICE_NAME}」")
+    parser.add_argument("--device", help="核对指定测试设备的 ADB 地址，不能指向其他设备")
     parser.add_argument("--adb", help="adb 可执行文件路径")
     versions = parser.add_mutually_exclusive_group()
     versions.add_argument("--native-assets", type=Path, help="用完整的 MuMu-209018 目录启动原版热更新")
     versions.add_argument("--base-client", action="store_true", help="为仍在使用 100588 的测试副本启动基础服")
     args = parser.parse_args()
     try:
+        notes = (ROOT / "开发笔记.md").read_text("utf8")
+        print(f"已读取开发笔记，共 {len(notes.splitlines())} 行")
+        selected = test_device(launch=True)
+        if args.device and args.device != selected["serial"]:
+            raise RuntimeError(f"所有测试请使用「{DEVICE_NAME}」，当前地址为 {selected['serial']}")
+        print(f"测试设备：{selected['name']}，实例 {selected['index']}，{selected['serial']}")
         adb = find_adb(args.adb)
-        device = [adb, "-s", args.device]
-        subprocess.run([adb, "connect", args.device], check=True)
+        device = [adb, "-s", selected["serial"]]
+        subprocess.run([adb, "connect", selected["serial"]], check=True)
         subprocess.run([*device, "get-state"], check=True)
         native_assets = None if args.base_client else (args.native_assets or installed_native_assets())
-        server = ("127.0.0.1", 18412) if native_assets is not None else SERVER
+        if native_assets is None and not args.base_client:
+            raise RuntimeError("完整资源尚未就位。若需运行基础客户端，请显式传入 --base-client")
+        server = SERVER
         ensure_service(server, native_assets)
         subprocess.run([*device, "reverse", "tcp:18401", f"tcp:{server[1]}"], check=True)
-        # Verify the same compressed version document through the emulator's tunnel.
-        probe = subprocess.run([*device, "shell",
-                                f"curl -fsS --max-time 8 http://{CLIENT}/game.php/api/client/get_version | base64"], check=True,
-                               stdout=subprocess.PIPE)
-        data = json.loads(zlib.decompress(base64.b64decode(probe.stdout)))["data"]
-        version = "2.0.3.8" if native_assets is not None else "2.0.1.2"
-        if data["res_url"] != f"http://{CLIENT}/2006/android/" or data["code_version"] != version:
-            raise RuntimeError("模拟器收到的本地资源地址不匹配")
+        routes = subprocess.run([*device, "reverse", "--list"], check=True,
+                                stdout=subprocess.PIPE, text=True).stdout
+        if f"tcp:{CLIENT_PORT} tcp:{server[1]}" not in routes:
+            raise RuntimeError("模拟器端口转发未生效")
+        import start_admin
+        start_admin.ensure_admin()
         subprocess.run([*device, "shell", "am", "start", "-W", "-n",
-                        "local.xianliang.cocos/com.xgame.cqgame.AppActivity"], check=True)
+                        f"{PACKAGE}/com.xgame.cqgame.AppActivity"], check=True)
     except (OSError, ValueError, KeyError, zlib.error, RuntimeError, subprocess.CalledProcessError) as exc:
         sys.exit(f"启动失败：{exc}")

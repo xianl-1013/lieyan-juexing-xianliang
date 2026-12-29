@@ -1,0 +1,881 @@
+{
+  "schema": 1,
+  "created_local": "2026-12-29T16:59:48.626929+08:00",
+  "release": "209018-handoff-20261229",
+  "resource_version": "1.0.209018.1022",
+  "protocol_version": "2.0.3.8",
+  "device_name": "贤良版烈焰觉醒测试",
+  "game_port": 18413,
+  "admin_port": 18394,
+  "cache": {
+    "target": "MuMu-209018/gamecaches-209018.zip",
+    "size": 8944746630,
+    "sha256": "38c00fac5c46cf3dcb094cd9dbdb7b3ade27b04dd618ecc4b2c5c617a6998207",
+    "transport_compression": "gzip"
+  },
+  "art_paths": 180150,
+  "stored_art_files": 142032,
+  "known_missing_android_keys": 21693,
+  "assets": [
+    {
+      "name": "209018-art-anims-1-01.zip",
+      "size": 347327331,
+      "sha256": "86c3fa011df5eda0f0ba8eb71874667c175c08036443009ede6b377dde5b053b",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-1-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-1-02.zip",
+      "size": 344664550,
+      "sha256": "789003c0e889d6849694008ba18a5c6806fa9b4727b351a5afe7622ff0acdf1e",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-1-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-1-03.zip",
+      "size": 346394511,
+      "sha256": "a87d06696f02838f6c9f033e0f3f758464ddf56f4adb8065310562610e919da8",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-1-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-1-04.zip",
+      "size": 348384219,
+      "sha256": "ea238cebbfac497c9176184a35ee750ad643bad318ad17da5ff28d3f57acb848",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-1-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-1-05.zip",
+      "size": 212069333,
+      "sha256": "b36a6713ee32c31bf88262bcdf2f97daaf722a8a6e0af9630fa55e00b07a9cc1",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-1-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-2-01.zip",
+      "size": 348241819,
+      "sha256": "6348ab798c79dc0d2f5b792311346bc13b4f4a00b129ea0ffd988e24a40d0d89",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-2-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-2-02.zip",
+      "size": 348351475,
+      "sha256": "bd20f23ac191350dfa2cb24bcbf754c7ab038ae57533badcb511e249d2a2f41e",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-2-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-2-03.zip",
+      "size": 345539170,
+      "sha256": "1887109e04a8a36c6b2050f3cb7ee5d5364d9ad0313efd201925d999ca244c97",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-2-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-2-04.zip",
+      "size": 348305469,
+      "sha256": "e682a67a2f0b1e0a3c9a55c2da181d872c070af4f5a36fe72199100b0076d79a",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-2-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-2-05.zip",
+      "size": 204267899,
+      "sha256": "7586548866af0035db20a0288cf10deb6543a5a8fb5c0febecb5637a3650aa7c",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-2-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-3-01.zip",
+      "size": 345767534,
+      "sha256": "dba8585697262436e97e1ab780c219e7828f8213c62009caddd565f655514258",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-3-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-3-02.zip",
+      "size": 343786881,
+      "sha256": "0aa425be7b9575627b5baeb7df96c6e58a5b66970e0d5e7cf7708cd129180faa",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-3-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-3-03.zip",
+      "size": 347547710,
+      "sha256": "38edaa4e69cb1e4981c220b96b304ac2ce2b71c2715c2736f875d2ccd564896b",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-3-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-3-04.zip",
+      "size": 344842104,
+      "sha256": "fa2a8e962327be677dd2fdc3c6ce68d325ca801c756fd4a51bdaa0b755e19691",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-3-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-3-05.zip",
+      "size": 172382939,
+      "sha256": "7cebf411a7c5fc7786686ed6725a68cbcfdd14f62daddef6c5e6a18c9ab17d74",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-3-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-4-01.zip",
+      "size": 343893255,
+      "sha256": "6e6f24f29b63479aff000d07c5d2b23a8eb641b3dd8d79985202594bac704236",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-4-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-4-02.zip",
+      "size": 347869510,
+      "sha256": "915a21070c9b270656a82367a92978851656a223015333b42d6f15bfdd92cb4c",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-4-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-4-03.zip",
+      "size": 346978284,
+      "sha256": "15b969811a0ce5c9b88565626da7b411ca398330bd1da5d4494c96eae9d0dd7a",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-4-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-4-04.zip",
+      "size": 346559865,
+      "sha256": "ed13504a81933842bde3190a3bb7f09335327c074c8516146cfec46399edddf1",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-4-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-4-05.zip",
+      "size": 296482189,
+      "sha256": "eb19c2ce95363a597a9d3f893f731612591bd26a2c91fd636cb2b9fdf68e15a3",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-4-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-5-01.zip",
+      "size": 347433171,
+      "sha256": "9e57a14a01c53fa8216e210730ab62745027f4a9a08d328f2513a3b852e5f737",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-5-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-5-02.zip",
+      "size": 346800726,
+      "sha256": "6021c0c6864b7c910cb97e435fca7d8462b65252e5c5ae9574ba10fb6d784751",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-5-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-5-03.zip",
+      "size": 347322866,
+      "sha256": "550dc318c376784b657a8d61807e3d9592fe71c6b1303be3812924e315eaf632",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-5-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-5-04.zip",
+      "size": 346255835,
+      "sha256": "f7a6d9ab320195bee53b12daa50eff9f2bb1e8c690758a0fad8165c4ca8e31a0",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-5-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-5-05.zip",
+      "size": 255224041,
+      "sha256": "a2de40bd302b25b63f7d67afde33570ffe3a6301d1444a785a4ef19867f308ff",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-5-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-6-01.zip",
+      "size": 347467330,
+      "sha256": "6266ece085ceb959b2399ae3873e39d088cbdb51b349510928cf3175aa93f58b",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-6-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-6-02.zip",
+      "size": 347481481,
+      "sha256": "4f55d7493241abff22a4271152596911a94298259b87802f20005f3c2768ee0d",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-6-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-6-03.zip",
+      "size": 343227941,
+      "sha256": "0868a41ebbf2b680e8784c7811f2fe4991bce8a746a13213563e713ffbe22d64",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-6-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-6-04.zip",
+      "size": 347710472,
+      "sha256": "09c82d7e490613b7bc07db8ad36ff0d7064569df0a7f8b91b32026b7b77794a4",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-6-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-6-05.zip",
+      "size": 235648183,
+      "sha256": "f45618df310539b985424796a336a323b6c06567c441ffb3375ad7a189c0dd31",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-6-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-7-01.zip",
+      "size": 347032488,
+      "sha256": "04cb1ccdc408687f26ccc501791d69dbdd984e8aae9847e4b955f2101348964c",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-7-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-7-02.zip",
+      "size": 347771278,
+      "sha256": "ae59dcdf014b3a5c98afd0907667f2ee401038cbc58ccb4e484fea0d4c335e8e",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-7-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-7-03.zip",
+      "size": 347625293,
+      "sha256": "909c643124dbf5e439d6c56c483b924c509f20a01d523fce8ba785e4aadca068",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-7-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-7-04.zip",
+      "size": 348174727,
+      "sha256": "ba4a0287f676f8f16eab065ce001c3a3b7737b96bfaf59985df7d67e87f2dfef",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-7-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-7-05.zip",
+      "size": 147608395,
+      "sha256": "a9a2841ea543603833835fa9372629ca851df18f93da8c4864e5dc46ca328880",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-7-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-8-01.zip",
+      "size": 347901996,
+      "sha256": "ca0047c8d83dec07e478ad5e7d61833b5f7ed301eb345669ad8155e376368d2d",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-8-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-8-02.zip",
+      "size": 342087207,
+      "sha256": "17dad8200b66a0a6bd58f97c5db0604100783f9d2c00afb135a50855544fe2cc",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-8-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-8-03.zip",
+      "size": 345881411,
+      "sha256": "297a213ae977f199438cc929a1a4739f2a77bf66fc111141908aaaf99bff389a",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-8-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-8-04.zip",
+      "size": 348096173,
+      "sha256": "37fe934e3710e63d144ba58d020f10c63fec3d6be1e321ceedfe5f5c0958c8c4",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-8-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-anims-8-05.zip",
+      "size": 192688246,
+      "sha256": "ac24a7113f44320a261d4c19e22fa248efbf8c07bcae6ac60f61acca3d901468",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-anims-8-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-guiimages-01.zip",
+      "size": 344458657,
+      "sha256": "f5eaf835027240a429f19aac41fcce1053ea1bf8f92efdae20272ef3eaddbc3b",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-guiimages-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-guiimages-02.zip",
+      "size": 45310373,
+      "sha256": "0ce2c6ba7fc4508d6315a0b4ba596e4d4eb2968d7ab09cb8fcc3c5b7433b494c",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-guiimages-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-login-01.zip",
+      "size": 13215479,
+      "sha256": "2eb26e2a4ee2cdd683924c9cc915d2493a0fc7fab3bb7c510dcb40061664878a",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-login-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map-01.zip",
+      "size": 347814008,
+      "sha256": "ce9d835d3be8d3511b401a8a9afeae14e6e602a9ea2aa0eb3db625438ff1b001",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map-02.zip",
+      "size": 347856999,
+      "sha256": "06cfab3d58f0d72cfa8e868a78b415d62fb0950025485e93af1c9df8ece9211d",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map-03.zip",
+      "size": 347846078,
+      "sha256": "ba727906b723798b3e478ac130f08e7044c05f9ab9e10bb8e6473e0f7d2b8379",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map-04.zip",
+      "size": 347872881,
+      "sha256": "56fc5850361f2d7fa470fe298018b47ec43f511a59f76f0fd667e49cb7b416c2",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map-05.zip",
+      "size": 347908489,
+      "sha256": "97021499b7b443e1db8fed316e7d4379e0e829ee1fc725998f170477b1222fac",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map-06.zip",
+      "size": 286304864,
+      "sha256": "2d54cd810304fa64f46aedbbb0b088d2c5283fea95fca3a530b695dd37c0df23",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map-06.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-01.zip",
+      "size": 347834771,
+      "sha256": "39ba191ddf202c07ac4379f9f8dff29c7431c307d79296d8a64ed80505fa3e9f",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-02.zip",
+      "size": 347886294,
+      "sha256": "4d21de8e024b5e5b4a1a2b67ee8bc65d789915438732c05920792d98b7d58eba",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-02.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-03.zip",
+      "size": 347896100,
+      "sha256": "0c78e82af45903604d9bf1c7b2721fd795f4f172ca71b8221ccd7d77f03c855d",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-03.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-04.zip",
+      "size": 347899035,
+      "sha256": "0dc3cd11cc027e8fa4c886c34a8d49d60702ab2f60be1d6f58e5a5df2bf1897b",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-04.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-05.zip",
+      "size": 347902959,
+      "sha256": "d04de8c8dd863be4fb9b1c870d4d3b08de8b3b7fad9dd0aec75390cdf260ffd8",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-05.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-06.zip",
+      "size": 347952081,
+      "sha256": "78d25e07fd58cf5af77b3a8712b98dff75ce847cde74e204c6c5196c0267b038",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-06.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-07.zip",
+      "size": 347897297,
+      "sha256": "80d268ba248d86fb0c032284a113685d2f6b9eac91355d4197f352245e90311e",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-07.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-08.zip",
+      "size": 347863887,
+      "sha256": "1393f327bd22bbd349e177c8e02671422e95fe065b124e1c0deb900af3f217f8",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-08.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-map2-09.zip",
+      "size": 120797299,
+      "sha256": "976fe47b8d68de9386399bb11078f526e4691444730f58bb00f92636a4b86cca",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-map2-09.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-prefabs-01.zip",
+      "size": 3696985,
+      "sha256": "753ab8bbb1fd09c0d9366c336369bbd229d2031fef5a3f6221f6a573d7af5f33",
+      "role": "art",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-prefabs-01.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "209018-art-restore.zip",
+      "size": 13128830,
+      "sha256": "a172639c5af8ca86fdfc4e70646a9c017697a2cc070beccff2110241a2c894dd",
+      "role": "art-restore",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-online-growth-1/209018-art-restore.zip",
+      "release": "209018-online-growth-1"
+    },
+    {
+      "name": "xianliang-original-ui.apk",
+      "size": 511569979,
+      "sha256": "835ef67dc2f0a66f8c41e5cd561d6aa89541a3ebc00bd810647bcadb26f2aaec",
+      "role": "apk",
+      "target": "贤良版-原客户端.apk",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-20261228-151344/xianliang-original-ui.apk",
+      "release": "209018-20261228-151344"
+    },
+    {
+      "name": "209018-runtime-restored-20261229.zip",
+      "size": 73436123,
+      "sha256": "83ff356160652ae07eb8f32fbceb38abe7916693223fcdc930c87121038d5e93",
+      "role": "runtime",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-runtime-restored-20261229.zip",
+      "release": "209018-handoff-20261229"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.001",
+      "size": 134217728,
+      "sha256": "071d0e3caebcb6efff675cef416ec0f2f49fb2317d19d3f9910d058d5b74e240",
+      "role": "cache-part",
+      "order": 1,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.001"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.002",
+      "size": 134217728,
+      "sha256": "e72fc8d3a7a785e5e5ff203e89a78f4da59f3ac3f8b47f2eb2ca91ed7746f555",
+      "role": "cache-part",
+      "order": 2,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.002"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.003",
+      "size": 134217728,
+      "sha256": "52b1b198e32382ccdd5ea21fdad1edd334b4d6a954565fe698f86dc7a2d0bc23",
+      "role": "cache-part",
+      "order": 3,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.003"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.004",
+      "size": 134217728,
+      "sha256": "cf62b3cb43c3ea62ae732013bbbddd5a3648a31956fa6e7616a1ed32bce2dacf",
+      "role": "cache-part",
+      "order": 4,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.004"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.005",
+      "size": 134217728,
+      "sha256": "005a51e2d821b866e54bbe2041056fcb06f80b7c71927e617f016e1db97d8444",
+      "role": "cache-part",
+      "order": 5,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.005"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.006",
+      "size": 134217728,
+      "sha256": "2030254ebc561bc6f19cff87deb475fdd0d07da84f78101a1b9bb9f25008a2ba",
+      "role": "cache-part",
+      "order": 6,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.006"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.007",
+      "size": 134217728,
+      "sha256": "d8895f747d9e1dc2fcc200afd6825a550e245975a7685a85b25d734a0addced3",
+      "role": "cache-part",
+      "order": 7,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.007"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.008",
+      "size": 134217728,
+      "sha256": "2d7f3b1936a4b92c297100f551b31bf420bacfd13410cd7086c8a3d1a3e9a34c",
+      "role": "cache-part",
+      "order": 8,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.008"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.009",
+      "size": 134217728,
+      "sha256": "e0c65bda9dfdfd74431e7704de741ef161ed7aa7f3cfcdbec9bff88a147a3d79",
+      "role": "cache-part",
+      "order": 9,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.009"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.010",
+      "size": 134217728,
+      "sha256": "d8d66cc7e060b4590f3d6d50f6834fa4e4d91dac41bf7bcf9095b5ebc3b0a1e3",
+      "role": "cache-part",
+      "order": 10,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.010"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.011",
+      "size": 134217728,
+      "sha256": "e4d41da05f3f638b2ad7adc82e26a5fccddea61602e7f7da5a2e707679578974",
+      "role": "cache-part",
+      "order": 11,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.011"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.012",
+      "size": 134217728,
+      "sha256": "8d8ba2b3e9f0b3d61222c98e2da87ab0e7c0ee1f08266dfc15b1f6202fe78636",
+      "role": "cache-part",
+      "order": 12,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.012"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.013",
+      "size": 134217728,
+      "sha256": "3237aa0f35423794eb7215882f99617311ad11f947b13fdae20522bc9850bc17",
+      "role": "cache-part",
+      "order": 13,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.013"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.014",
+      "size": 134217728,
+      "sha256": "1ae91c780f301cc04c1b7380281d190769bd8f5cfa140b0fb5e905a406d3ae12",
+      "role": "cache-part",
+      "order": 14,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.014"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.015",
+      "size": 134217728,
+      "sha256": "7a92d3f21005f274d9d3394c5a55f7ca533787924b850be8f5503620f8ee923c",
+      "role": "cache-part",
+      "order": 15,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.015"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.016",
+      "size": 134217728,
+      "sha256": "6f294943ee080e45a216f7da1e8fb16a67fd1ef759f17afc78e2ea5ae0891e6d",
+      "role": "cache-part",
+      "order": 16,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.016"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.017",
+      "size": 134217728,
+      "sha256": "8ef6a60d426436407021b8aedac076e42300259581404c5108337ecb69d41e06",
+      "role": "cache-part",
+      "order": 17,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.017"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.018",
+      "size": 134217728,
+      "sha256": "75c14e5162ab4773af615ea8c979032f921c8df4380099751fd7dde4f295745e",
+      "role": "cache-part",
+      "order": 18,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.018"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.019",
+      "size": 134217728,
+      "sha256": "b7d3b54f22853e995075812e0cc6466dc1c8fcd3c45b44484a24410cc92b0df8",
+      "role": "cache-part",
+      "order": 19,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.019"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.020",
+      "size": 134217728,
+      "sha256": "e9fd3625ccfef84569a20ce9bfa376e9df689d8407ce60c9fd33f83b797f745e",
+      "role": "cache-part",
+      "order": 20,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.020"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.021",
+      "size": 134217728,
+      "sha256": "4bf2c54b539a72b5e62e5225367e09a6928ea9bc074483ff6cd4153c43c46d48",
+      "role": "cache-part",
+      "order": 21,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.021"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.022",
+      "size": 134217728,
+      "sha256": "4152276f4b3180df3a4d104f63407c01655f49e51c96337d7a646b6ce54bac22",
+      "role": "cache-part",
+      "order": 22,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.022"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.023",
+      "size": 134217728,
+      "sha256": "802a87460c199c9cdc6ddee9855a5a8ed26a9daf987f83b598b8c7c6c78419cb",
+      "role": "cache-part",
+      "order": 23,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.023"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.024",
+      "size": 134217728,
+      "sha256": "861de269d0a49e5ce87cff798a106664c206c94406702e011b4cff4b7e6ea011",
+      "role": "cache-part",
+      "order": 24,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.024"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.025",
+      "size": 134217728,
+      "sha256": "2a196b8332695b34dca4ba0d21cc982930460e40f50275bd6981b00a34d71d96",
+      "role": "cache-part",
+      "order": 25,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.025"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.026",
+      "size": 134217728,
+      "sha256": "00fe9fabddaa2a6b64d50577c9438c43b96cb280c6eabd10b3544f2cf99744db",
+      "role": "cache-part",
+      "order": 26,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.026"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.027",
+      "size": 134217728,
+      "sha256": "ce4e532f899cf6151ff6a585153f3bd8cd111748285c4fdbf61d2dc0a95b7720",
+      "role": "cache-part",
+      "order": 27,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.027"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.028",
+      "size": 134217728,
+      "sha256": "f8e457612aa7d3822da4717238f0612b62a6c4da83be91f26bb56e8259e2fb27",
+      "role": "cache-part",
+      "order": 28,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.028"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.029",
+      "size": 134217728,
+      "sha256": "058970cbda8bc31f4329a080a9c4eda21424b27057b0e2c259d540a363db83f7",
+      "role": "cache-part",
+      "order": 29,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.029"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.030",
+      "size": 134217728,
+      "sha256": "2a9cf82b7e30bf984d2ef3514f6b006cd4aeab0c1d7539c4e25ce26744fec6fb",
+      "role": "cache-part",
+      "order": 30,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.030"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.031",
+      "size": 134217728,
+      "sha256": "248b58cff6c3b51193aa2d0c565505c2de649246c7e36b7482ea025a27baf21d",
+      "role": "cache-part",
+      "order": 31,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.031"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.032",
+      "size": 134217728,
+      "sha256": "b8155f65f4c3dfb0380724f7379550049375df7fea1a79d9414ad4c5cbbde7a3",
+      "role": "cache-part",
+      "order": 32,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.032"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.033",
+      "size": 134217728,
+      "sha256": "129e84d7ae03856337bb1993bc0ed2e8695b4316f32ba9db7af94ab8e892cee3",
+      "role": "cache-part",
+      "order": 33,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.033"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.034",
+      "size": 134217728,
+      "sha256": "9bfc7a9ea5ee52c0f1d1f89a690672b1c24905c899214e0298d67aad080018dc",
+      "role": "cache-part",
+      "order": 34,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.034"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.035",
+      "size": 134217728,
+      "sha256": "f0091252fb9a108701572feb21aeb3db22acea759b21b65c56abc70c4a04e4fd",
+      "role": "cache-part",
+      "order": 35,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.035"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.036",
+      "size": 134217728,
+      "sha256": "c7b61636a03d45f87e3326416fbf17645ac070f784b94cfd54bd34286efde685",
+      "role": "cache-part",
+      "order": 36,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.036"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.037",
+      "size": 134217728,
+      "sha256": "2dc45c0d1ce88a99570308de5dcdd9e7cb1f153a165eebfce8be6c6bafe8dac3",
+      "role": "cache-part",
+      "order": 37,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.037"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.038",
+      "size": 134217728,
+      "sha256": "1d37d230e8de8a9557a5bab92c7a23109d76498f7336b44fea54de689ac0329b",
+      "role": "cache-part",
+      "order": 38,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.038"
+    },
+    {
+      "name": "209018-cache-restored.zip.gz.039",
+      "size": 58697474,
+      "sha256": "2b30259cf3b66e39ab065a3bf655628c6f1bab2f7591fa7781c3d50fe64dfd48",
+      "role": "cache-part",
+      "order": 39,
+      "release": "209018-handoff-20261229",
+      "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-cache-restored.zip.gz.039"
+    }
+  ],
+  "private_migration": {
+    "name": "209018-private-migration-20261229.fernet",
+    "size": 23574244,
+    "sha256": "71b83079cf706e036c2cfe71c69258d68ce61e74271b81ee9dc0dd8707670366",
+    "role": "private-migration",
+    "encryption": "cryptography.fernet",
+    "key_delivery": "separate-local-file",
+    "url": "https://github.com/xianl-1013/lieyan-juexing-xianliang/releases/download/209018-handoff-20261229/209018-private-migration-20261229.fernet",
+    "release": "209018-handoff-20261229"
+  },
+  "source_art_manifest": "209018-art-files.csv",
+  "main_script_sha256": "28cad71cdbab77804f36c31888158be1a59fabac92786e8e487942debe9ab14f"
+}
